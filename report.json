@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T12:45:02Z",
+  "generated": "2026-11-29T12:57:28Z",
   "images": [
     {
       "counts": {
@@ -2205,8 +2205,8 @@
       "counts": {
         "critical": 46,
         "high": 757,
-        "low": 72,
-        "medium": 1263
+        "low": 63,
+        "medium": 1272
       },
       "digests": [
         "sha256:38dc2727bfcfd5ede290f8ada114fc90368146f265ae4701ddddbcbe2a44ee52",
@@ -8390,8 +8390,8 @@
       "counts": {
         "critical": 484,
         "high": 2083,
-        "low": 264,
-        "medium": 2204
+        "low": 260,
+        "medium": 2208
       },
       "digests": [
         "sha256:3922767afb52a5777759fd8b28a3c9eee864daea96018a791f2429eae2a76571",
@@ -16431,8 +16431,8 @@
       "counts": {
         "critical": 80,
         "high": 874,
-        "low": 108,
-        "medium": 1391
+        "low": 99,
+        "medium": 1400
       },
       "digests": [
         "sha256:130241f28d01fa80dfa3b44f7d89781c188d8642ecab9024f079f19f9f82baa0",
@@ -30885,14 +30885,14 @@
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "156.0.8078.114-1~deb12u1",
           "id": "CVE-2026-134401",
           "installed": "148.0.7778.178-1~deb12u1",
           "package": "chromium",
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "156.0.8078.114-1~deb12u1",
           "id": "CVE-2026-134401",
           "installed": "148.0.7778.178-1~deb12u1",
           "package": "chromium-common",
@@ -34523,8 +34523,8 @@
       "counts": {
         "critical": 24,
         "high": 620,
-        "low": 86,
-        "medium": 1161
+        "low": 78,
+        "medium": 1169
       },
       "digests": [
         "sha256:4a1029867755efae922b562be89d4a842e7325f486f506c47241eab60fa9b431",
@@ -40890,8 +40890,8 @@
       "counts": {
         "critical": 61,
         "high": 902,
-        "low": 122,
-        "medium": 1436
+        "low": 113,
+        "medium": 1445
       },
       "digests": [
         "sha256:1994d77ab18293108c449f2429fdf7877f69d56b61110da16812902223fbff7d",
@@ -44405,8 +44405,8 @@
       "counts": {
         "critical": 35,
         "high": 264,
-        "low": 149,
-        "medium": 3154
+        "low": 147,
+        "medium": 3156
       },
       "digests": [
         "sha256:63859e7302a0533a773655c99071756bbc4a0c710ea3259f1e02671b56cdf8dd",
@@ -48690,7 +48690,7 @@
     "high": 7059
   },
   "scanner": {
-    "dbBuilt": "2026-11-28T06:20:09Z",
+    "dbBuilt": "2026-11-29T06:20:13Z",
     "name": "grype",
     "version": "0.120.1"
   },
