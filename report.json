@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T12:57:28Z",
+  "generated": "2026-11-30T14:47:07Z",
   "images": [
     {
       "counts": {
@@ -1946,7 +1946,7 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "1:1.2.13.dfsg-1+deb12u1",
           "id": "CVE-2026-85091",
           "installed": "1:1.2.13.dfsg-1",
           "package": "zlib1g",
@@ -6736,9 +6736,9 @@
     {
       "counts": {
         "critical": 17,
-        "high": 217,
+        "high": 216,
         "low": 41,
-        "medium": 225
+        "medium": 224
       },
       "digests": [
         "sha256:10bbe21fbdc68b8fa955d85827aeed197ab46d62c8c745e949d322b9f4b73ff5",
@@ -7903,13 +7903,6 @@
         {
           "fixed": null,
           "id": "CVE-2026-86138",
-          "installed": "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
-          "package": "libxml2",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-86139",
           "installed": "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
           "package": "libxml2",
           "severity": "High"
@@ -11904,9 +11897,9 @@
     {
       "counts": {
         "critical": 108,
-        "high": 330,
+        "high": 329,
         "low": 25,
-        "medium": 238
+        "medium": 237
       },
       "digests": [
         "sha256:48b63b9bc3d042a1301c32971b01af8841c7f059b452589c5bf77f475ba44c61",
@@ -14674,13 +14667,6 @@
         {
           "fixed": null,
           "id": "CVE-2026-86138",
-          "installed": "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
-          "package": "libxml2",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-86139",
           "installed": "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
           "package": "libxml2",
           "severity": "High"
@@ -19945,9 +19931,9 @@
     {
       "counts": {
         "critical": 41,
-        "high": 324,
+        "high": 323,
         "low": 53,
-        "medium": 264
+        "medium": 263
       },
       "digests": [
         "sha256:7536c1009c6ea50dadd2b244165efb357504ca0f2670abefbceb1c773cc7e13d",
@@ -22091,13 +22077,6 @@
         },
         {
           "fixed": null,
-          "id": "CVE-2026-86139",
-          "installed": "2.12.7+dfsg+really2.9.14-2.1+deb13u2",
-          "package": "libxml2",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
           "id": "CVE-2026-86140",
           "installed": "2.12.7+dfsg+really2.9.14-2.1+deb13u2",
           "package": "libxml2",
@@ -23611,9 +23590,9 @@
     {
       "counts": {
         "critical": 1,
-        "high": 143,
+        "high": 142,
         "low": 44,
-        "medium": 164
+        "medium": 163
       },
       "digests": [
         "sha256:a8a18afebc8b2b529112c931f193151b712e566b7a49563dc0f328d51f652087",
@@ -24477,13 +24456,6 @@
         {
           "fixed": null,
           "id": "CVE-2026-86138",
-          "installed": "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
-          "package": "libxml2",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-86139",
           "installed": "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
           "package": "libxml2",
           "severity": "High"
@@ -25561,9 +25533,9 @@
     {
       "counts": {
         "critical": 28,
-        "high": 305,
-        "low": 88,
-        "medium": 505
+        "high": 304,
+        "low": 91,
+        "medium": 504
       },
       "digests": [
         "sha256:3ce2f1f06b5bd75e4a324ba34a93cb69fb74aa1561f48b6c5318537feef66890",
@@ -27316,13 +27288,6 @@
         {
           "fixed": null,
           "id": "CVE-2026-86138",
-          "installed": "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
-          "package": "libxml2",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-86139",
           "installed": "2.12.7+dfsg+really2.9.14-2.1+deb13u3",
           "package": "libxml2",
           "severity": "High"
@@ -34475,7 +34440,7 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "1:1.2.13.dfsg-1+deb12u1",
           "id": "CVE-2026-85091",
           "installed": "1:1.2.13.dfsg-1",
           "package": "zlib1g",
@@ -40889,9 +40854,9 @@
     {
       "counts": {
         "critical": 61,
-        "high": 902,
+        "high": 901,
         "low": 113,
-        "medium": 1445
+        "medium": 1444
       },
       "digests": [
         "sha256:1994d77ab18293108c449f2429fdf7877f69d56b61110da16812902223fbff7d",
@@ -48687,10 +48652,10 @@
   ],
   "omitted": {
     "critical": 530,
-    "high": 7059
+    "high": 7058
   },
   "scanner": {
-    "dbBuilt": "2026-11-29T06:20:13Z",
+    "dbBuilt": "2026-11-30T06:29:54Z",
     "name": "grype",
     "version": "0.120.1"
   },
