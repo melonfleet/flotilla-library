@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-01T22:20:52Z",
+  "generated": "2026-12-03T03:27:54Z",
   "images": [
     {
       "counts": {
         "critical": 44,
         "high": 263,
         "low": 45,
-        "medium": 302
+        "medium": 304
       },
       "digests": [
         "sha256:7c2ac97dfc3881daf4a5a4b6c50c9b7848f504e4eec26edf61c7a8a6ab2a0ba3",
@@ -2204,9 +2204,9 @@
     {
       "counts": {
         "critical": 46,
-        "high": 757,
-        "low": 63,
-        "medium": 1272
+        "high": 760,
+        "low": 72,
+        "medium": 1274
       },
       "digests": [
         "sha256:38dc2727bfcfd5ede290f8ada114fc90368146f265ae4701ddddbcbe2a44ee52",
@@ -2935,14 +2935,14 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-107494",
           "installed": "3.5.8-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-107494",
           "installed": "3.5.8-r0",
           "package": "libssl3",
@@ -3194,14 +3194,14 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-121482",
           "installed": "3.5.8-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-121482",
           "installed": "3.5.8-r0",
           "package": "libssl3",
@@ -5630,6 +5630,27 @@
           "severity": "High"
         },
         {
+          "fixed": "1.37.0-r21",
+          "id": "CVE-2026-140044",
+          "installed": "1.37.0-r20",
+          "package": "busybox",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.37.0-r21",
+          "id": "CVE-2026-140044",
+          "installed": "1.37.0-r20",
+          "package": "busybox-binsh",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.37.0-r21",
+          "id": "CVE-2026-140044",
+          "installed": "1.37.0-r20",
+          "package": "ssl_client",
+          "severity": "High"
+        },
+        {
           "fixed": null,
           "id": "CVE-2026-15370",
           "installed": "0.11.2-r0",
@@ -5691,27 +5712,6 @@
           "installed": "6.1.2-r2",
           "package": "ffmpeg-libpostproc",
           "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-30754",
-          "installed": "6.1.2-r2",
-          "package": "ffmpeg-libswresample",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-30754",
-          "installed": "6.1.2-r2",
-          "package": "ffmpeg-libswscale",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-30997",
-          "installed": "6.1.2-r2",
-          "package": "ffmpeg",
-          "severity": "High"
         }
       ],
       "reference": "docker.io/deluan/navidrome:0.64.2"
@@ -5719,9 +5719,9 @@
     {
       "counts": {
         "critical": 20,
-        "high": 105,
+        "high": 108,
         "low": 14,
-        "medium": 64
+        "medium": 66
       },
       "digests": [
         "sha256:6373d89ab2767c52875aee1aafd3731781abb4a5774f5633f7d9d8762efde536",
@@ -5869,28 +5869,28 @@
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-107493",
           "installed": "3.5.8-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-107493",
           "installed": "3.5.8-r0",
           "package": "libssl3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-107494",
           "installed": "3.5.8-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-107494",
           "installed": "3.5.8-r0",
           "package": "libssl3",
@@ -6233,28 +6233,28 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-121482",
           "installed": "3.5.8-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-121482",
           "installed": "3.5.8-r0",
           "package": "libssl3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-124709",
           "installed": "3.5.8-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-124709",
           "installed": "3.5.8-r0",
           "package": "libssl3",
@@ -6279,6 +6279,27 @@
           "id": "CVE-2026-128089",
           "installed": "2.8.0",
           "package": "dnspython",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.37.0-r32",
+          "id": "CVE-2026-140044",
+          "installed": "1.37.0-r31",
+          "package": "busybox",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.37.0-r32",
+          "id": "CVE-2026-140044",
+          "installed": "1.37.0-r31",
+          "package": "busybox-binsh",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.37.0-r32",
+          "id": "CVE-2026-140044",
+          "installed": "1.37.0-r31",
+          "package": "ssl_client",
           "severity": "High"
         },
         {
@@ -6366,14 +6387,14 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-84786",
           "installed": "3.5.8-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-84786",
           "installed": "3.5.8-r0",
           "package": "libssl3",
@@ -6736,9 +6757,9 @@
     {
       "counts": {
         "critical": 17,
-        "high": 216,
-        "low": 43,
-        "medium": 227
+        "high": 217,
+        "low": 44,
+        "medium": 231
       },
       "digests": [
         "sha256:10bbe21fbdc68b8fa955d85827aeed197ab46d62c8c745e949d322b9f4b73ff5",
@@ -7415,6 +7436,13 @@
           "id": "CVE-2026-121482",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.1.11",
+          "id": "CVE-2026-121971",
+          "installed": "v8.1.8",
+          "package": "symfony/http-client",
           "severity": "High"
         },
         {
@@ -8381,10 +8409,10 @@
     },
     {
       "counts": {
-        "critical": 484,
-        "high": 2083,
-        "low": 260,
-        "medium": 2209
+        "critical": 486,
+        "high": 2090,
+        "low": 264,
+        "medium": 2214
       },
       "digests": [
         "sha256:3922767afb52a5777759fd8b28a3c9eee864daea96018a791f2429eae2a76571",
@@ -9642,6 +9670,20 @@
           "id": "CVE-2026-135743",
           "installed": "8.0.1-r1",
           "package": "ffmpeg-libswresample",
+          "severity": "Critical"
+        },
+        {
+          "fixed": "7.1.0",
+          "id": "CVE-2026-137199",
+          "installed": "7.0.3",
+          "package": "cross-spawn",
+          "severity": "Critical"
+        },
+        {
+          "fixed": "7.1.0",
+          "id": "CVE-2026-137199",
+          "installed": "7.0.6",
+          "package": "cross-spawn",
           "severity": "Critical"
         },
         {
@@ -11876,20 +11918,6 @@
           "installed": "2.3.2",
           "package": "braces",
           "severity": "High"
-        },
-        {
-          "fixed": "5.4.9",
-          "id": "CVE-2024-52011",
-          "installed": "4.5.14",
-          "package": "vite",
-          "severity": "High"
-        },
-        {
-          "fixed": "1.9.4",
-          "id": "CVE-2025-27109",
-          "installed": "1.7.1",
-          "package": "solid-js",
-          "severity": "High"
         }
       ],
       "reference": "docker.io/flowiseai/flowise:3.1.4"
@@ -11898,8 +11926,8 @@
       "counts": {
         "critical": 108,
         "high": 329,
-        "low": 27,
-        "medium": 240
+        "low": 26,
+        "medium": 243
       },
       "digests": [
         "sha256:48b63b9bc3d042a1301c32971b01af8841c7f059b452589c5bf77f475ba44c61",
@@ -14971,9 +14999,9 @@
     {
       "counts": {
         "critical": 21,
-        "high": 100,
+        "high": 104,
         "low": 11,
-        "medium": 40
+        "medium": 42
       },
       "digests": [
         "sha256:b28bae15e219c998fb0e0424ed724930cc61b1f61fb404d47c862f9a23f9e572",
@@ -15142,28 +15170,28 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-107493",
           "installed": "3.5.8-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-107493",
           "installed": "3.5.8-r0",
           "package": "libssl3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-107494",
           "installed": "3.5.8-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-107494",
           "installed": "3.5.8-r0",
           "package": "libssl3",
@@ -15254,31 +15282,59 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-121482",
           "installed": "3.5.8-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-121482",
           "installed": "3.5.8-r0",
           "package": "libssl3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-124709",
           "installed": "3.5.8-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-124709",
           "installed": "3.5.8-r0",
           "package": "libssl3",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.23.0",
+          "id": "CVE-2026-137181",
+          "installed": "v1.18.3",
+          "package": "github.com/openfga/openfga",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.37.0-r32",
+          "id": "CVE-2026-140044",
+          "installed": "1.37.0-r31",
+          "package": "busybox",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.37.0-r32",
+          "id": "CVE-2026-140044",
+          "installed": "1.37.0-r31",
+          "package": "busybox-binsh",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.37.0-r32",
+          "id": "CVE-2026-140044",
+          "installed": "1.37.0-r31",
+          "package": "ssl_client",
           "severity": "High"
         },
         {
@@ -15485,14 +15541,14 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-84786",
           "installed": "3.5.8-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-84786",
           "installed": "3.5.8-r0",
           "package": "libssl3",
@@ -16009,9 +16065,9 @@
     {
       "counts": {
         "critical": 5,
-        "high": 51,
+        "high": 54,
         "low": 8,
-        "medium": 32
+        "medium": 34
       },
       "digests": [
         "sha256:7d8aca849b113b416a5b90b73659c46190c3720463f0b53da22440c2ada3b36e",
@@ -16054,28 +16110,28 @@
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-107493",
           "installed": "3.5.8-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-107493",
           "installed": "3.5.8-r0",
           "package": "libssl3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-107494",
           "installed": "3.5.8-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-107494",
           "installed": "3.5.8-r0",
           "package": "libssl3",
@@ -16131,31 +16187,52 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-121482",
           "installed": "3.5.8-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-121482",
           "installed": "3.5.8-r0",
           "package": "libssl3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-124709",
           "installed": "3.5.8-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-124709",
           "installed": "3.5.8-r0",
           "package": "libssl3",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.37.0-r32",
+          "id": "CVE-2026-140044",
+          "installed": "1.37.0-r31",
+          "package": "busybox",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.37.0-r32",
+          "id": "CVE-2026-140044",
+          "installed": "1.37.0-r31",
+          "package": "busybox-binsh",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.37.0-r32",
+          "id": "CVE-2026-140044",
+          "installed": "1.37.0-r31",
+          "package": "ssl_client",
           "severity": "High"
         },
         {
@@ -16299,14 +16376,14 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-84786",
           "installed": "3.5.8-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-84786",
           "installed": "3.5.8-r0",
           "package": "libssl3",
@@ -16416,9 +16493,9 @@
     {
       "counts": {
         "critical": 81,
-        "high": 874,
-        "low": 99,
-        "medium": 1401
+        "high": 878,
+        "low": 108,
+        "medium": 1403
       },
       "digests": [
         "sha256:130241f28d01fa80dfa3b44f7d89781c188d8642ecab9024f079f19f9f82baa0",
@@ -17049,28 +17126,28 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-107493",
           "installed": "3.5.7-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-107493",
           "installed": "3.5.7-r0",
           "package": "libssl3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-107494",
           "installed": "3.5.7-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-107494",
           "installed": "3.5.7-r0",
           "package": "libssl3",
@@ -17742,14 +17819,14 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-121482",
           "installed": "3.5.7-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-121482",
           "installed": "3.5.7-r0",
           "package": "libssl3",
@@ -17777,14 +17854,14 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-124709",
           "installed": "3.5.7-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-124709",
           "installed": "3.5.7-r0",
           "package": "libssl3",
@@ -19932,8 +20009,8 @@
       "counts": {
         "critical": 41,
         "high": 323,
-        "low": 55,
-        "medium": 266
+        "low": 54,
+        "medium": 269
       },
       "digests": [
         "sha256:7536c1009c6ea50dadd2b244165efb357504ca0f2670abefbceb1c773cc7e13d",
@@ -23592,7 +23669,7 @@
         "critical": 1,
         "high": 142,
         "low": 46,
-        "medium": 166
+        "medium": 168
       },
       "digests": [
         "sha256:a8a18afebc8b2b529112c931f193151b712e566b7a49563dc0f328d51f652087",
@@ -24608,7 +24685,7 @@
         "critical": 0,
         "high": 11,
         "low": 7,
-        "medium": 109
+        "medium": 110
       },
       "digests": [
         "sha256:54cb013d76cd1fd6c0a0708f34062ad61c452bb6f016b434c6c33f1a765d2b58",
@@ -24700,7 +24777,7 @@
         "critical": 0,
         "high": 79,
         "low": 18,
-        "medium": 81
+        "medium": 83
       },
       "digests": [
         "sha256:701d27eed8cbd5042c98ec4035146ed036c2390a31ddd9f3f617b4a5e316e12d",
@@ -25266,9 +25343,9 @@
     {
       "counts": {
         "critical": 3,
-        "high": 33,
+        "high": 36,
         "low": 3,
-        "medium": 19
+        "medium": 21
       },
       "digests": [
         "sha256:82f6ff4a7f982960c8aa51617fea3aabc485df6e55cce80d22deb1de36f1bc3c",
@@ -25297,28 +25374,28 @@
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-107493",
           "installed": "3.5.9-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-107493",
           "installed": "3.5.9-r0",
           "package": "libssl3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-107494",
           "installed": "3.5.9-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-107494",
           "installed": "3.5.9-r0",
           "package": "libssl3",
@@ -25353,31 +25430,52 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-121482",
           "installed": "3.5.9-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-121482",
           "installed": "3.5.9-r0",
           "package": "libssl3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-124709",
           "installed": "3.5.9-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-124709",
           "installed": "3.5.9-r0",
           "package": "libssl3",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.37.0-r32",
+          "id": "CVE-2026-140044",
+          "installed": "1.37.0-r31",
+          "package": "busybox",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.37.0-r32",
+          "id": "CVE-2026-140044",
+          "installed": "1.37.0-r31",
+          "package": "busybox-binsh",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.37.0-r32",
+          "id": "CVE-2026-140044",
+          "installed": "1.37.0-r31",
+          "package": "ssl_client",
           "severity": "High"
         },
         {
@@ -25437,14 +25535,14 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-84786",
           "installed": "3.5.9-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-84786",
           "installed": "3.5.9-r0",
           "package": "libssl3",
@@ -25534,8 +25632,8 @@
       "counts": {
         "critical": 28,
         "high": 304,
-        "low": 90,
-        "medium": 510
+        "low": 89,
+        "medium": 515
       },
       "digests": [
         "sha256:3ce2f1f06b5bd75e4a324ba34a93cb69fb74aa1561f48b6c5318537feef66890",
@@ -27871,10 +27969,10 @@
     },
     {
       "counts": {
-        "critical": 1030,
-        "high": 3628,
-        "low": 384,
-        "medium": 3667
+        "critical": 1031,
+        "high": 3632,
+        "low": 383,
+        "medium": 3675
       },
       "digests": [
         "sha256:9912da7d7d9b6ddc0c2d904beb84d24689c1ed9c33b81419eb9008663a92a329",
@@ -30864,6 +30962,13 @@
           "severity": "Critical"
         },
         {
+          "fixed": "7.1.0",
+          "id": "CVE-2026-137199",
+          "installed": "7.0.6",
+          "package": "cross-spawn",
+          "severity": "Critical"
+        },
+        {
           "fixed": "150.0.7871.46-1~deb12u1",
           "id": "CVE-2026-13775",
           "installed": "148.0.7778.178-1~deb12u1",
@@ -31372,13 +31477,6 @@
           "id": "CVE-2026-14093",
           "installed": "148.0.7778.178-1~deb12u1",
           "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": "150.0.7871.46-1~deb12u1",
-          "id": "CVE-2026-14093",
-          "installed": "148.0.7778.178-1~deb12u1",
-          "package": "chromium-common",
           "severity": "Critical"
         }
       ],
@@ -31387,9 +31485,9 @@
     {
       "counts": {
         "critical": 16,
-        "high": 78,
+        "high": 81,
         "low": 12,
-        "medium": 64
+        "medium": 67
       },
       "digests": [
         "sha256:cd9678e37413b986d0ab9ca661570e1512126a734f74e14b79dbb7fb47fd30f1",
@@ -31509,7 +31607,7 @@
           "severity": "Critical"
         },
         {
-          "fixed": "33.7.2",
+          "fixed": "33.7.2-android",
           "id": "CVE-2026-102554",
           "installed": "33.5.0-jre",
           "package": "guava",
@@ -31530,42 +31628,42 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-107493",
           "installed": "3.5.9-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-107493",
           "installed": "3.5.9-r0",
           "package": "libssl3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-107493",
           "installed": "3.5.9-r0",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-107494",
           "installed": "3.5.9-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-107494",
           "installed": "3.5.9-r0",
           "package": "libssl3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-107494",
           "installed": "3.5.9-r0",
           "package": "openssl",
@@ -31705,45 +31803,66 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-121482",
           "installed": "3.5.9-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-121482",
           "installed": "3.5.9-r0",
           "package": "libssl3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-121482",
           "installed": "3.5.9-r0",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-124709",
           "installed": "3.5.9-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-124709",
           "installed": "3.5.9-r0",
           "package": "libssl3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-124709",
           "installed": "3.5.9-r0",
           "package": "openssl",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.37.0-r32",
+          "id": "CVE-2026-140044",
+          "installed": "1.37.0-r31",
+          "package": "busybox",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.37.0-r32",
+          "id": "CVE-2026-140044",
+          "installed": "1.37.0-r31",
+          "package": "busybox-binsh",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.37.0-r32",
+          "id": "CVE-2026-140044",
+          "installed": "1.37.0-r31",
+          "package": "ssl_client",
           "severity": "High"
         },
         {
@@ -31754,21 +31873,21 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-84786",
           "installed": "3.5.9-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-84786",
           "installed": "3.5.9-r0",
           "package": "libssl3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-84786",
           "installed": "3.5.9-r0",
           "package": "openssl",
@@ -33108,7 +33227,7 @@
         "critical": 0,
         "high": 88,
         "low": 25,
-        "medium": 91
+        "medium": 93
       },
       "digests": [
         "sha256:418652cfb58ef879d4978c33553735d7147016032d5aefaa14c828e611eb9dfd",
@@ -33736,10 +33855,10 @@
     },
     {
       "counts": {
-        "critical": 9,
-        "high": 96,
+        "critical": 10,
+        "high": 97,
         "low": 24,
-        "medium": 143
+        "medium": 148
       },
       "digests": [
         "sha256:24645e971da6bb1a1f953d6859e307a0b29be1e8b4130a35b3220c209b5b860c",
@@ -33765,6 +33884,13 @@
           "id": "CVE-2026-13221",
           "installed": "5.36.0-7+deb12u3",
           "package": "perl-base",
+          "severity": "Critical"
+        },
+        {
+          "fixed": "7.1.0",
+          "id": "CVE-2026-137199",
+          "installed": "7.0.6",
+          "package": "cross-spawn",
           "severity": "Critical"
         },
         {
@@ -34101,6 +34227,13 @@
           "id": "CVE-2026-13149",
           "installed": "2.0.3",
           "package": "brace-expansion",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140252",
+          "installed": "7.5.22",
+          "package": "tar",
           "severity": "High"
         },
         {
@@ -34487,9 +34620,9 @@
     {
       "counts": {
         "critical": 24,
-        "high": 620,
-        "low": 78,
-        "medium": 1169
+        "high": 625,
+        "low": 86,
+        "medium": 1173
       },
       "digests": [
         "sha256:4a1029867755efae922b562be89d4a842e7325f486f506c47241eab60fa9b431",
@@ -34805,28 +34938,28 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-107493",
           "installed": "3.5.8-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-107493",
           "installed": "3.5.8-r0",
           "package": "libssl3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-107494",
           "installed": "3.5.8-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-107494",
           "installed": "3.5.8-r0",
           "package": "libssl3",
@@ -35036,14 +35169,14 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-121482",
           "installed": "3.5.8-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-121482",
           "installed": "3.5.8-r0",
           "package": "libssl3",
@@ -35092,14 +35225,14 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-124709",
           "installed": "3.5.8-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-124709",
           "installed": "3.5.8-r0",
           "package": "libssl3",
@@ -37584,6 +37717,13 @@
           "severity": "High"
         },
         {
+          "fixed": "6.6.12",
+          "id": "CVE-2026-137200",
+          "installed": "6.5.4",
+          "package": "engine.io",
+          "severity": "High"
+        },
+        {
           "fixed": null,
           "id": "CVE-2026-137907",
           "installed": "8.1.2-r0",
@@ -37637,6 +37777,34 @@
           "id": "CVE-2026-137907",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.23.0",
+          "id": "CVE-2026-140009",
+          "installed": "8.11.0",
+          "package": "ws",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.37.0-r32",
+          "id": "CVE-2026-140044",
+          "installed": "1.37.0-r31",
+          "package": "busybox",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.37.0-r32",
+          "id": "CVE-2026-140044",
+          "installed": "1.37.0-r31",
+          "package": "busybox-binsh",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.37.0-r32",
+          "id": "CVE-2026-140044",
+          "installed": "1.37.0-r31",
+          "package": "ssl_client",
           "severity": "High"
         },
         {
@@ -37960,41 +38128,6 @@
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
           "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-64832",
-          "installed": "8.1.2-r0",
-          "package": "ffmpeg",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-64832",
-          "installed": "8.1.2-r0",
-          "package": "ffmpeg-libavcodec",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-64832",
-          "installed": "8.1.2-r0",
-          "package": "ffmpeg-libavdevice",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-64832",
-          "installed": "8.1.2-r0",
-          "package": "ffmpeg-libavfilter",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-64832",
-          "installed": "8.1.2-r0",
-          "package": "ffmpeg-libavformat",
-          "severity": "High"
         }
       ],
       "reference": "ghcr.io/advplyr/audiobookshelf:2.37.1"
@@ -38002,9 +38135,9 @@
     {
       "counts": {
         "critical": 1,
-        "high": 22,
+        "high": 25,
         "low": 0,
-        "medium": 12
+        "medium": 14
       },
       "digests": [
         "sha256:1c1bda89291dff96ea8aa5a760ae644413c3526302fbf25f996a2987eaf0db78",
@@ -38019,28 +38152,28 @@
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-107493",
           "installed": "3.5.9-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-107493",
           "installed": "3.5.9-r0",
           "package": "libssl3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-107494",
           "installed": "3.5.9-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-107494",
           "installed": "3.5.9-r0",
           "package": "libssl3",
@@ -38082,31 +38215,52 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-121482",
           "installed": "3.5.9-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-121482",
           "installed": "3.5.9-r0",
           "package": "libssl3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-124709",
           "installed": "3.5.9-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-124709",
           "installed": "3.5.9-r0",
           "package": "libssl3",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.37.0-r32",
+          "id": "CVE-2026-140044",
+          "installed": "1.37.0-r31",
+          "package": "busybox",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.37.0-r32",
+          "id": "CVE-2026-140044",
+          "installed": "1.37.0-r31",
+          "package": "busybox-binsh",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.37.0-r32",
+          "id": "CVE-2026-140044",
+          "installed": "1.37.0-r31",
+          "package": "ssl_client",
           "severity": "High"
         },
         {
@@ -38117,14 +38271,14 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-84786",
           "installed": "3.5.9-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-84786",
           "installed": "3.5.9-r0",
           "package": "libssl3",
@@ -38180,7 +38334,7 @@
         "critical": 29,
         "high": 225,
         "low": 21,
-        "medium": 157
+        "medium": 159
       },
       "digests": [
         "sha256:dfaefaea21028ea3024b708330b0aed27c4a448a49a3e174e49962f3e0789fc4",
@@ -39971,9 +40125,9 @@
     {
       "counts": {
         "critical": 18,
-        "high": 106,
+        "high": 110,
         "low": 28,
-        "medium": 52
+        "medium": 54
       },
       "digests": [
         "sha256:1de3b99b9e3e080ba73b4028324b425274ad00d676803603f7f19efdc416045b",
@@ -40128,28 +40282,28 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-107493",
           "installed": "3.5.8-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-107493",
           "installed": "3.5.8-r0",
           "package": "libssl3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-107494",
           "installed": "3.5.8-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-107494",
           "installed": "3.5.8-r0",
           "package": "libssl3",
@@ -40324,14 +40478,14 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-121482",
           "installed": "3.5.8-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-121482",
           "installed": "3.5.8-r0",
           "package": "libssl3",
@@ -40387,17 +40541,38 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-124709",
           "installed": "3.5.8-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.9-r2",
           "id": "CVE-2026-124709",
           "installed": "3.5.8-r0",
           "package": "libssl3",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.37.0-r32",
+          "id": "CVE-2026-140044",
+          "installed": "1.37.0-r31",
+          "package": "busybox",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.37.0-r32",
+          "id": "CVE-2026-140044",
+          "installed": "1.37.0-r31",
+          "package": "busybox-binsh",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.37.0-r32",
+          "id": "CVE-2026-140044",
+          "installed": "1.37.0-r31",
+          "package": "ssl_client",
           "severity": "High"
         },
         {
@@ -40506,14 +40681,14 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-84786",
           "installed": "3.5.8-r0",
           "package": "libcrypto3",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-r0",
           "id": "CVE-2026-84786",
           "installed": "3.5.8-r0",
           "package": "libssl3",
@@ -40847,6 +41022,13 @@
           "installed": "go1.27.1",
           "package": "stdlib",
           "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "GHSA-8r27-mm5g-38ww",
+          "installed": "v0.0.0-20190502131153-809d4375e1fb",
+          "package": "github.com/blakesmith/ar",
+          "severity": "High"
         }
       ],
       "reference": "ghcr.io/go-gitea/gitea:28.1.0"
@@ -40855,8 +41037,8 @@
       "counts": {
         "critical": 61,
         "high": 901,
-        "low": 115,
-        "medium": 1457
+        "low": 114,
+        "medium": 1462
       },
       "digests": [
         "sha256:1994d77ab18293108c449f2429fdf7877f69d56b61110da16812902223fbff7d",
@@ -44370,7 +44552,7 @@
       "counts": {
         "critical": 35,
         "high": 264,
-        "low": 147,
+        "low": 149,
         "medium": 3200
       },
       "digests": [
@@ -44813,7 +44995,7 @@
           "severity": "High"
         },
         {
-          "fixed": "33.7.2",
+          "fixed": "33.7.2-android",
           "id": "CVE-2026-102554",
           "installed": "33.6.0-jre",
           "package": "guava",
@@ -48672,11 +48854,11 @@
     }
   ],
   "omitted": {
-    "critical": 530,
-    "high": 7059
+    "critical": 531,
+    "high": 7084
   },
   "scanner": {
-    "dbBuilt": "2026-12-01T06:28:10Z",
+    "dbBuilt": "2026-12-02T06:27:14Z",
     "name": "grype",
     "version": "0.120.1"
   },
