@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-03T03:27:54Z",
+  "generated": "2026-12-04T05:10:01Z",
   "images": [
     {
       "counts": {
         "critical": 44,
-        "high": 263,
+        "high": 255,
         "low": 45,
         "medium": 304
       },
@@ -1793,62 +1793,6 @@
         },
         {
           "fixed": null,
-          "id": "CVE-2026-78410",
-          "installed": "1:2.38.1-5+deb12u3",
-          "package": "bsdutils",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-78410",
-          "installed": "2.38.1-5+deb12u3",
-          "package": "libblkid1",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-78410",
-          "installed": "2.38.1-5+deb12u3",
-          "package": "libmount1",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-78410",
-          "installed": "2.38.1-5+deb12u3",
-          "package": "libsmartcols1",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-78410",
-          "installed": "2.38.1-5+deb12u3",
-          "package": "libuuid1",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-78410",
-          "installed": "2.38.1-5+deb12u3",
-          "package": "mount",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-78410",
-          "installed": "2.38.1-5+deb12u3",
-          "package": "util-linux",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-78410",
-          "installed": "2.38.1-5+deb12u3",
-          "package": "util-linux-extra",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
           "id": "CVE-2026-80230",
           "installed": "7.88.1-10+deb12u8",
           "package": "curl",
@@ -2170,7 +2114,7 @@
         "critical": 0,
         "high": 3,
         "low": 26,
-        "medium": 246
+        "medium": 247
       },
       "digests": [
         "sha256:387ebbcca253026def04dc79e83d2323ac7d97bf309ddd090a8a3c702573e01a",
@@ -6757,7 +6701,7 @@
     {
       "counts": {
         "critical": 17,
-        "high": 217,
+        "high": 223,
         "low": 44,
         "medium": 231
       },
@@ -7506,6 +7450,48 @@
           "id": "CVE-2026-137992",
           "installed": "2.9.0-1~deb13u1",
           "package": "libexpat1",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141382",
+          "installed": "4.98.2-1+deb13u5",
+          "package": "exim4-base",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141382",
+          "installed": "4.98.2-1+deb13u5",
+          "package": "exim4-config",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141382",
+          "installed": "4.98.2-1+deb13u5",
+          "package": "exim4-daemon-light",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141595",
+          "installed": "2.9.0-1~deb13u1",
+          "package": "libexpat1",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141596",
+          "installed": "2.9.0-1~deb13u1",
+          "package": "libexpat1",
+          "severity": "High"
+        },
+        {
+          "fixed": "13.38.0",
+          "id": "CVE-2026-142612",
+          "installed": "v13.35.0",
+          "package": "laravel/framework",
           "severity": "High"
         },
         {
@@ -8410,9 +8396,9 @@
     {
       "counts": {
         "critical": 486,
-        "high": 2090,
+        "high": 2100,
         "low": 264,
-        "medium": 2214
+        "medium": 2213
       },
       "digests": [
         "sha256:3922767afb52a5777759fd8b28a3c9eee864daea96018a791f2429eae2a76571",
@@ -11925,7 +11911,7 @@
     {
       "counts": {
         "critical": 108,
-        "high": 329,
+        "high": 331,
         "low": 26,
         "medium": 243
       },
@@ -13918,6 +13904,20 @@
         {
           "fixed": null,
           "id": "CVE-2026-137992",
+          "installed": "2.8.3-1~deb13u1",
+          "package": "libexpat1",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141595",
+          "installed": "2.8.3-1~deb13u1",
+          "package": "libexpat1",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141596",
           "installed": "2.8.3-1~deb13u1",
           "package": "libexpat1",
           "severity": "High"
@@ -16493,9 +16493,9 @@
     {
       "counts": {
         "critical": 81,
-        "high": 878,
+        "high": 879,
         "low": 108,
-        "medium": 1403
+        "medium": 1405
       },
       "digests": [
         "sha256:130241f28d01fa80dfa3b44f7d89781c188d8642ecab9024f079f19f9f82baa0",
@@ -16615,7 +16615,7 @@
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135736",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
@@ -16629,56 +16629,56 @@
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135736",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135736",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135736",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135736",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135736",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135736",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135736",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135743",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
@@ -16692,49 +16692,49 @@
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135743",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135743",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135743",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135743",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135743",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135743",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135743",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
@@ -17224,7 +17224,7 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-107696",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
@@ -17238,49 +17238,49 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-107696",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-107696",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-107696",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-107696",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-107696",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-107696",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-107696",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
@@ -18050,7 +18050,7 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125202",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
@@ -18064,49 +18064,49 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125202",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125202",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125202",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125202",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125202",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125202",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125202",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
@@ -18169,7 +18169,7 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125204",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
@@ -18183,49 +18183,49 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125204",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125204",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125204",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125204",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125204",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125204",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125204",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
@@ -18540,7 +18540,7 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125213",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
@@ -18554,49 +18554,49 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125213",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125213",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125213",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125213",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125213",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125213",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125213",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
@@ -18666,7 +18666,7 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125218",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
@@ -18680,56 +18680,56 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125218",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125218",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125218",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125218",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125218",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125218",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125218",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125219",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
@@ -18743,56 +18743,56 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125219",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125219",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125219",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125219",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125219",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125219",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125219",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125222",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
@@ -18806,56 +18806,56 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125222",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125222",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125222",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125222",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125222",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125222",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125222",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125227",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
@@ -18869,56 +18869,56 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125227",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125227",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125227",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125227",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125227",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125227",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125227",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125229",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
@@ -18932,56 +18932,56 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125229",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125229",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125229",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125229",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125229",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125229",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125229",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125233",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
@@ -18995,56 +18995,56 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125233",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125233",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125233",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125233",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125233",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125233",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125233",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125235",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
@@ -19058,49 +19058,49 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125235",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125235",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125235",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125235",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125235",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125235",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125235",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
@@ -19170,7 +19170,7 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125241",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
@@ -19184,49 +19184,49 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125241",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125241",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125241",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125241",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125241",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125241",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125241",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
@@ -19296,7 +19296,7 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125249",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
@@ -19310,56 +19310,56 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125249",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125249",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125249",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125249",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125249",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125249",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125249",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125250",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
@@ -19373,56 +19373,56 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125250",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125250",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125250",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125250",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125250",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125250",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125250",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125251",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
@@ -19436,49 +19436,49 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125251",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125251",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125251",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125251",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125251",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125251",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125251",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
@@ -19548,7 +19548,7 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125257",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
@@ -19562,56 +19562,56 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125257",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125257",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125257",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125257",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125257",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125257",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125257",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125259",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
@@ -19625,56 +19625,56 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125259",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125259",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125259",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125259",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125259",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125259",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125259",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125260",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
@@ -19688,49 +19688,49 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125260",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125260",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125260",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125260",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125260",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125260",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125260",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
@@ -19856,7 +19856,7 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125269",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
@@ -19870,49 +19870,49 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125269",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125269",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125269",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125269",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125269",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125269",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125269",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
@@ -19989,16 +19989,16 @@
           "severity": "High"
         },
         {
-          "fixed": null,
-          "id": "CVE-2026-135706",
-          "installed": "8.1.2-r0",
-          "package": "ffmpeg",
+          "fixed": "3.1.13",
+          "id": "CVE-2026-135392",
+          "installed": "v3.0.10",
+          "package": "github.com/pion/dtls/v3",
           "severity": "High"
         },
         {
-          "fixed": "9.1",
+          "fixed": null,
           "id": "CVE-2026-135706",
-          "installed": "9.0.2",
+          "installed": "8.1.2-r0",
           "package": "ffmpeg",
           "severity": "High"
         }
@@ -20008,7 +20008,7 @@
     {
       "counts": {
         "critical": 41,
-        "high": 323,
+        "high": 325,
         "low": 54,
         "medium": 269
       },
@@ -20825,6 +20825,20 @@
         {
           "fixed": null,
           "id": "CVE-2026-137992",
+          "installed": "2.7.1-2",
+          "package": "libexpat1",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141595",
+          "installed": "2.7.1-2",
+          "package": "libexpat1",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141596",
           "installed": "2.7.1-2",
           "package": "libexpat1",
           "severity": "High"
@@ -22573,7 +22587,7 @@
         "critical": 2,
         "high": 22,
         "low": 55,
-        "medium": 454
+        "medium": 445
       },
       "digests": [
         "sha256:19ecfcc825f5925fdc7142a605335a54fd83fb0101be1232b6f5062cee01f785",
@@ -22756,7 +22770,7 @@
         "critical": 14,
         "high": 78,
         "low": 79,
-        "medium": 397
+        "medium": 398
       },
       "digests": [
         "sha256:89fd95ee2942880ca00eae964266958a394421ddbdf69bca62e38afc55f5900e",
@@ -23429,7 +23443,7 @@
         "critical": 2,
         "high": 19,
         "low": 16,
-        "medium": 230
+        "medium": 226
       },
       "digests": [
         "sha256:a18a67668df9389cbfe49d81ca9bd20428fa6b82ce9ae0b79961dadf56281493",
@@ -24685,7 +24699,7 @@
         "critical": 0,
         "high": 11,
         "low": 7,
-        "medium": 110
+        "medium": 112
       },
       "digests": [
         "sha256:54cb013d76cd1fd6c0a0708f34062ad61c452bb6f016b434c6c33f1a765d2b58",
@@ -25631,9 +25645,9 @@
     {
       "counts": {
         "critical": 28,
-        "high": 304,
-        "low": 89,
-        "medium": 515
+        "high": 312,
+        "low": 116,
+        "medium": 561
       },
       "digests": [
         "sha256:3ce2f1f06b5bd75e4a324ba34a93cb69fb74aa1561f48b6c5318537feef66890",
@@ -26901,6 +26915,62 @@
           "severity": "High"
         },
         {
+          "fixed": null,
+          "id": "CVE-2026-140370",
+          "installed": "8:7.1.1.43+dfsg1-1+deb13u12",
+          "package": "imagemagick-7-common",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-140370",
+          "installed": "8:7.1.1.43+dfsg1-1+deb13u12",
+          "package": "libmagickcore-7.q16-10",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-140370",
+          "installed": "8:7.1.1.43+dfsg1-1+deb13u12",
+          "package": "libmagickwand-7.q16-10",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-140374",
+          "installed": "8:7.1.1.43+dfsg1-1+deb13u12",
+          "package": "imagemagick-7-common",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-140374",
+          "installed": "8:7.1.1.43+dfsg1-1+deb13u12",
+          "package": "libmagickcore-7.q16-10",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-140374",
+          "installed": "8:7.1.1.43+dfsg1-1+deb13u12",
+          "package": "libmagickwand-7.q16-10",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141595",
+          "installed": "2.9.0-1~deb13u1",
+          "package": "libexpat1",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141596",
+          "installed": "2.9.0-1~deb13u1",
+          "package": "libexpat1",
+          "severity": "High"
+        },
+        {
           "fixed": "2.41-12+deb13u5",
           "id": "CVE-2026-19499",
           "installed": "2.41-12+deb13u4",
@@ -27970,7 +28040,7 @@
     {
       "counts": {
         "critical": 1031,
-        "high": 3632,
+        "high": 3650,
         "low": 383,
         "medium": 3675
       },
@@ -32181,7 +32251,7 @@
         "critical": 4,
         "high": 36,
         "low": 10,
-        "medium": 152
+        "medium": 154
       },
       "digests": [
         "sha256:56587518b22609f472d56847251d1453a2796aea8a1cb84b7ce22ff9adad77ce",
@@ -33856,9 +33926,9 @@
     {
       "counts": {
         "critical": 10,
-        "high": 97,
+        "high": 122,
         "low": 24,
-        "medium": 148
+        "medium": 150
       },
       "digests": [
         "sha256:24645e971da6bb1a1f953d6859e307a0b29be1e8b4130a35b3220c209b5b860c",
@@ -34231,6 +34301,237 @@
         },
         {
           "fixed": "8.0.0",
+          "id": "CVE-2026-140230",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140230",
+          "installed": "7.5.22",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140231",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140231",
+          "installed": "7.5.22",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140234",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140234",
+          "installed": "7.5.22",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140235",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140235",
+          "installed": "7.5.22",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140236",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140236",
+          "installed": "7.5.22",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140238",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140238",
+          "installed": "7.5.22",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140239",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140239",
+          "installed": "7.5.22",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.2",
+          "id": "CVE-2026-140240",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.2",
+          "id": "CVE-2026-140240",
+          "installed": "7.5.22",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140241",
+          "installed": "7.5.22",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "7.5.24",
+          "id": "CVE-2026-140242",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "7.5.24",
+          "id": "CVE-2026-140242",
+          "installed": "7.5.22",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140244",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140244",
+          "installed": "7.5.22",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140245",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140245",
+          "installed": "7.5.22",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140246",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140246",
+          "installed": "7.5.22",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140247",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140247",
+          "installed": "7.5.22",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140248",
+          "installed": "7.5.22",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140249",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140249",
+          "installed": "7.5.22",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140250",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140250",
+          "installed": "7.5.22",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140251",
+          "installed": "7.5.22",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
           "id": "CVE-2026-140252",
           "installed": "7.5.22",
           "package": "tar",
@@ -34497,62 +34798,6 @@
         },
         {
           "fixed": null,
-          "id": "CVE-2026-78410",
-          "installed": "1:2.38.1-5+deb12u3",
-          "package": "bsdutils",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-78410",
-          "installed": "2.38.1-5+deb12u3",
-          "package": "libblkid1",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-78410",
-          "installed": "2.38.1-5+deb12u3",
-          "package": "libmount1",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-78410",
-          "installed": "2.38.1-5+deb12u3",
-          "package": "libsmartcols1",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-78410",
-          "installed": "2.38.1-5+deb12u3",
-          "package": "libuuid1",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-78410",
-          "installed": "2.38.1-5+deb12u3",
-          "package": "mount",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-78410",
-          "installed": "2.38.1-5+deb12u3",
-          "package": "util-linux",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-78410",
-          "installed": "2.38.1-5+deb12u3",
-          "package": "util-linux-extra",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
           "id": "CVE-2026-82560",
           "installed": "5.36.0-7+deb12u3",
           "package": "perl-base",
@@ -34620,9 +34865,9 @@
     {
       "counts": {
         "critical": 24,
-        "high": 625,
+        "high": 650,
         "low": 86,
-        "medium": 1173
+        "medium": 1174
       },
       "digests": [
         "sha256:4a1029867755efae922b562be89d4a842e7325f486f506c47241eab60fa9b431",
@@ -34651,112 +34896,112 @@
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135736",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135736",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135736",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135736",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135736",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135736",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135736",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135736",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135743",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135743",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135743",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135743",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135743",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135743",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135743",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135743",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
@@ -35036,56 +35281,56 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-107696",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-107696",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-107696",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-107696",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-107696",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-107696",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-107696",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-107696",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
@@ -35407,56 +35652,56 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125202",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125202",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125202",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125202",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125202",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125202",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125202",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125202",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
@@ -35519,56 +35764,56 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125204",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125204",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125204",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125204",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125204",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125204",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125204",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125204",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
@@ -35855,56 +36100,56 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125213",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125213",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125213",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125213",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125213",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125213",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125213",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125213",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
@@ -35967,392 +36212,392 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125218",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125218",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125218",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125218",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125218",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125218",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125218",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125218",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125219",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125219",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125219",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125219",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125219",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125219",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125219",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125219",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125222",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125222",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125222",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125222",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125222",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125222",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125222",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125222",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125227",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125227",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125227",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125227",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125227",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125227",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125227",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125227",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125229",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125229",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125229",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125229",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125229",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125229",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125229",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125229",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125233",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125233",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125233",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125233",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125233",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125233",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125233",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125233",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125235",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125235",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125235",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125235",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125235",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125235",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125235",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125235",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
@@ -36415,56 +36660,56 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125241",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125241",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125241",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125241",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125241",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125241",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125241",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125241",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
@@ -36527,168 +36772,168 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125249",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125249",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125249",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125249",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125249",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125249",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125249",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125249",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125250",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125250",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125250",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125250",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125250",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125250",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125250",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125250",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125251",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125251",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125251",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125251",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125251",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125251",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125251",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125251",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
@@ -36751,168 +36996,168 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125257",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125257",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125257",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125257",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125257",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125257",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125257",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125257",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125259",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125259",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125259",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125259",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125259",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125259",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125259",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125259",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125260",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125260",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125260",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125260",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125260",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125260",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125260",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125260",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
@@ -37031,56 +37276,56 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125269",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125269",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125269",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125269",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125269",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125269",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125269",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-125269",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
@@ -37213,504 +37458,504 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135722",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135722",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135722",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135722",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135722",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135722",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135722",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135722",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135723",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135723",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135723",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135723",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135723",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135723",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135723",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135723",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135725",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135725",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135725",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135725",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135725",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135725",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135725",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135725",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135734",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135734",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135734",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135734",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135734",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135734",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135734",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135734",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135737",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135737",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135737",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135737",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135737",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135737",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135737",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135737",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135738",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135738",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135738",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135738",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135738",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135738",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135738",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135738",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135739",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135739",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135739",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135739",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135739",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135739",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135739",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135739",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135740",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135740",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135740",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135740",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135740",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135740",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135740",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135740",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135742",
           "installed": "8.1.2-r0",
           "package": "ffmpeg",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135742",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135742",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135742",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavfilter",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135742",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavformat",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135742",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavutil",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135742",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswresample",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8.1.4-r0",
           "id": "CVE-2026-135742",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
@@ -37805,6 +38050,181 @@
           "id": "CVE-2026-140044",
           "installed": "1.37.0-r31",
           "package": "ssl_client",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140230",
+          "installed": "6.1.15",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140230",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140231",
+          "installed": "6.1.15",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140231",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140234",
+          "installed": "6.1.15",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140234",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140235",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140236",
+          "installed": "6.1.15",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140236",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140238",
+          "installed": "6.1.15",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140238",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140239",
+          "installed": "6.1.15",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140239",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.2",
+          "id": "CVE-2026-140240",
+          "installed": "6.1.15",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.2",
+          "id": "CVE-2026-140240",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "7.5.24",
+          "id": "CVE-2026-140242",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140244",
+          "installed": "6.1.15",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140244",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140245",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140246",
+          "installed": "6.1.15",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140246",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140247",
+          "installed": "6.1.15",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140247",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140249",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140250",
+          "installed": "7.5.19",
+          "package": "tar",
           "severity": "High"
         },
         {
@@ -37952,181 +38372,6 @@
           "id": "CVE-2026-44496",
           "installed": "0.27.2",
           "package": "axios",
-          "severity": "High"
-        },
-        {
-          "fixed": "4.18.0",
-          "id": "CVE-2026-4800",
-          "installed": "4.17.21",
-          "package": "lodash",
-          "severity": "High"
-        },
-        {
-          "fixed": "0.1.13",
-          "id": "CVE-2026-4867",
-          "installed": "0.1.7",
-          "package": "path-to-regexp",
-          "severity": "High"
-        },
-        {
-          "fixed": "8.21.0",
-          "id": "CVE-2026-48779",
-          "installed": "8.11.0",
-          "package": "ws",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-54873",
-          "installed": "3.5.8-r0",
-          "package": "libcrypto3",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-54873",
-          "installed": "3.5.8-r0",
-          "package": "libssl3",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-56109",
-          "installed": "1.2.15.3-r0",
-          "package": "alsa-lib",
-          "severity": "High"
-        },
-        {
-          "fixed": "6.6.7",
-          "id": "CVE-2026-59724",
-          "installed": "6.5.4",
-          "package": "engine.io",
-          "severity": "High"
-        },
-        {
-          "fixed": "6.6.7",
-          "id": "CVE-2026-59725",
-          "installed": "6.5.4",
-          "package": "engine.io",
-          "severity": "High"
-        },
-        {
-          "fixed": "7.5.18",
-          "id": "CVE-2026-59874",
-          "installed": "6.1.15",
-          "package": "tar",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-64830",
-          "installed": "8.1.2-r0",
-          "package": "ffmpeg",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-64830",
-          "installed": "8.1.2-r0",
-          "package": "ffmpeg-libavcodec",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-64830",
-          "installed": "8.1.2-r0",
-          "package": "ffmpeg-libavdevice",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-64830",
-          "installed": "8.1.2-r0",
-          "package": "ffmpeg-libavfilter",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-64830",
-          "installed": "8.1.2-r0",
-          "package": "ffmpeg-libavformat",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-64830",
-          "installed": "8.1.2-r0",
-          "package": "ffmpeg-libavutil",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-64830",
-          "installed": "8.1.2-r0",
-          "package": "ffmpeg-libswresample",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-64830",
-          "installed": "8.1.2-r0",
-          "package": "ffmpeg-libswscale",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-64831",
-          "installed": "8.1.2-r0",
-          "package": "ffmpeg",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-64831",
-          "installed": "8.1.2-r0",
-          "package": "ffmpeg-libavcodec",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-64831",
-          "installed": "8.1.2-r0",
-          "package": "ffmpeg-libavdevice",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-64831",
-          "installed": "8.1.2-r0",
-          "package": "ffmpeg-libavfilter",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-64831",
-          "installed": "8.1.2-r0",
-          "package": "ffmpeg-libavformat",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-64831",
-          "installed": "8.1.2-r0",
-          "package": "ffmpeg-libavutil",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-64831",
-          "installed": "8.1.2-r0",
-          "package": "ffmpeg-libswresample",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-64831",
-          "installed": "8.1.2-r0",
-          "package": "ffmpeg-libswscale",
           "severity": "High"
         }
       ],
@@ -41036,9 +41281,9 @@
     {
       "counts": {
         "critical": 61,
-        "high": 901,
+        "high": 903,
         "low": 114,
-        "medium": 1462
+        "medium": 1463
       },
       "digests": [
         "sha256:1994d77ab18293108c449f2429fdf7877f69d56b61110da16812902223fbff7d",
@@ -44553,7 +44798,7 @@
         "critical": 35,
         "high": 264,
         "low": 149,
-        "medium": 3200
+        "medium": 3288
       },
       "digests": [
         "sha256:63859e7302a0533a773655c99071756bbc4a0c710ea3259f1e02671b56cdf8dd",
@@ -46823,7 +47068,7 @@
         "critical": 19,
         "high": 76,
         "low": 103,
-        "medium": 2866
+        "medium": 2843
       },
       "digests": [
         "sha256:05f7c3e37f3ef3e3a28377c36c0c953c8ed3e6fab371b1afbde74f994b21096d",
@@ -47503,7 +47748,7 @@
         "critical": 12,
         "high": 58,
         "low": 103,
-        "medium": 2849
+        "medium": 2826
       },
       "digests": [
         "sha256:3bae1c4713264797c24c1dbd1d4e3abacece147dc42669af61d240083353ecce",
@@ -48008,7 +48253,7 @@
         "critical": 12,
         "high": 65,
         "low": 103,
-        "medium": 2851
+        "medium": 2828
       },
       "digests": [
         "sha256:82c7e35b8f19fd040eeaf4129e0f2baec950d8a11eeba159723ef042f3744bbb",
@@ -48562,7 +48807,7 @@
         "critical": 5,
         "high": 35,
         "low": 23,
-        "medium": 913
+        "medium": 904
       },
       "digests": [
         "sha256:03351170e47f8e04eea9edcc0d14fb3433f4e5ec5d7e64e2012084b80819eb9b",
@@ -48855,10 +49100,10 @@
   ],
   "omitted": {
     "critical": 531,
-    "high": 7084
+    "high": 7140
   },
   "scanner": {
-    "dbBuilt": "2026-12-02T06:27:14Z",
+    "dbBuilt": "2026-12-03T06:27:31Z",
     "name": "grype",
     "version": "0.120.1"
   },
