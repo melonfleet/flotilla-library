@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-04T05:10:01Z",
+  "generated": "2026-12-05T12:59:31Z",
   "images": [
     {
       "counts": {
         "critical": 44,
         "high": 255,
-        "low": 45,
-        "medium": 304
+        "low": 68,
+        "medium": 307
       },
       "digests": [
         "sha256:7c2ac97dfc3881daf4a5a4b6c50c9b7848f504e4eec26edf61c7a8a6ab2a0ba3",
@@ -116,6 +116,13 @@
           "id": "CVE-2026-13221",
           "installed": "5.36.0-7+deb12u1",
           "package": "perl-base",
+          "severity": "Critical"
+        },
+        {
+          "fixed": "2026.10.18",
+          "id": "CVE-2026-144304",
+          "installed": "2024.12.14",
+          "package": "certifi",
           "severity": "Critical"
         },
         {
@@ -312,13 +319,6 @@
           "id": "CVE-2026-92388",
           "installed": "7.88.1-10+deb12u8",
           "package": "libcurl4",
-          "severity": "Critical"
-        },
-        {
-          "fixed": "2026.10.18",
-          "id": "GHSA-6q48-6c7w-9gw2",
-          "installed": "2024.12.14",
-          "package": "certifi",
           "severity": "Critical"
         },
         {
@@ -2114,7 +2114,7 @@
         "critical": 0,
         "high": 3,
         "low": 26,
-        "medium": 247
+        "medium": 233
       },
       "digests": [
         "sha256:387ebbcca253026def04dc79e83d2323ac7d97bf309ddd090a8a3c702573e01a",
@@ -5729,6 +5729,13 @@
           "severity": "Critical"
         },
         {
+          "fixed": "2026.10.18",
+          "id": "CVE-2026-144304",
+          "installed": "2026.7.22",
+          "package": "certifi",
+          "severity": "Critical"
+        },
+        {
           "fixed": "3.10.22, 3.11.17, 3.12.15",
           "id": "CVE-2026-19445",
           "installed": "3.14.7",
@@ -5803,13 +5810,6 @@
           "id": "CVE-2026-96760",
           "installed": "1.8.0",
           "package": "authlib",
-          "severity": "Critical"
-        },
-        {
-          "fixed": "2026.10.18",
-          "id": "GHSA-6q48-6c7w-9gw2",
-          "installed": "2026.7.22",
-          "package": "certifi",
           "severity": "Critical"
         },
         {
@@ -6701,9 +6701,9 @@
     {
       "counts": {
         "critical": 17,
-        "high": 223,
-        "low": 44,
-        "medium": 231
+        "high": 224,
+        "low": 45,
+        "medium": 248
       },
       "digests": [
         "sha256:10bbe21fbdc68b8fa955d85827aeed197ab46d62c8c745e949d322b9f4b73ff5",
@@ -7012,63 +7012,63 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107493",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107493",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107493",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107494",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107494",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107494",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107496",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107496",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107496",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
@@ -7362,21 +7362,21 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-121482",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-121482",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-121482",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
@@ -7390,21 +7390,21 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-124709",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-124709",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-124709",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
@@ -7485,6 +7485,13 @@
           "id": "CVE-2026-141596",
           "installed": "2.9.0-1~deb13u1",
           "package": "libexpat1",
+          "severity": "High"
+        },
+        {
+          "fixed": "13.44.1",
+          "id": "CVE-2026-142610",
+          "installed": "v13.35.0",
+          "package": "laravel/framework",
           "severity": "High"
         },
         {
@@ -7894,21 +7901,21 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-84786",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-84786",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-84786",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
@@ -8034,21 +8041,21 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-88823",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-88823",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-88823",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
@@ -8349,42 +8356,42 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95691",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95691",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95691",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95692",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95692",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95692",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
@@ -8396,9 +8403,9 @@
     {
       "counts": {
         "critical": 486,
-        "high": 2100,
+        "high": 2105,
         "low": 264,
-        "medium": 2213
+        "medium": 2221
       },
       "digests": [
         "sha256:3922767afb52a5777759fd8b28a3c9eee864daea96018a791f2429eae2a76571",
@@ -11913,7 +11920,7 @@
         "critical": 108,
         "high": 331,
         "low": 26,
-        "medium": 243
+        "medium": 247
       },
       "digests": [
         "sha256:48b63b9bc3d042a1301c32971b01af8841c7f059b452589c5bf77f475ba44c61",
@@ -12782,63 +12789,63 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107493",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107493",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107493",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107494",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107494",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107494",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107496",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107496",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107496",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
@@ -13461,42 +13468,42 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-121482",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-121482",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-121482",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-124709",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-124709",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-124709",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
@@ -14665,21 +14672,21 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-84786",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-84786",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-84786",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
@@ -14777,21 +14784,21 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-88823",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-88823",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-88823",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
@@ -14952,42 +14959,42 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95691",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95691",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95691",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95692",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95692",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95692",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
@@ -14999,7 +15006,7 @@
     {
       "counts": {
         "critical": 21,
-        "high": 104,
+        "high": 102,
         "low": 11,
         "medium": 42
       },
@@ -15335,20 +15342,6 @@
           "id": "CVE-2026-140044",
           "installed": "1.37.0-r31",
           "package": "ssl_client",
-          "severity": "High"
-        },
-        {
-          "fixed": "2.8.4",
-          "id": "CVE-2026-21728",
-          "installed": "v1.5.1-0.20260910130453-bcfe9f230c1d",
-          "package": "github.com/grafana/tempo",
-          "severity": "High"
-        },
-        {
-          "fixed": "2.10.3",
-          "id": "CVE-2026-28377",
-          "installed": "v1.5.1-0.20260910130453-bcfe9f230c1d",
-          "package": "github.com/grafana/tempo",
           "severity": "High"
         },
         {
@@ -16492,10 +16485,10 @@
     },
     {
       "counts": {
-        "critical": 81,
-        "high": 879,
-        "low": 108,
-        "medium": 1405
+        "critical": 82,
+        "high": 880,
+        "low": 131,
+        "medium": 1410
       },
       "digests": [
         "sha256:130241f28d01fa80dfa3b44f7d89781c188d8642ecab9024f079f19f9f82baa0",
@@ -16610,6 +16603,13 @@
         {
           "fixed": "3.1.13",
           "id": "CVE-2026-135388",
+          "installed": "v3.0.10",
+          "package": "github.com/pion/dtls/v3",
+          "severity": "Critical"
+        },
+        {
+          "fixed": "3.1.14",
+          "id": "CVE-2026-135389",
           "installed": "v3.0.10",
           "package": "github.com/pion/dtls/v3",
           "severity": "Critical"
@@ -16738,6 +16738,13 @@
           "id": "CVE-2026-135743",
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libswscale",
+          "severity": "Critical"
+        },
+        {
+          "fixed": "2026.10.18",
+          "id": "CVE-2026-144304",
+          "installed": "2026.7.22",
+          "package": "certifi",
           "severity": "Critical"
         },
         {
@@ -17053,13 +17060,6 @@
           "id": "CVE-2026-96760",
           "installed": "1.7.2",
           "package": "authlib",
-          "severity": "Critical"
-        },
-        {
-          "fixed": "2026.10.18",
-          "id": "GHSA-6q48-6c7w-9gw2",
-          "installed": "2026.7.22",
-          "package": "certifi",
           "severity": "Critical"
         },
         {
@@ -19989,17 +19989,10 @@
           "severity": "High"
         },
         {
-          "fixed": "3.1.13",
-          "id": "CVE-2026-135392",
+          "fixed": "3.1.14",
+          "id": "CVE-2026-135390",
           "installed": "v3.0.10",
           "package": "github.com/pion/dtls/v3",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-135706",
-          "installed": "8.1.2-r0",
-          "package": "ffmpeg",
           "severity": "High"
         }
       ],
@@ -20010,7 +20003,7 @@
         "critical": 41,
         "high": 325,
         "low": 54,
-        "medium": 269
+        "medium": 270
       },
       "digests": [
         "sha256:7536c1009c6ea50dadd2b244165efb357504ca0f2670abefbceb1c773cc7e13d",
@@ -20396,63 +20389,63 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107493",
           "installed": "3.5.6-1~deb13u1",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107493",
           "installed": "3.5.6-1~deb13u1",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107493",
           "installed": "3.5.6-1~deb13u1",
           "package": "openssl-provider-legacy",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107494",
           "installed": "3.5.6-1~deb13u1",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107494",
           "installed": "3.5.6-1~deb13u1",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107494",
           "installed": "3.5.6-1~deb13u1",
           "package": "openssl-provider-legacy",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107496",
           "installed": "3.5.6-1~deb13u1",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107496",
           "installed": "3.5.6-1~deb13u1",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107496",
           "installed": "3.5.6-1~deb13u1",
           "package": "openssl-provider-legacy",
@@ -20767,42 +20760,42 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-121482",
           "installed": "3.5.6-1~deb13u1",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-121482",
           "installed": "3.5.6-1~deb13u1",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-121482",
           "installed": "3.5.6-1~deb13u1",
           "package": "openssl-provider-legacy",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-124709",
           "installed": "3.5.6-1~deb13u1",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-124709",
           "installed": "3.5.6-1~deb13u1",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-124709",
           "installed": "3.5.6-1~deb13u1",
           "package": "openssl-provider-legacy",
@@ -22132,21 +22125,21 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-84786",
           "installed": "3.5.6-1~deb13u1",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-84786",
           "installed": "3.5.6-1~deb13u1",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-84786",
           "installed": "3.5.6-1~deb13u1",
           "package": "openssl-provider-legacy",
@@ -22307,21 +22300,21 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-88823",
           "installed": "3.5.6-1~deb13u1",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-88823",
           "installed": "3.5.6-1~deb13u1",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-88823",
           "installed": "3.5.6-1~deb13u1",
           "package": "openssl-provider-legacy",
@@ -22538,42 +22531,42 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95691",
           "installed": "3.5.6-1~deb13u1",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95691",
           "installed": "3.5.6-1~deb13u1",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95691",
           "installed": "3.5.6-1~deb13u1",
           "package": "openssl-provider-legacy",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95692",
           "installed": "3.5.6-1~deb13u1",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95692",
           "installed": "3.5.6-1~deb13u1",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95692",
           "installed": "3.5.6-1~deb13u1",
           "package": "openssl-provider-legacy",
@@ -22587,7 +22580,7 @@
         "critical": 2,
         "high": 22,
         "low": 55,
-        "medium": 445
+        "medium": 439
       },
       "digests": [
         "sha256:19ecfcc825f5925fdc7142a605335a54fd83fb0101be1232b6f5062cee01f785",
@@ -22770,7 +22763,7 @@
         "critical": 14,
         "high": 78,
         "low": 79,
-        "medium": 398
+        "medium": 385
       },
       "digests": [
         "sha256:89fd95ee2942880ca00eae964266958a394421ddbdf69bca62e38afc55f5900e",
@@ -23429,7 +23422,7 @@
         "critical": 0,
         "high": 0,
         "low": 8,
-        "medium": 1432
+        "medium": 1426
       },
       "digests": [
         "sha256:3339b0a9443f11155d966e3a5259641bd48acb0251fdc060744709a2a0408dde",
@@ -23443,7 +23436,7 @@
         "critical": 2,
         "high": 19,
         "low": 16,
-        "medium": 226
+        "medium": 212
       },
       "digests": [
         "sha256:a18a67668df9389cbfe49d81ca9bd20428fa6b82ce9ae0b79961dadf56281493",
@@ -23683,7 +23676,7 @@
         "critical": 1,
         "high": 142,
         "low": 46,
-        "medium": 168
+        "medium": 172
       },
       "digests": [
         "sha256:a8a18afebc8b2b529112c931f193151b712e566b7a49563dc0f328d51f652087",
@@ -23761,63 +23754,63 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107493",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107493",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107493",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107494",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107494",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107494",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107496",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107496",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107496",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
@@ -24041,42 +24034,42 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-121482",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-121482",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-121482",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-124709",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-124709",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-124709",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
@@ -24517,21 +24510,21 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-84786",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-84786",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-84786",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
@@ -24580,21 +24573,21 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-88823",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-88823",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-88823",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
@@ -24650,42 +24643,42 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95691",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95691",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95691",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95692",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95692",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95692",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
@@ -24699,7 +24692,7 @@
         "critical": 0,
         "high": 11,
         "low": 7,
-        "medium": 112
+        "medium": 98
       },
       "digests": [
         "sha256:54cb013d76cd1fd6c0a0708f34062ad61c452bb6f016b434c6c33f1a765d2b58",
@@ -24791,7 +24784,7 @@
         "critical": 0,
         "high": 79,
         "low": 18,
-        "medium": 83
+        "medium": 84
       },
       "digests": [
         "sha256:701d27eed8cbd5042c98ec4035146ed036c2390a31ddd9f3f617b4a5e316e12d",
@@ -24841,42 +24834,42 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107493",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107493",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107494",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107494",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107496",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107496",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
@@ -24918,28 +24911,28 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-121482",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-121482",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-124709",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-124709",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
@@ -25261,14 +25254,14 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-84786",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-84786",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
@@ -25282,14 +25275,14 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-88823",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-88823",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
@@ -25324,28 +25317,28 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95691",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95691",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95692",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95692",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
@@ -25645,9 +25638,9 @@
     {
       "counts": {
         "critical": 28,
-        "high": 312,
+        "high": 321,
         "low": 116,
-        "medium": 561
+        "medium": 559
       },
       "digests": [
         "sha256:3ce2f1f06b5bd75e4a324ba34a93cb69fb74aa1561f48b6c5318537feef66890",
@@ -26229,63 +26222,63 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107493",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107493",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107493",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107494",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107494",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107494",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107496",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107496",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107496",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
@@ -26775,21 +26768,21 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-121482",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-121482",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-121482",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
@@ -26817,21 +26810,21 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-124709",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-124709",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-124709",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
@@ -26937,6 +26930,48 @@
         },
         {
           "fixed": null,
+          "id": "CVE-2026-140372",
+          "installed": "8:7.1.1.43+dfsg1-1+deb13u12",
+          "package": "imagemagick-7-common",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-140372",
+          "installed": "8:7.1.1.43+dfsg1-1+deb13u12",
+          "package": "libmagickcore-7.q16-10",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-140372",
+          "installed": "8:7.1.1.43+dfsg1-1+deb13u12",
+          "package": "libmagickwand-7.q16-10",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-140373",
+          "installed": "8:7.1.1.43+dfsg1-1+deb13u12",
+          "package": "imagemagick-7-common",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-140373",
+          "installed": "8:7.1.1.43+dfsg1-1+deb13u12",
+          "package": "libmagickcore-7.q16-10",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-140373",
+          "installed": "8:7.1.1.43+dfsg1-1+deb13u12",
+          "package": "libmagickwand-7.q16-10",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
           "id": "CVE-2026-140374",
           "installed": "8:7.1.1.43+dfsg1-1+deb13u12",
           "package": "imagemagick-7-common",
@@ -26952,6 +26987,27 @@
         {
           "fixed": null,
           "id": "CVE-2026-140374",
+          "installed": "8:7.1.1.43+dfsg1-1+deb13u12",
+          "package": "libmagickwand-7.q16-10",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-140378",
+          "installed": "8:7.1.1.43+dfsg1-1+deb13u12",
+          "package": "imagemagick-7-common",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-140378",
+          "installed": "8:7.1.1.43+dfsg1-1+deb13u12",
+          "package": "libmagickcore-7.q16-10",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-140378",
           "installed": "8:7.1.1.43+dfsg1-1+deb13u12",
           "package": "libmagickwand-7.q16-10",
           "severity": "High"
@@ -27426,21 +27482,21 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-84786",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-84786",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-84786",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
@@ -27636,21 +27692,21 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-88823",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-88823",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-88823",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
@@ -27993,42 +28049,42 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95691",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95691",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95691",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95692",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95692",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95692",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
@@ -28040,9 +28096,9 @@
     {
       "counts": {
         "critical": 1031,
-        "high": 3650,
+        "high": 3679,
         "low": 383,
-        "medium": 3675
+        "medium": 3752
       },
       "digests": [
         "sha256:9912da7d7d9b6ddc0c2d904beb84d24689c1ed9c33b81419eb9008663a92a329",
@@ -32251,7 +32307,7 @@
         "critical": 4,
         "high": 36,
         "low": 10,
-        "medium": 154
+        "medium": 142
       },
       "digests": [
         "sha256:56587518b22609f472d56847251d1453a2796aea8a1cb84b7ce22ff9adad77ce",
@@ -33297,7 +33353,7 @@
         "critical": 0,
         "high": 88,
         "low": 25,
-        "medium": 93
+        "medium": 94
       },
       "digests": [
         "sha256:418652cfb58ef879d4978c33553735d7147016032d5aefaa14c828e611eb9dfd",
@@ -33354,42 +33410,42 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107493",
           "installed": "3.5.7-1~deb13u2",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107493",
           "installed": "3.5.7-1~deb13u2",
           "package": "openssl-provider-legacy",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107494",
           "installed": "3.5.7-1~deb13u2",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107494",
           "installed": "3.5.7-1~deb13u2",
           "package": "openssl-provider-legacy",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107496",
           "installed": "3.5.7-1~deb13u2",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107496",
           "installed": "3.5.7-1~deb13u2",
           "package": "openssl-provider-legacy",
@@ -33431,28 +33487,28 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-121482",
           "installed": "3.5.7-1~deb13u2",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-121482",
           "installed": "3.5.7-1~deb13u2",
           "package": "openssl-provider-legacy",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-124709",
           "installed": "3.5.7-1~deb13u2",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-124709",
           "installed": "3.5.7-1~deb13u2",
           "package": "openssl-provider-legacy",
@@ -33830,14 +33886,14 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-84786",
           "installed": "3.5.7-1~deb13u2",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-84786",
           "installed": "3.5.7-1~deb13u2",
           "package": "openssl-provider-legacy",
@@ -33851,14 +33907,14 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-88823",
           "installed": "3.5.7-1~deb13u2",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-88823",
           "installed": "3.5.7-1~deb13u2",
           "package": "openssl-provider-legacy",
@@ -33893,28 +33949,28 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95691",
           "installed": "3.5.7-1~deb13u2",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95691",
           "installed": "3.5.7-1~deb13u2",
           "package": "openssl-provider-legacy",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95692",
           "installed": "3.5.7-1~deb13u2",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95692",
           "installed": "3.5.7-1~deb13u2",
           "package": "openssl-provider-legacy",
@@ -33926,9 +33982,9 @@
     {
       "counts": {
         "critical": 10,
-        "high": 122,
+        "high": 126,
         "low": 24,
-        "medium": 150
+        "medium": 151
       },
       "digests": [
         "sha256:24645e971da6bb1a1f953d6859e307a0b29be1e8b4130a35b3220c209b5b860c",
@@ -34297,6 +34353,34 @@
           "id": "CVE-2026-13149",
           "installed": "2.0.3",
           "package": "brace-expansion",
+          "severity": "High"
+        },
+        {
+          "fixed": "7.1.1",
+          "id": "CVE-2026-137197",
+          "installed": "7.0.6",
+          "package": "cross-spawn",
+          "severity": "High"
+        },
+        {
+          "fixed": "7.1.0",
+          "id": "CVE-2026-137198",
+          "installed": "7.0.6",
+          "package": "cross-spawn",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140229",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140229",
+          "installed": "7.5.22",
+          "package": "tar",
           "severity": "High"
         },
         {
@@ -34865,9 +34949,9 @@
     {
       "counts": {
         "critical": 24,
-        "high": 650,
+        "high": 653,
         "low": 86,
-        "medium": 1174
+        "medium": 1176
       },
       "digests": [
         "sha256:4a1029867755efae922b562be89d4a842e7325f486f506c47241eab60fa9b431",
@@ -38054,6 +38138,20 @@
         },
         {
           "fixed": "8.0.0",
+          "id": "CVE-2026-140229",
+          "installed": "6.1.15",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140229",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
           "id": "CVE-2026-140230",
           "installed": "6.1.15",
           "package": "tar",
@@ -38242,6 +38340,13 @@
           "severity": "High"
         },
         {
+          "fixed": "6.6.13",
+          "id": "CVE-2026-144306",
+          "installed": "6.5.4",
+          "package": "engine.io",
+          "severity": "High"
+        },
+        {
           "fixed": null,
           "id": "CVE-2026-16554",
           "installed": "1.7.19-r1",
@@ -38349,27 +38454,6 @@
         {
           "fixed": "0.32.0",
           "id": "CVE-2026-44487",
-          "installed": "0.27.2",
-          "package": "axios",
-          "severity": "High"
-        },
-        {
-          "fixed": "0.32.0",
-          "id": "CVE-2026-44492",
-          "installed": "0.27.2",
-          "package": "axios",
-          "severity": "High"
-        },
-        {
-          "fixed": "0.31.1",
-          "id": "CVE-2026-44495",
-          "installed": "0.27.2",
-          "package": "axios",
-          "severity": "High"
-        },
-        {
-          "fixed": "0.32.0",
-          "id": "CVE-2026-44496",
           "installed": "0.27.2",
           "package": "axios",
           "severity": "High"
@@ -38577,9 +38661,9 @@
     {
       "counts": {
         "critical": 29,
-        "high": 225,
+        "high": 231,
         "low": 21,
-        "medium": 159
+        "medium": 182
       },
       "digests": [
         "sha256:dfaefaea21028ea3024b708330b0aed27c4a448a49a3e174e49962f3e0789fc4",
@@ -38812,6 +38896,48 @@
         },
         {
           "fixed": null,
+          "id": "CVE-2026-101679",
+          "installed": "1:11.8.6-0+deb13u1",
+          "package": "libmariadb3",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-101679",
+          "installed": "1:11.8.6-0+deb13u1",
+          "package": "mariadb-common",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-101775",
+          "installed": "1:11.8.6-0+deb13u1",
+          "package": "libmariadb3",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-101775",
+          "installed": "1:11.8.6-0+deb13u1",
+          "package": "mariadb-common",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-101796",
+          "installed": "1:11.8.6-0+deb13u1",
+          "package": "libmariadb3",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-101796",
+          "installed": "1:11.8.6-0+deb13u1",
+          "package": "mariadb-common",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
           "id": "CVE-2026-102010",
           "installed": "14.2.0-19",
           "package": "gcc-14-base",
@@ -38867,63 +38993,63 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107493",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107493",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107493",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107494",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107494",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107494",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107496",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107496",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107496",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
@@ -39469,42 +39595,42 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-121482",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-121482",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-121482",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-124709",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-124709",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-124709",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
@@ -39994,21 +40120,21 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-84786",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-84786",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-84786",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
@@ -40120,21 +40246,21 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-88823",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-88823",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-88823",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
@@ -40309,42 +40435,42 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95691",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95691",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95691",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95692",
           "installed": "3.5.7-1~deb13u3",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95692",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-95692",
           "installed": "3.5.7-1~deb13u3",
           "package": "openssl-provider-legacy",
@@ -41281,9 +41407,9 @@
     {
       "counts": {
         "critical": 61,
-        "high": 903,
-        "low": 114,
-        "medium": 1463
+        "high": 894,
+        "low": 128,
+        "medium": 1461
       },
       "digests": [
         "sha256:1994d77ab18293108c449f2429fdf7877f69d56b61110da16812902223fbff7d",
@@ -41501,6 +41627,13 @@
           "severity": "Critical"
         },
         {
+          "fixed": "2026.10.18",
+          "id": "CVE-2026-144304",
+          "installed": "2026.7.22",
+          "package": "certifi",
+          "severity": "Critical"
+        },
+        {
           "fixed": null,
           "id": "CVE-2026-18924",
           "installed": "8.14.1-2+deb13u5",
@@ -41711,13 +41844,6 @@
           "severity": "Critical"
         },
         {
-          "fixed": "2026.10.18",
-          "id": "GHSA-6q48-6c7w-9gw2",
-          "installed": "2026.7.22",
-          "package": "certifi",
-          "severity": "Critical"
-        },
-        {
           "fixed": null,
           "id": "CVE-2025-69720",
           "installed": "6.5+20250216-2",
@@ -41837,63 +41963,63 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107493",
           "installed": "3.5.7-1~deb13u2",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107493",
           "installed": "3.5.7-1~deb13u2",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107493",
           "installed": "3.5.7-1~deb13u2",
           "package": "openssl-provider-legacy",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107494",
           "installed": "3.5.7-1~deb13u2",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107494",
           "installed": "3.5.7-1~deb13u2",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107494",
           "installed": "3.5.7-1~deb13u2",
           "package": "openssl-provider-legacy",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107496",
           "installed": "3.5.7-1~deb13u2",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107496",
           "installed": "3.5.7-1~deb13u2",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-107496",
           "installed": "3.5.7-1~deb13u2",
           "package": "openssl-provider-legacy",
@@ -42614,42 +42740,42 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-121482",
           "installed": "3.5.7-1~deb13u2",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-121482",
           "installed": "3.5.7-1~deb13u2",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-121482",
           "installed": "3.5.7-1~deb13u2",
           "package": "openssl-provider-legacy",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-124709",
           "installed": "3.5.7-1~deb13u2",
           "package": "libssl3t64",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-124709",
           "installed": "3.5.7-1~deb13u2",
           "package": "openssl",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "3.5.10-1~deb13u1",
           "id": "CVE-2026-124709",
           "installed": "3.5.7-1~deb13u2",
           "package": "openssl-provider-legacy",
@@ -44037,69 +44163,6 @@
         {
           "fixed": null,
           "id": "CVE-2026-125244",
-          "installed": "7:7.1.5-0+deb13u1",
-          "package": "libswscale8",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-125248",
-          "installed": "7:7.1.5-0+deb13u1",
-          "package": "ffmpeg",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-125248",
-          "installed": "7:7.1.5-0+deb13u1",
-          "package": "libavcodec61",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-125248",
-          "installed": "7:7.1.5-0+deb13u1",
-          "package": "libavdevice61",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-125248",
-          "installed": "7:7.1.5-0+deb13u1",
-          "package": "libavfilter10",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-125248",
-          "installed": "7:7.1.5-0+deb13u1",
-          "package": "libavformat61",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-125248",
-          "installed": "7:7.1.5-0+deb13u1",
-          "package": "libavutil59",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-125248",
-          "installed": "7:7.1.5-0+deb13u1",
-          "package": "libpostproc58",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-125248",
-          "installed": "7:7.1.5-0+deb13u1",
-          "package": "libswresample5",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-125248",
           "installed": "7:7.1.5-0+deb13u1",
           "package": "libswscale8",
           "severity": "High"
@@ -44789,6 +44852,69 @@
           "installed": "12.3.0",
           "package": "pillow",
           "severity": "High"
+        },
+        {
+          "fixed": "13.0.0",
+          "id": "CVE-2026-128067",
+          "installed": "12.3.0",
+          "package": "pillow",
+          "severity": "High"
+        },
+        {
+          "fixed": "3.10.4",
+          "id": "CVE-2026-128134",
+          "installed": "3.10.3",
+          "package": "nltk",
+          "severity": "High"
+        },
+        {
+          "fixed": "3.10.4",
+          "id": "CVE-2026-128135",
+          "installed": "3.10.3",
+          "package": "nltk",
+          "severity": "High"
+        },
+        {
+          "fixed": "3.10.4",
+          "id": "CVE-2026-128139",
+          "installed": "3.10.3",
+          "package": "nltk",
+          "severity": "High"
+        },
+        {
+          "fixed": "3.10.4",
+          "id": "CVE-2026-129222",
+          "installed": "3.10.3",
+          "package": "nltk",
+          "severity": "High"
+        },
+        {
+          "fixed": "3.10.4",
+          "id": "CVE-2026-129223",
+          "installed": "3.10.3",
+          "package": "nltk",
+          "severity": "High"
+        },
+        {
+          "fixed": "3.10.4",
+          "id": "CVE-2026-129229",
+          "installed": "3.10.3",
+          "package": "nltk",
+          "severity": "High"
+        },
+        {
+          "fixed": "3.10.4",
+          "id": "CVE-2026-129234",
+          "installed": "3.10.3",
+          "package": "nltk",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-135706",
+          "installed": "7:7.1.5-0+deb13u1",
+          "package": "ffmpeg",
+          "severity": "High"
         }
       ],
       "reference": "ghcr.io/mealie-recipes/mealie:v3.28.0"
@@ -44798,7 +44924,7 @@
         "critical": 35,
         "high": 264,
         "low": 149,
-        "medium": 3288
+        "medium": 3271
       },
       "digests": [
         "sha256:63859e7302a0533a773655c99071756bbc4a0c710ea3259f1e02671b56cdf8dd",
@@ -47068,7 +47194,7 @@
         "critical": 19,
         "high": 76,
         "low": 103,
-        "medium": 2843
+        "medium": 2823
       },
       "digests": [
         "sha256:05f7c3e37f3ef3e3a28377c36c0c953c8ed3e6fab371b1afbde74f994b21096d",
@@ -47146,6 +47272,13 @@
           "severity": "Critical"
         },
         {
+          "fixed": "2026.10.18",
+          "id": "CVE-2026-144304",
+          "installed": "2026.7.22",
+          "package": "certifi",
+          "severity": "Critical"
+        },
+        {
           "fixed": "1.26.9",
           "id": "CVE-2026-78663",
           "installed": "go1.26.7",
@@ -47199,13 +47332,6 @@
           "id": "CVE-2026-96639",
           "installed": "12.3.0",
           "package": "pillow",
-          "severity": "Critical"
-        },
-        {
-          "fixed": "2026.10.18",
-          "id": "GHSA-6q48-6c7w-9gw2",
-          "installed": "2026.7.22",
-          "package": "certifi",
           "severity": "Critical"
         },
         {
@@ -47748,7 +47874,7 @@
         "critical": 12,
         "high": 58,
         "low": 103,
-        "medium": 2826
+        "medium": 2806
       },
       "digests": [
         "sha256:3bae1c4713264797c24c1dbd1d4e3abacece147dc42669af61d240083353ecce",
@@ -47819,6 +47945,13 @@
           "severity": "Critical"
         },
         {
+          "fixed": "2026.10.18",
+          "id": "CVE-2026-144304",
+          "installed": "2026.7.22",
+          "package": "certifi",
+          "severity": "Critical"
+        },
+        {
           "fixed": "1.26.9",
           "id": "CVE-2026-78663",
           "installed": "go1.26.7",
@@ -47830,13 +47963,6 @@
           "id": "CVE-2026-96639",
           "installed": "12.3.0",
           "package": "pillow",
-          "severity": "Critical"
-        },
-        {
-          "fixed": "2026.10.18",
-          "id": "GHSA-6q48-6c7w-9gw2",
-          "installed": "2026.7.22",
-          "package": "certifi",
           "severity": "Critical"
         },
         {
@@ -48253,7 +48379,7 @@
         "critical": 12,
         "high": 65,
         "low": 103,
-        "medium": 2828
+        "medium": 2808
       },
       "digests": [
         "sha256:82c7e35b8f19fd040eeaf4129e0f2baec950d8a11eeba159723ef042f3744bbb",
@@ -48324,6 +48450,13 @@
           "severity": "Critical"
         },
         {
+          "fixed": "2026.10.18",
+          "id": "CVE-2026-144304",
+          "installed": "2026.7.22",
+          "package": "certifi",
+          "severity": "Critical"
+        },
+        {
           "fixed": "1.26.9",
           "id": "CVE-2026-78663",
           "installed": "go1.26.7",
@@ -48335,13 +48468,6 @@
           "id": "CVE-2026-96639",
           "installed": "12.3.0",
           "package": "pillow",
-          "severity": "Critical"
-        },
-        {
-          "fixed": "2026.10.18",
-          "id": "GHSA-6q48-6c7w-9gw2",
-          "installed": "2026.7.22",
-          "package": "certifi",
           "severity": "Critical"
         },
         {
@@ -48804,16 +48930,23 @@
     },
     {
       "counts": {
-        "critical": 5,
+        "critical": 6,
         "high": 35,
         "low": 23,
-        "medium": 904
+        "medium": 926
       },
       "digests": [
         "sha256:03351170e47f8e04eea9edcc0d14fb3433f4e5ec5d7e64e2012084b80819eb9b",
         "sha256:4e36757565856469735c56c0170431a6716726308f810446dc512258dc7dcccf"
       ],
       "findings": [
+        {
+          "fixed": "7.23.2",
+          "id": "CVE-2023-45133",
+          "installed": "7.20.13",
+          "package": "@babel/traverse",
+          "severity": "Critical"
+        },
         {
           "fixed": "4.7.10",
           "id": "CVE-2026-106445",
@@ -48829,6 +48962,13 @@
           "severity": "Critical"
         },
         {
+          "fixed": "2026.10.18",
+          "id": "CVE-2026-144304",
+          "installed": "2026.7.22",
+          "package": "certifi",
+          "severity": "Critical"
+        },
+        {
           "fixed": "4.7.9",
           "id": "CVE-2026-33937",
           "installed": "4.7.7",
@@ -48840,13 +48980,6 @@
           "id": "CVE-2026-78663",
           "installed": "go1.26.7",
           "package": "stdlib",
-          "severity": "Critical"
-        },
-        {
-          "fixed": "2026.10.18",
-          "id": "GHSA-6q48-6c7w-9gw2",
-          "installed": "2026.7.22",
-          "package": "certifi",
           "severity": "Critical"
         },
         {
@@ -49100,10 +49233,10 @@
   ],
   "omitted": {
     "critical": 531,
-    "high": 7140
+    "high": 7170
   },
   "scanner": {
-    "dbBuilt": "2026-12-03T06:27:31Z",
+    "dbBuilt": "2026-12-05T06:20:24Z",
     "name": "grype",
     "version": "0.120.1"
   },
