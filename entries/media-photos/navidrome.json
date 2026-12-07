@@ -9,7 +9,7 @@
       "ND_LOGLEVEL=info",
       "ND_MUSICFOLDER=/music"
     ],
-    "image": "docker.io/deluan/navidrome:0.64.2",
+    "image": "docker.io/deluan/navidrome:0.65.0",
     "name": "navidrome",
     "note": "Container user is 1000:1000. Ensure /data path grants write access. Its files volume starts empty.",
     "ports": [
@@ -32,9 +32,6 @@
   "kind": "container",
   "licenceNote": "Licensed under GPL-3.0-only, a copyleft licence rather than a permissive one.",
   "summary": "Lightweight music server and streamer compatible with Subsonic client applications.",
-  "tested": {
-    "date": "2026-10-12",
-    "macs": 1
-  },
+  "tested": null,
   "title": "Navidrome Music Server"
 }
