@@ -27,7 +27,7 @@
           "MARIADB_DATABASE={{option:database}}",
           "MARIADB_USER=firefly"
         ],
-        "image": "docker.io/library/mariadb:13.0.2",
+        "image": "docker.io/library/mariadb:13.1.2",
         "readyPort": 3306,
         "role": "db",
         "secretEnv": [
@@ -58,7 +58,7 @@
           "DB_USERNAME=firefly",
           "DB_CONNECTION=mysql"
         ],
-        "image": "docker.io/fireflyiii/core:version-6.7.9",
+        "image": "docker.io/fireflyiii/core:version-6.7.15",
         "role": "app",
         "secretEnv": [
           {
@@ -82,9 +82,6 @@
     ]
   },
   "summary": "Production-grade Firefly III setup backed by a dedicated MariaDB relational database.",
-  "tested": {
-    "date": "2026-10-13",
-    "macs": 1
-  },
+  "tested": null,
   "title": "Firefly III + MariaDB"
 }

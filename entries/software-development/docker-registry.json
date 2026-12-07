@@ -8,7 +8,7 @@
     "env": [
       "REGISTRY_STORAGE_FILESYSTEM_ROOTDIRECTORY=/var/lib/registry"
     ],
-    "image": "docker.io/library/registry:3.1.2",
+    "image": "docker.io/library/registry:3.1.3",
     "name": "docker-registry",
     "note": "Requires HTTP basic auth or TLS configuration if exposed beyond local network.",
     "ports": [
@@ -26,9 +26,6 @@
   "id": "docker-registry",
   "kind": "container",
   "summary": "Standard v2 OCI container image registry server for private image storage.",
-  "tested": {
-    "date": "2026-10-12",
-    "macs": 1
-  },
+  "tested": null,
   "title": "OCI / Docker Container Registry"
 }
