@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-07T14:30:07Z",
+  "generated": "2026-12-08T15:16:53Z",
   "images": [
     {
       "counts": {
         "critical": 44,
         "high": 255,
-        "low": 70,
-        "medium": 306
+        "low": 69,
+        "medium": 309
       },
       "digests": [
         "sha256:7c2ac97dfc3881daf4a5a4b6c50c9b7848f504e4eec26edf61c7a8a6ab2a0ba3",
@@ -2114,7 +2114,7 @@
         "critical": 0,
         "high": 3,
         "low": 26,
-        "medium": 233
+        "medium": 228
       },
       "digests": [
         "sha256:387ebbcca253026def04dc79e83d2323ac7d97bf309ddd090a8a3c702573e01a",
@@ -2150,7 +2150,7 @@
         "critical": 46,
         "high": 760,
         "low": 72,
-        "medium": 1274
+        "medium": 1276
       },
       "digests": [
         "sha256:38dc2727bfcfd5ede290f8ada114fc90368146f265ae4701ddddbcbe2a44ee52",
@@ -5665,7 +5665,7 @@
         "critical": 20,
         "high": 108,
         "low": 14,
-        "medium": 66
+        "medium": 68
       },
       "digests": [
         "sha256:6373d89ab2767c52875aee1aafd3731781abb4a5774f5633f7d9d8762efde536",
@@ -6702,8 +6702,8 @@
       "counts": {
         "critical": 17,
         "high": 224,
-        "low": 47,
-        "medium": 248
+        "low": 46,
+        "medium": 252
       },
       "digests": [
         "sha256:10bbe21fbdc68b8fa955d85827aeed197ab46d62c8c745e949d322b9f4b73ff5",
@@ -8403,9 +8403,9 @@
     {
       "counts": {
         "critical": 486,
-        "high": 2105,
+        "high": 2107,
         "low": 264,
-        "medium": 2221
+        "medium": 2223
       },
       "digests": [
         "sha256:3922767afb52a5777759fd8b28a3c9eee864daea96018a791f2429eae2a76571",
@@ -11919,8 +11919,8 @@
       "counts": {
         "critical": 108,
         "high": 331,
-        "low": 28,
-        "medium": 247
+        "low": 27,
+        "medium": 251
       },
       "digests": [
         "sha256:48b63b9bc3d042a1301c32971b01af8841c7f059b452589c5bf77f475ba44c61",
@@ -15008,7 +15008,7 @@
         "critical": 21,
         "high": 102,
         "low": 11,
-        "medium": 42
+        "medium": 44
       },
       "digests": [
         "sha256:b28bae15e219c998fb0e0424ed724930cc61b1f61fb404d47c862f9a23f9e572",
@@ -16060,7 +16060,7 @@
         "critical": 5,
         "high": 54,
         "low": 8,
-        "medium": 34
+        "medium": 36
       },
       "digests": [
         "sha256:7d8aca849b113b416a5b90b73659c46190c3720463f0b53da22440c2ada3b36e",
@@ -16488,7 +16488,7 @@
         "critical": 82,
         "high": 880,
         "low": 131,
-        "medium": 1410
+        "medium": 1412
       },
       "digests": [
         "sha256:130241f28d01fa80dfa3b44f7d89781c188d8642ecab9024f079f19f9f82baa0",
@@ -20002,8 +20002,8 @@
       "counts": {
         "critical": 41,
         "high": 325,
-        "low": 56,
-        "medium": 276
+        "low": 55,
+        "medium": 280
       },
       "digests": [
         "sha256:7536c1009c6ea50dadd2b244165efb357504ca0f2670abefbceb1c773cc7e13d",
@@ -22580,7 +22580,7 @@
         "critical": 2,
         "high": 22,
         "low": 55,
-        "medium": 439
+        "medium": 456
       },
       "digests": [
         "sha256:19ecfcc825f5925fdc7142a605335a54fd83fb0101be1232b6f5062cee01f785",
@@ -22763,7 +22763,7 @@
         "critical": 14,
         "high": 78,
         "low": 79,
-        "medium": 385
+        "medium": 380
       },
       "digests": [
         "sha256:89fd95ee2942880ca00eae964266958a394421ddbdf69bca62e38afc55f5900e",
@@ -23422,7 +23422,7 @@
         "critical": 0,
         "high": 0,
         "low": 8,
-        "medium": 1426
+        "medium": 670
       },
       "digests": [
         "sha256:3339b0a9443f11155d966e3a5259641bd48acb0251fdc060744709a2a0408dde",
@@ -23436,7 +23436,7 @@
         "critical": 2,
         "high": 19,
         "low": 16,
-        "medium": 212
+        "medium": 224
       },
       "digests": [
         "sha256:a18a67668df9389cbfe49d81ca9bd20428fa6b82ce9ae0b79961dadf56281493",
@@ -23675,8 +23675,8 @@
       "counts": {
         "critical": 1,
         "high": 142,
-        "low": 48,
-        "medium": 172
+        "low": 47,
+        "medium": 176
       },
       "digests": [
         "sha256:a8a18afebc8b2b529112c931f193151b712e566b7a49563dc0f328d51f652087",
@@ -24692,7 +24692,7 @@
         "critical": 0,
         "high": 11,
         "low": 7,
-        "medium": 98
+        "medium": 111
       },
       "digests": [
         "sha256:54cb013d76cd1fd6c0a0708f34062ad61c452bb6f016b434c6c33f1a765d2b58",
@@ -24783,8 +24783,8 @@
       "counts": {
         "critical": 0,
         "high": 79,
-        "low": 20,
-        "medium": 84
+        "low": 19,
+        "medium": 87
       },
       "digests": [
         "sha256:701d27eed8cbd5042c98ec4035146ed036c2390a31ddd9f3f617b4a5e316e12d",
@@ -25352,7 +25352,7 @@
         "critical": 3,
         "high": 36,
         "low": 3,
-        "medium": 21
+        "medium": 23
       },
       "digests": [
         "sha256:82f6ff4a7f982960c8aa51617fea3aabc485df6e55cce80d22deb1de36f1bc3c",
@@ -25638,9 +25638,9 @@
     {
       "counts": {
         "critical": 28,
-        "high": 321,
-        "low": 118,
-        "medium": 565
+        "high": 330,
+        "low": 105,
+        "medium": 572
       },
       "digests": [
         "sha256:3ce2f1f06b5bd75e4a324ba34a93cb69fb74aa1561f48b6c5318537feef66890",
@@ -26909,6 +26909,69 @@
         },
         {
           "fixed": null,
+          "id": "CVE-2026-140360",
+          "installed": "8:7.1.1.43+dfsg1-1+deb13u12",
+          "package": "imagemagick-7-common",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-140360",
+          "installed": "8:7.1.1.43+dfsg1-1+deb13u12",
+          "package": "libmagickcore-7.q16-10",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-140360",
+          "installed": "8:7.1.1.43+dfsg1-1+deb13u12",
+          "package": "libmagickwand-7.q16-10",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-140363",
+          "installed": "8:7.1.1.43+dfsg1-1+deb13u12",
+          "package": "imagemagick-7-common",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-140363",
+          "installed": "8:7.1.1.43+dfsg1-1+deb13u12",
+          "package": "libmagickcore-7.q16-10",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-140363",
+          "installed": "8:7.1.1.43+dfsg1-1+deb13u12",
+          "package": "libmagickwand-7.q16-10",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-140364",
+          "installed": "8:7.1.1.43+dfsg1-1+deb13u12",
+          "package": "imagemagick-7-common",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-140364",
+          "installed": "8:7.1.1.43+dfsg1-1+deb13u12",
+          "package": "libmagickcore-7.q16-10",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-140364",
+          "installed": "8:7.1.1.43+dfsg1-1+deb13u12",
+          "package": "libmagickwand-7.q16-10",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
           "id": "CVE-2026-140370",
           "installed": "8:7.1.1.43+dfsg1-1+deb13u12",
           "package": "imagemagick-7-common",
@@ -28095,10 +28158,10 @@
     },
     {
       "counts": {
-        "critical": 1031,
-        "high": 3679,
-        "low": 387,
-        "medium": 3760
+        "critical": 1043,
+        "high": 3725,
+        "low": 391,
+        "medium": 3825
       },
       "digests": [
         "sha256:9912da7d7d9b6ddc0c2d904beb84d24689c1ed9c33b81419eb9008663a92a329",
@@ -31613,7 +31676,7 @@
         "critical": 16,
         "high": 81,
         "low": 12,
-        "medium": 67
+        "medium": 70
       },
       "digests": [
         "sha256:cd9678e37413b986d0ab9ca661570e1512126a734f74e14b79dbb7fb47fd30f1",
@@ -32307,7 +32370,7 @@
         "critical": 4,
         "high": 36,
         "low": 10,
-        "medium": 142
+        "medium": 160
       },
       "digests": [
         "sha256:56587518b22609f472d56847251d1453a2796aea8a1cb84b7ce22ff9adad77ce",
@@ -33352,8 +33415,8 @@
       "counts": {
         "critical": 0,
         "high": 88,
-        "low": 27,
-        "medium": 94
+        "low": 26,
+        "medium": 97
       },
       "digests": [
         "sha256:418652cfb58ef879d4978c33553735d7147016032d5aefaa14c828e611eb9dfd",
@@ -33982,7 +34045,7 @@
     {
       "counts": {
         "critical": 10,
-        "high": 126,
+        "high": 130,
         "low": 24,
         "medium": 151
       },
@@ -34367,6 +34430,34 @@
           "id": "CVE-2026-137198",
           "installed": "7.0.6",
           "package": "cross-spawn",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140118",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140118",
+          "installed": "7.5.22",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140119",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140119",
+          "installed": "7.5.22",
+          "package": "tar",
           "severity": "High"
         },
         {
@@ -34949,9 +35040,9 @@
     {
       "counts": {
         "critical": 24,
-        "high": 653,
+        "high": 657,
         "low": 86,
-        "medium": 1176
+        "medium": 1178
       },
       "digests": [
         "sha256:4a1029867755efae922b562be89d4a842e7325f486f506c47241eab60fa9b431",
@@ -38138,6 +38229,34 @@
         },
         {
           "fixed": "8.0.0",
+          "id": "CVE-2026-140118",
+          "installed": "6.1.15",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140118",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140119",
+          "installed": "6.1.15",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
+          "id": "CVE-2026-140119",
+          "installed": "7.5.19",
+          "package": "tar",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.0.0",
           "id": "CVE-2026-140229",
           "installed": "6.1.15",
           "package": "tar",
@@ -38429,34 +38548,6 @@
           "installed": "0.27.2",
           "package": "axios",
           "severity": "High"
-        },
-        {
-          "fixed": "0.31.1",
-          "id": "CVE-2026-42035",
-          "installed": "0.27.2",
-          "package": "axios",
-          "severity": "High"
-        },
-        {
-          "fixed": "0.31.1",
-          "id": "CVE-2026-42043",
-          "installed": "0.27.2",
-          "package": "axios",
-          "severity": "High"
-        },
-        {
-          "fixed": "0.32.0",
-          "id": "CVE-2026-44486",
-          "installed": "0.27.2",
-          "package": "axios",
-          "severity": "High"
-        },
-        {
-          "fixed": "0.32.0",
-          "id": "CVE-2026-44487",
-          "installed": "0.27.2",
-          "package": "axios",
-          "severity": "High"
         }
       ],
       "reference": "ghcr.io/advplyr/audiobookshelf:2.37.1"
@@ -38466,7 +38557,7 @@
         "critical": 1,
         "high": 25,
         "low": 0,
-        "medium": 14
+        "medium": 16
       },
       "digests": [
         "sha256:1c1bda89291dff96ea8aa5a760ae644413c3526302fbf25f996a2987eaf0db78",
@@ -38662,8 +38753,8 @@
       "counts": {
         "critical": 29,
         "high": 231,
-        "low": 23,
-        "medium": 182
+        "low": 22,
+        "medium": 186
       },
       "digests": [
         "sha256:dfaefaea21028ea3024b708330b0aed27c4a448a49a3e174e49962f3e0789fc4",
@@ -40498,7 +40589,7 @@
         "critical": 18,
         "high": 110,
         "low": 28,
-        "medium": 54
+        "medium": 56
       },
       "digests": [
         "sha256:1de3b99b9e3e080ba73b4028324b425274ad00d676803603f7f19efdc416045b",
@@ -41407,9 +41498,9 @@
     {
       "counts": {
         "critical": 61,
-        "high": 894,
-        "low": 130,
-        "medium": 1476
+        "high": 903,
+        "low": 129,
+        "medium": 1480
       },
       "digests": [
         "sha256:1994d77ab18293108c449f2429fdf7877f69d56b61110da16812902223fbff7d",
@@ -44924,7 +45015,7 @@
         "critical": 35,
         "high": 264,
         "low": 149,
-        "medium": 3271
+        "medium": 3297
       },
       "digests": [
         "sha256:63859e7302a0533a773655c99071756bbc4a0c710ea3259f1e02671b56cdf8dd",
@@ -47194,7 +47285,7 @@
         "critical": 19,
         "high": 76,
         "low": 103,
-        "medium": 2823
+        "medium": 2993
       },
       "digests": [
         "sha256:05f7c3e37f3ef3e3a28377c36c0c953c8ed3e6fab371b1afbde74f994b21096d",
@@ -47874,7 +47965,7 @@
         "critical": 12,
         "high": 58,
         "low": 103,
-        "medium": 2806
+        "medium": 2952
       },
       "digests": [
         "sha256:3bae1c4713264797c24c1dbd1d4e3abacece147dc42669af61d240083353ecce",
@@ -48379,7 +48470,7 @@
         "critical": 12,
         "high": 65,
         "low": 103,
-        "medium": 2808
+        "medium": 2954
       },
       "digests": [
         "sha256:82c7e35b8f19fd040eeaf4129e0f2baec950d8a11eeba159723ef042f3744bbb",
@@ -48933,7 +49024,7 @@
         "critical": 6,
         "high": 35,
         "low": 23,
-        "medium": 926
+        "medium": 944
       },
       "digests": [
         "sha256:03351170e47f8e04eea9edcc0d14fb3433f4e5ec5d7e64e2012084b80819eb9b",
@@ -49232,11 +49323,11 @@
     }
   ],
   "omitted": {
-    "critical": 531,
-    "high": 7170
+    "critical": 543,
+    "high": 7231
   },
   "scanner": {
-    "dbBuilt": "2026-12-07T06:29:24Z",
+    "dbBuilt": "2026-12-08T06:21:43Z",
     "name": "grype",
     "version": "0.120.1"
   },
