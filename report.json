@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T17:38:34Z",
+  "generated": "2026-12-10T19:16:51Z",
   "images": [
     {
       "counts": {
@@ -1512,112 +1512,112 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "2.38.1-5+deb12u4",
           "id": "CVE-2026-53613",
           "installed": "1:2.38.1-5+deb12u3",
           "package": "bsdutils",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "2.38.1-5+deb12u4",
           "id": "CVE-2026-53613",
           "installed": "2.38.1-5+deb12u3",
           "package": "libblkid1",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "2.38.1-5+deb12u4",
           "id": "CVE-2026-53613",
           "installed": "2.38.1-5+deb12u3",
           "package": "libmount1",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "2.38.1-5+deb12u4",
           "id": "CVE-2026-53613",
           "installed": "2.38.1-5+deb12u3",
           "package": "libsmartcols1",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "2.38.1-5+deb12u4",
           "id": "CVE-2026-53613",
           "installed": "2.38.1-5+deb12u3",
           "package": "libuuid1",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "2.38.1-5+deb12u4",
           "id": "CVE-2026-53613",
           "installed": "2.38.1-5+deb12u3",
           "package": "mount",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "2.38.1-5+deb12u4",
           "id": "CVE-2026-53613",
           "installed": "2.38.1-5+deb12u3",
           "package": "util-linux",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "2.38.1-5+deb12u4",
           "id": "CVE-2026-53613",
           "installed": "2.38.1-5+deb12u3",
           "package": "util-linux-extra",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "2.38.1-5+deb12u4",
           "id": "CVE-2026-53615",
           "installed": "1:2.38.1-5+deb12u3",
           "package": "bsdutils",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "2.38.1-5+deb12u4",
           "id": "CVE-2026-53615",
           "installed": "2.38.1-5+deb12u3",
           "package": "libblkid1",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "2.38.1-5+deb12u4",
           "id": "CVE-2026-53615",
           "installed": "2.38.1-5+deb12u3",
           "package": "libmount1",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "2.38.1-5+deb12u4",
           "id": "CVE-2026-53615",
           "installed": "2.38.1-5+deb12u3",
           "package": "libsmartcols1",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "2.38.1-5+deb12u4",
           "id": "CVE-2026-53615",
           "installed": "2.38.1-5+deb12u3",
           "package": "libuuid1",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "2.38.1-5+deb12u4",
           "id": "CVE-2026-53615",
           "installed": "2.38.1-5+deb12u3",
           "package": "mount",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "2.38.1-5+deb12u4",
           "id": "CVE-2026-53615",
           "installed": "2.38.1-5+deb12u3",
           "package": "util-linux",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "2.38.1-5+deb12u4",
           "id": "CVE-2026-53615",
           "installed": "2.38.1-5+deb12u3",
           "package": "util-linux-extra",
@@ -2154,9 +2154,9 @@
     {
       "counts": {
         "critical": 0,
-        "high": 3,
+        "high": 6,
         "low": 26,
-        "medium": 228
+        "medium": 225
       },
       "digests": [
         "sha256:387ebbcca253026def04dc79e83d2323ac7d97bf309ddd090a8a3c702573e01a",
@@ -2175,6 +2175,27 @@
           "id": "CVE-2026-109518",
           "installed": "2.4.14",
           "package": "libapt-pkg6.0",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.35-0ubuntu3.19",
+          "id": "CVE-2026-136270",
+          "installed": "2.35-0ubuntu3.15",
+          "package": "libc-bin",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.35-0ubuntu3.19",
+          "id": "CVE-2026-136270",
+          "installed": "2.35-0ubuntu3.15",
+          "package": "libc6",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.35-0ubuntu3.19",
+          "id": "CVE-2026-136270",
+          "installed": "2.35-0ubuntu3.15",
+          "package": "locales",
           "severity": "High"
         },
         {
@@ -6743,9 +6764,9 @@
     {
       "counts": {
         "critical": 17,
-        "high": 242,
+        "high": 248,
         "low": 52,
-        "medium": 252
+        "medium": 260
       },
       "digests": [
         "sha256:10bbe21fbdc68b8fa955d85827aeed197ab46d62c8c745e949d322b9f4b73ff5",
@@ -7537,21 +7558,21 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "4.98.2-1+deb13u7",
           "id": "CVE-2026-141382",
           "installed": "4.98.2-1+deb13u5",
           "package": "exim4-base",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "4.98.2-1+deb13u7",
           "id": "CVE-2026-141382",
           "installed": "4.98.2-1+deb13u5",
           "package": "exim4-config",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "4.98.2-1+deb13u7",
           "id": "CVE-2026-141382",
           "installed": "4.98.2-1+deb13u5",
           "package": "exim4-daemon-light",
@@ -7583,6 +7604,48 @@
           "id": "CVE-2026-142612",
           "installed": "v13.35.0",
           "package": "laravel/framework",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.16.6-0+deb13u1",
+          "id": "CVE-2026-143951",
+          "installed": "1.16.2-2",
+          "package": "dbus",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.16.6-0+deb13u1",
+          "id": "CVE-2026-143951",
+          "installed": "1.16.2-2",
+          "package": "dbus-bin",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.16.6-0+deb13u1",
+          "id": "CVE-2026-143951",
+          "installed": "1.16.2-2",
+          "package": "dbus-daemon",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.16.6-0+deb13u1",
+          "id": "CVE-2026-143951",
+          "installed": "1.16.2-2",
+          "package": "dbus-session-bus-common",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.16.6-0+deb13u1",
+          "id": "CVE-2026-143951",
+          "installed": "1.16.2-2",
+          "package": "dbus-system-bus-common",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.16.6-0+deb13u1",
+          "id": "CVE-2026-143951",
+          "installed": "1.16.2-2",
+          "package": "libdbus-1-3",
           "severity": "High"
         },
         {
@@ -8570,10 +8633,10 @@
     },
     {
       "counts": {
-        "critical": 491,
-        "high": 2112,
-        "low": 264,
-        "medium": 2223
+        "critical": 496,
+        "high": 2124,
+        "low": 266,
+        "medium": 2228
       },
       "digests": [
         "sha256:3922767afb52a5777759fd8b28a3c9eee864daea96018a791f2429eae2a76571",
@@ -10074,6 +10137,41 @@
         {
           "fixed": null,
           "id": "CVE-2026-14152",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141719",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141722",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141725",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141729",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141736",
           "installed": "149.0.7827.53-r0",
           "package": "chromium",
           "severity": "Critical"
@@ -12043,41 +12141,6 @@
           "id": "CVE-2023-39325",
           "installed": "go1.20.7",
           "package": "stdlib",
-          "severity": "High"
-        },
-        {
-          "fixed": "1.20.11, 1.21.4",
-          "id": "CVE-2023-45283",
-          "installed": "go1.20.7",
-          "package": "stdlib",
-          "severity": "High"
-        },
-        {
-          "fixed": "1.21.9, 1.22.2",
-          "id": "CVE-2023-45288",
-          "installed": "go1.20.7",
-          "package": "stdlib",
-          "severity": "High"
-        },
-        {
-          "fixed": "4.6.6",
-          "id": "CVE-2023-54404",
-          "installed": "3.22.4",
-          "package": "zod",
-          "severity": "High"
-        },
-        {
-          "fixed": "4.6.6",
-          "id": "CVE-2023-54404",
-          "installed": "3.25.76",
-          "package": "zod",
-          "severity": "High"
-        },
-        {
-          "fixed": "4.6.6",
-          "id": "CVE-2023-54404",
-          "installed": "4.3.6",
-          "package": "zod",
           "severity": "High"
         }
       ],
@@ -22872,9 +22935,9 @@
     {
       "counts": {
         "critical": 2,
-        "high": 22,
+        "high": 26,
         "low": 55,
-        "medium": 456
+        "medium": 454
       },
       "digests": [
         "sha256:19ecfcc825f5925fdc7142a605335a54fd83fb0101be1232b6f5062cee01f785",
@@ -22949,6 +23012,34 @@
           "id": "CVE-2026-118233",
           "installed": "9.0.122",
           "package": "tomcat-coyote",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.43-2ubuntu2.8",
+          "id": "CVE-2026-136270",
+          "installed": "2.43-2ubuntu2.4",
+          "package": "libc-bin",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.43-2ubuntu2.8",
+          "id": "CVE-2026-136270",
+          "installed": "2.43-2ubuntu2.4",
+          "package": "libc-gconv-modules-extra",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.43-2ubuntu2.8",
+          "id": "CVE-2026-136270",
+          "installed": "2.43-2ubuntu2.4",
+          "package": "libc6",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.43-2ubuntu2.8",
+          "id": "CVE-2026-136270",
+          "installed": "2.43-2ubuntu2.4",
+          "package": "locales",
           "severity": "High"
         },
         {
@@ -23055,9 +23146,9 @@
     {
       "counts": {
         "critical": 14,
-        "high": 78,
+        "high": 80,
         "low": 79,
-        "medium": 380
+        "medium": 377
       },
       "digests": [
         "sha256:89fd95ee2942880ca00eae964266958a394421ddbdf69bca62e38afc55f5900e",
@@ -23251,6 +23342,20 @@
           "id": "CVE-2026-116591",
           "installed": "v1.18.6",
           "package": "github.com/klauspost/compress",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.35-0ubuntu3.19",
+          "id": "CVE-2026-136270",
+          "installed": "2.35-0ubuntu3.13",
+          "package": "libc-bin",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.35-0ubuntu3.19",
+          "id": "CVE-2026-136270",
+          "installed": "2.35-0ubuntu3.13",
+          "package": "libc6",
           "severity": "High"
         },
         {
@@ -23714,23 +23819,45 @@
     {
       "counts": {
         "critical": 0,
-        "high": 0,
+        "high": 3,
         "low": 8,
-        "medium": 670
+        "medium": 698
       },
       "digests": [
         "sha256:3339b0a9443f11155d966e3a5259641bd48acb0251fdc060744709a2a0408dde",
         "sha256:54f493ea0d60b621a5bff84e5b20100f8b86b6efa6b79158e04756c5194a5e4d"
       ],
-      "findings": [],
+      "findings": [
+        {
+          "fixed": "2.43-2ubuntu2.8",
+          "id": "CVE-2026-136270",
+          "installed": "2.43-2ubuntu2.4",
+          "package": "libc-bin",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.43-2ubuntu2.8",
+          "id": "CVE-2026-136270",
+          "installed": "2.43-2ubuntu2.4",
+          "package": "libc-gconv-modules-extra",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.43-2ubuntu2.8",
+          "id": "CVE-2026-136270",
+          "installed": "2.43-2ubuntu2.4",
+          "package": "libc6",
+          "severity": "High"
+        }
+      ],
       "reference": "docker.io/library/mariadb:13.0.2"
     },
     {
       "counts": {
         "critical": 2,
-        "high": 19,
+        "high": 21,
         "low": 16,
-        "medium": 224
+        "medium": 222
       },
       "digests": [
         "sha256:a18a67668df9389cbfe49d81ca9bd20428fa6b82ce9ae0b79961dadf56281493",
@@ -23777,6 +23904,20 @@
           "id": "CVE-2026-116591",
           "installed": "v1.20.0",
           "package": "github.com/klauspost/compress",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.39-0ubuntu8.13",
+          "id": "CVE-2026-136270",
+          "installed": "2.39-0ubuntu8.9",
+          "package": "libc-bin",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.39-0ubuntu8.13",
+          "id": "CVE-2026-136270",
+          "installed": "2.39-0ubuntu8.9",
+          "package": "libc6",
           "severity": "High"
         },
         {
@@ -25068,9 +25209,9 @@
     {
       "counts": {
         "critical": 0,
-        "high": 11,
+        "high": 13,
         "low": 7,
-        "medium": 111
+        "medium": 109
       },
       "digests": [
         "sha256:54cb013d76cd1fd6c0a0708f34062ad61c452bb6f016b434c6c33f1a765d2b58",
@@ -25124,6 +25265,20 @@
           "id": "CVE-2026-124709",
           "installed": "3.5.9",
           "package": "openssl",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.39-0ubuntu8.13",
+          "id": "CVE-2026-136270",
+          "installed": "2.39-0ubuntu8.9",
+          "package": "libc-bin",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.39-0ubuntu8.13",
+          "id": "CVE-2026-136270",
+          "installed": "2.39-0ubuntu8.9",
+          "package": "libc6",
           "severity": "High"
         },
         {
@@ -26058,9 +26213,9 @@
     {
       "counts": {
         "critical": 28,
-        "high": 342,
+        "high": 343,
         "low": 103,
-        "medium": 578
+        "medium": 579
       },
       "digests": [
         "sha256:3ce2f1f06b5bd75e4a324ba34a93cb69fb74aa1561f48b6c5318537feef66890",
@@ -27538,6 +27693,13 @@
           "severity": "High"
         },
         {
+          "fixed": "1.16.6-0+deb13u1",
+          "id": "CVE-2026-143951",
+          "installed": "1.16.2-2",
+          "package": "libdbus-1-3",
+          "severity": "High"
+        },
+        {
           "fixed": null,
           "id": "CVE-2026-146837",
           "installed": "2.41-12+deb13u4",
@@ -28662,10 +28824,10 @@
     },
     {
       "counts": {
-        "critical": 1044,
-        "high": 3734,
-        "low": 394,
-        "medium": 3831
+        "critical": 1050,
+        "high": 3759,
+        "low": 399,
+        "medium": 3857
       },
       "digests": [
         "sha256:9912da7d7d9b6ddc0c2d904beb84d24689c1ed9c33b81419eb9008663a92a329",
@@ -32872,9 +33034,9 @@
     {
       "counts": {
         "critical": 4,
-        "high": 36,
+        "high": 38,
         "low": 10,
-        "medium": 160
+        "medium": 157
       },
       "digests": [
         "sha256:56587518b22609f472d56847251d1453a2796aea8a1cb84b7ce22ff9adad77ce",
@@ -32928,6 +33090,20 @@
           "id": "CVE-2026-116591",
           "installed": "v1.18.3",
           "package": "github.com/klauspost/compress",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.39-0ubuntu8.13",
+          "id": "CVE-2026-136270",
+          "installed": "2.39-0ubuntu8.9",
+          "package": "libc-bin",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.39-0ubuntu8.13",
+          "id": "CVE-2026-136270",
+          "installed": "2.39-0ubuntu8.9",
+          "package": "libc6",
           "severity": "High"
         },
         {
@@ -35364,112 +35540,112 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "2.38.1-5+deb12u4",
           "id": "CVE-2026-53613",
           "installed": "1:2.38.1-5+deb12u3",
           "package": "bsdutils",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "2.38.1-5+deb12u4",
           "id": "CVE-2026-53613",
           "installed": "2.38.1-5+deb12u3",
           "package": "libblkid1",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "2.38.1-5+deb12u4",
           "id": "CVE-2026-53613",
           "installed": "2.38.1-5+deb12u3",
           "package": "libmount1",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "2.38.1-5+deb12u4",
           "id": "CVE-2026-53613",
           "installed": "2.38.1-5+deb12u3",
           "package": "libsmartcols1",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "2.38.1-5+deb12u4",
           "id": "CVE-2026-53613",
           "installed": "2.38.1-5+deb12u3",
           "package": "libuuid1",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "2.38.1-5+deb12u4",
           "id": "CVE-2026-53613",
           "installed": "2.38.1-5+deb12u3",
           "package": "mount",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "2.38.1-5+deb12u4",
           "id": "CVE-2026-53613",
           "installed": "2.38.1-5+deb12u3",
           "package": "util-linux",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "2.38.1-5+deb12u4",
           "id": "CVE-2026-53613",
           "installed": "2.38.1-5+deb12u3",
           "package": "util-linux-extra",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "2.38.1-5+deb12u4",
           "id": "CVE-2026-53615",
           "installed": "1:2.38.1-5+deb12u3",
           "package": "bsdutils",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "2.38.1-5+deb12u4",
           "id": "CVE-2026-53615",
           "installed": "2.38.1-5+deb12u3",
           "package": "libblkid1",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "2.38.1-5+deb12u4",
           "id": "CVE-2026-53615",
           "installed": "2.38.1-5+deb12u3",
           "package": "libmount1",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "2.38.1-5+deb12u4",
           "id": "CVE-2026-53615",
           "installed": "2.38.1-5+deb12u3",
           "package": "libsmartcols1",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "2.38.1-5+deb12u4",
           "id": "CVE-2026-53615",
           "installed": "2.38.1-5+deb12u3",
           "package": "libuuid1",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "2.38.1-5+deb12u4",
           "id": "CVE-2026-53615",
           "installed": "2.38.1-5+deb12u3",
           "package": "mount",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "2.38.1-5+deb12u4",
           "id": "CVE-2026-53615",
           "installed": "2.38.1-5+deb12u3",
           "package": "util-linux",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "2.38.1-5+deb12u4",
           "id": "CVE-2026-53615",
           "installed": "2.38.1-5+deb12u3",
           "package": "util-linux-extra",
@@ -42128,9 +42304,9 @@
     {
       "counts": {
         "critical": 64,
-        "high": 914,
+        "high": 915,
         "low": 131,
-        "medium": 1487
+        "medium": 1488
       },
       "digests": [
         "sha256:1994d77ab18293108c449f2429fdf7877f69d56b61110da16812902223fbff7d",
@@ -45643,9 +45819,9 @@
     {
       "counts": {
         "critical": 35,
-        "high": 264,
+        "high": 274,
         "low": 149,
-        "medium": 3297
+        "medium": 3342
       },
       "digests": [
         "sha256:63859e7302a0533a773655c99071756bbc4a0c710ea3259f1e02671b56cdf8dd",
@@ -46962,6 +47138,27 @@
           "severity": "High"
         },
         {
+          "fixed": "2.39-0ubuntu8.13",
+          "id": "CVE-2026-136270",
+          "installed": "2.39-0ubuntu8.8",
+          "package": "libc-bin",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.39-0ubuntu8.13",
+          "id": "CVE-2026-136270",
+          "installed": "2.39-0ubuntu8.8",
+          "package": "libc6",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.39-0ubuntu8.13",
+          "id": "CVE-2026-136270",
+          "installed": "2.39-0ubuntu8.8",
+          "package": "locales",
+          "severity": "High"
+        },
+        {
           "fixed": "8.1.3",
           "id": "CVE-2026-137907",
           "installed": "6.1.1",
@@ -46973,6 +47170,55 @@
           "id": "CVE-2026-137907",
           "installed": "8.1.1",
           "package": "ffmpeg",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.14.10-4ubuntu4.2",
+          "id": "CVE-2026-143951",
+          "installed": "1.14.10-4ubuntu4.1",
+          "package": "dbus",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.14.10-4ubuntu4.2",
+          "id": "CVE-2026-143951",
+          "installed": "1.14.10-4ubuntu4.1",
+          "package": "dbus-bin",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.14.10-4ubuntu4.2",
+          "id": "CVE-2026-143951",
+          "installed": "1.14.10-4ubuntu4.1",
+          "package": "dbus-daemon",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.14.10-4ubuntu4.2",
+          "id": "CVE-2026-143951",
+          "installed": "1.14.10-4ubuntu4.1",
+          "package": "dbus-session-bus-common",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.14.10-4ubuntu4.2",
+          "id": "CVE-2026-143951",
+          "installed": "1.14.10-4ubuntu4.1",
+          "package": "dbus-system-bus-common",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.14.10-4ubuntu4.2",
+          "id": "CVE-2026-143951",
+          "installed": "1.14.10-4ubuntu4.1",
+          "package": "dbus-user-session",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.14.10-4ubuntu4.2",
+          "id": "CVE-2026-143951",
+          "installed": "1.14.10-4ubuntu4.1",
+          "package": "libdbus-1-3",
           "severity": "High"
         },
         {
@@ -47913,9 +48159,9 @@
     {
       "counts": {
         "critical": 19,
-        "high": 76,
+        "high": 83,
         "low": 103,
-        "medium": 2993
+        "medium": 3044
       },
       "digests": [
         "sha256:05f7c3e37f3ef3e3a28377c36c0c953c8ed3e6fab371b1afbde74f994b21096d",
@@ -48343,6 +48589,55 @@
           "severity": "High"
         },
         {
+          "fixed": "2.43-2ubuntu2.8",
+          "id": "CVE-2026-136270",
+          "installed": "2.43-2ubuntu2.4",
+          "package": "libc-bin",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.43-2ubuntu2.8",
+          "id": "CVE-2026-136270",
+          "installed": "2.43-2ubuntu2.4",
+          "package": "libc-dev-bin",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.43-2ubuntu2.8",
+          "id": "CVE-2026-136270",
+          "installed": "2.43-2ubuntu2.4",
+          "package": "libc-gconv-modules-extra",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.43-2ubuntu2.8",
+          "id": "CVE-2026-136270",
+          "installed": "2.43-2ubuntu2.4",
+          "package": "libc6",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.43-2ubuntu2.8",
+          "id": "CVE-2026-136270",
+          "installed": "2.43-2ubuntu2.4",
+          "package": "libc6-dev",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.43-2ubuntu2.8",
+          "id": "CVE-2026-136270",
+          "installed": "2.43-2ubuntu2.4",
+          "package": "locales",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.16.2-2ubuntu4.1",
+          "id": "CVE-2026-143951",
+          "installed": "1.16.2-2ubuntu4",
+          "package": "libdbus-1-3",
+          "severity": "High"
+        },
+        {
           "fixed": "1.13.8",
           "id": "CVE-2026-27601",
           "installed": "1.13.7",
@@ -48593,9 +48888,9 @@
     {
       "counts": {
         "critical": 12,
-        "high": 58,
+        "high": 65,
         "low": 103,
-        "medium": 2952
+        "medium": 3003
       },
       "digests": [
         "sha256:3bae1c4713264797c24c1dbd1d4e3abacece147dc42669af61d240083353ecce",
@@ -48939,6 +49234,55 @@
           "severity": "High"
         },
         {
+          "fixed": "2.43-2ubuntu2.8",
+          "id": "CVE-2026-136270",
+          "installed": "2.43-2ubuntu2.4",
+          "package": "libc-bin",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.43-2ubuntu2.8",
+          "id": "CVE-2026-136270",
+          "installed": "2.43-2ubuntu2.4",
+          "package": "libc-dev-bin",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.43-2ubuntu2.8",
+          "id": "CVE-2026-136270",
+          "installed": "2.43-2ubuntu2.4",
+          "package": "libc-gconv-modules-extra",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.43-2ubuntu2.8",
+          "id": "CVE-2026-136270",
+          "installed": "2.43-2ubuntu2.4",
+          "package": "libc6",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.43-2ubuntu2.8",
+          "id": "CVE-2026-136270",
+          "installed": "2.43-2ubuntu2.4",
+          "package": "libc6-dev",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.43-2ubuntu2.8",
+          "id": "CVE-2026-136270",
+          "installed": "2.43-2ubuntu2.4",
+          "package": "locales",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.16.2-2ubuntu4.1",
+          "id": "CVE-2026-143951",
+          "installed": "1.16.2-2ubuntu4",
+          "package": "libdbus-1-3",
+          "severity": "High"
+        },
+        {
           "fixed": "1.13.8",
           "id": "CVE-2026-27601",
           "installed": "1.13.7",
@@ -49098,9 +49442,9 @@
     {
       "counts": {
         "critical": 12,
-        "high": 65,
+        "high": 72,
         "low": 103,
-        "medium": 2954
+        "medium": 3005
       },
       "digests": [
         "sha256:82c7e35b8f19fd040eeaf4129e0f2baec950d8a11eeba159723ef042f3744bbb",
@@ -49465,6 +49809,55 @@
           "severity": "High"
         },
         {
+          "fixed": "2.43-2ubuntu2.8",
+          "id": "CVE-2026-136270",
+          "installed": "2.43-2ubuntu2.4",
+          "package": "libc-bin",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.43-2ubuntu2.8",
+          "id": "CVE-2026-136270",
+          "installed": "2.43-2ubuntu2.4",
+          "package": "libc-dev-bin",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.43-2ubuntu2.8",
+          "id": "CVE-2026-136270",
+          "installed": "2.43-2ubuntu2.4",
+          "package": "libc-gconv-modules-extra",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.43-2ubuntu2.8",
+          "id": "CVE-2026-136270",
+          "installed": "2.43-2ubuntu2.4",
+          "package": "libc6",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.43-2ubuntu2.8",
+          "id": "CVE-2026-136270",
+          "installed": "2.43-2ubuntu2.4",
+          "package": "libc6-dev",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.43-2ubuntu2.8",
+          "id": "CVE-2026-136270",
+          "installed": "2.43-2ubuntu2.4",
+          "package": "locales",
+          "severity": "High"
+        },
+        {
+          "fixed": "1.16.2-2ubuntu4.1",
+          "id": "CVE-2026-143951",
+          "installed": "1.16.2-2ubuntu4",
+          "package": "libdbus-1-3",
+          "severity": "High"
+        },
+        {
           "fixed": "2.6.3",
           "id": "CVE-2026-21441",
           "installed": "2.5.0",
@@ -49651,23 +50044,16 @@
     },
     {
       "counts": {
-        "critical": 6,
-        "high": 35,
+        "critical": 5,
+        "high": 39,
         "low": 23,
-        "medium": 944
+        "medium": 951
       },
       "digests": [
         "sha256:03351170e47f8e04eea9edcc0d14fb3433f4e5ec5d7e64e2012084b80819eb9b",
         "sha256:4e36757565856469735c56c0170431a6716726308f810446dc512258dc7dcccf"
       ],
       "findings": [
-        {
-          "fixed": "7.23.2",
-          "id": "CVE-2023-45133",
-          "installed": "7.20.13",
-          "package": "@babel/traverse",
-          "severity": "Critical"
-        },
         {
           "fixed": "4.7.10",
           "id": "CVE-2026-106445",
@@ -49750,6 +50136,34 @@
           "id": "CVE-2026-116689",
           "installed": "1.16.0",
           "package": "follow-redirects",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.43-2ubuntu2.8",
+          "id": "CVE-2026-136270",
+          "installed": "2.43-2ubuntu2.4",
+          "package": "libc-bin",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.43-2ubuntu2.8",
+          "id": "CVE-2026-136270",
+          "installed": "2.43-2ubuntu2.4",
+          "package": "libc-gconv-modules-extra",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.43-2ubuntu2.8",
+          "id": "CVE-2026-136270",
+          "installed": "2.43-2ubuntu2.4",
+          "package": "libc6",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.43-2ubuntu2.8",
+          "id": "CVE-2026-136270",
+          "installed": "2.43-2ubuntu2.4",
+          "package": "locales",
           "severity": "High"
         },
         {
@@ -49953,11 +50367,11 @@
     }
   ],
   "omitted": {
-    "critical": 544,
-    "high": 7285
+    "critical": 550,
+    "high": 7328
   },
   "scanner": {
-    "dbBuilt": "2026-12-09T06:24:53Z",
+    "dbBuilt": "2026-12-10T06:26:23Z",
     "name": "grype",
     "version": "0.120.1"
   },
