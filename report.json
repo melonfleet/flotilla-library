@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T19:16:51Z",
+  "generated": "2026-12-11T20:37:10Z",
   "images": [
     {
       "counts": {
@@ -1030,13 +1030,6 @@
         },
         {
           "fixed": null,
-          "id": "CVE-2026-119374",
-          "installed": "3.40.1-2+deb12u1",
-          "package": "libsqlite3-0",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
           "id": "CVE-2026-119379",
           "installed": "3.40.1-2+deb12u1",
           "package": "libsqlite3-0",
@@ -1124,6 +1117,13 @@
           "id": "CVE-2026-146838",
           "installed": "2.36-9+deb12u9",
           "package": "libc6",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-148636",
+          "installed": "5.36.0-7+deb12u1",
+          "package": "perl-base",
           "severity": "High"
         },
         {
@@ -2156,7 +2156,7 @@
         "critical": 0,
         "high": 6,
         "low": 26,
-        "medium": 225
+        "medium": 232
       },
       "digests": [
         "sha256:387ebbcca253026def04dc79e83d2323ac7d97bf309ddd090a8a3c702573e01a",
@@ -2211,9 +2211,9 @@
     {
       "counts": {
         "critical": 49,
-        "high": 764,
+        "high": 765,
         "low": 72,
-        "medium": 1276
+        "medium": 1283
       },
       "digests": [
         "sha256:38dc2727bfcfd5ede290f8ada114fc90368146f265ae4701ddddbcbe2a44ee52",
@@ -5707,17 +5707,17 @@
           "severity": "High"
         },
         {
-          "fixed": null,
-          "id": "CVE-2026-15370",
-          "installed": "0.11.2-r0",
-          "package": "libssh",
+          "fixed": "1.16.6-r0",
+          "id": "CVE-2026-143951",
+          "installed": "1.16.2-r1",
+          "package": "dbus-libs",
           "severity": "High"
         },
         {
           "fixed": null,
-          "id": "CVE-2026-16554",
-          "installed": "1.7.19-r0",
-          "package": "cjson",
+          "id": "CVE-2026-15370",
+          "installed": "0.11.2-r0",
+          "package": "libssh",
           "severity": "High"
         }
       ],
@@ -6764,9 +6764,9 @@
     {
       "counts": {
         "critical": 17,
-        "high": 248,
+        "high": 252,
         "low": 52,
-        "medium": 260
+        "medium": 272
       },
       "digests": [
         "sha256:10bbe21fbdc68b8fa955d85827aeed197ab46d62c8c745e949d322b9f4b73ff5",
@@ -7734,6 +7734,34 @@
         },
         {
           "fixed": null,
+          "id": "CVE-2026-148636",
+          "installed": "5.40.1-6+deb13u1",
+          "package": "libperl5.40",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-148636",
+          "installed": "5.40.1-6+deb13u1",
+          "package": "perl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-148636",
+          "installed": "5.40.1-6+deb13u1",
+          "package": "perl-base",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-148636",
+          "installed": "5.40.1-6+deb13u1",
+          "package": "perl-modules-5.40",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
           "id": "CVE-2026-54369",
           "installed": "2.3.2-2+b1",
           "package": "libacl1",
@@ -8633,10 +8661,10 @@
     },
     {
       "counts": {
-        "critical": 496,
-        "high": 2124,
-        "low": 266,
-        "medium": 2228
+        "critical": 514,
+        "high": 2160,
+        "low": 267,
+        "medium": 2250
       },
       "digests": [
         "sha256:3922767afb52a5777759fd8b28a3c9eee864daea96018a791f2429eae2a76571",
@@ -10178,6 +10206,97 @@
         },
         {
           "fixed": null,
+          "id": "CVE-2026-141830",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141837",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141840",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141842",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141847",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141857",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141858",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141859",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141861",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141869",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141870",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141877",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141878",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
           "id": "CVE-2026-14382",
           "installed": "149.0.7827.53-r0",
           "package": "chromium",
@@ -10277,6 +10396,41 @@
         {
           "fixed": null,
           "id": "CVE-2026-14425",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-147987",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-147989",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-148064",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-148079",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-148083",
           "installed": "149.0.7827.53-r0",
           "package": "chromium",
           "severity": "Critical"
@@ -12016,142 +12170,16 @@
           "installed": "149.0.7827.53-r0",
           "package": "chromium",
           "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-95310",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-95311",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-95313",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-95318",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-95325",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-95329",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-95331",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-95339",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-95347",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-95349",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-95350",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-95356",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-95357",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": "3.11.6",
-          "id": "GHSA-m5w8-4gq2-6f8x",
-          "installed": "3.11.2",
-          "package": "vm2",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2018-6553",
-          "installed": "2.4.18-r0",
-          "package": "cups-libs",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2019-10790",
-          "installed": "2.6.2",
-          "package": "taffydb",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2023-30533",
-          "installed": "0.18.5",
-          "package": "xlsx",
-          "severity": "High"
-        },
-        {
-          "fixed": "1.20.10, 1.21.3",
-          "id": "CVE-2023-39325",
-          "installed": "go1.20.7",
-          "package": "stdlib",
-          "severity": "High"
         }
       ],
       "reference": "docker.io/flowiseai/flowise:3.1.4"
     },
     {
       "counts": {
-        "critical": 108,
-        "high": 337,
-        "low": 29,
-        "medium": 251
+        "critical": 116,
+        "high": 349,
+        "low": 37,
+        "medium": 267
       },
       "digests": [
         "sha256:48b63b9bc3d042a1301c32971b01af8841c7f059b452589c5bf77f475ba44c61",
@@ -12765,6 +12793,62 @@
           "id": "CVE-2026-129496",
           "installed": "8.4.26-1~deb13u1",
           "package": "php8.4-zip",
+          "severity": "Critical"
+        },
+        {
+          "fixed": "2.4.72-1~deb13u1",
+          "id": "CVE-2026-130807",
+          "installed": "2.4.68-1~deb13u1",
+          "package": "apache2",
+          "severity": "Critical"
+        },
+        {
+          "fixed": "2.4.72-1~deb13u1",
+          "id": "CVE-2026-130807",
+          "installed": "2.4.68-1~deb13u1",
+          "package": "apache2-bin",
+          "severity": "Critical"
+        },
+        {
+          "fixed": "2.4.72-1~deb13u1",
+          "id": "CVE-2026-130807",
+          "installed": "2.4.68-1~deb13u1",
+          "package": "apache2-data",
+          "severity": "Critical"
+        },
+        {
+          "fixed": "2.4.72-1~deb13u1",
+          "id": "CVE-2026-130807",
+          "installed": "2.4.68-1~deb13u1",
+          "package": "apache2-utils",
+          "severity": "Critical"
+        },
+        {
+          "fixed": "2.4.72-1~deb13u1",
+          "id": "CVE-2026-137827",
+          "installed": "2.4.68-1~deb13u1",
+          "package": "apache2",
+          "severity": "Critical"
+        },
+        {
+          "fixed": "2.4.72-1~deb13u1",
+          "id": "CVE-2026-137827",
+          "installed": "2.4.68-1~deb13u1",
+          "package": "apache2-bin",
+          "severity": "Critical"
+        },
+        {
+          "fixed": "2.4.72-1~deb13u1",
+          "id": "CVE-2026-137827",
+          "installed": "2.4.68-1~deb13u1",
+          "package": "apache2-data",
+          "severity": "Critical"
+        },
+        {
+          "fixed": "2.4.72-1~deb13u1",
+          "id": "CVE-2026-137827",
+          "installed": "2.4.68-1~deb13u1",
+          "package": "apache2-utils",
           "severity": "Critical"
         },
         {
@@ -14161,6 +14245,62 @@
           "severity": "High"
         },
         {
+          "fixed": "2.4.72-1~deb13u1",
+          "id": "CVE-2026-138782",
+          "installed": "2.4.68-1~deb13u1",
+          "package": "apache2",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.4.72-1~deb13u1",
+          "id": "CVE-2026-138782",
+          "installed": "2.4.68-1~deb13u1",
+          "package": "apache2-bin",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.4.72-1~deb13u1",
+          "id": "CVE-2026-138782",
+          "installed": "2.4.68-1~deb13u1",
+          "package": "apache2-data",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.4.72-1~deb13u1",
+          "id": "CVE-2026-138782",
+          "installed": "2.4.68-1~deb13u1",
+          "package": "apache2-utils",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.4.72-1~deb13u1",
+          "id": "CVE-2026-141404",
+          "installed": "2.4.68-1~deb13u1",
+          "package": "apache2",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.4.72-1~deb13u1",
+          "id": "CVE-2026-141404",
+          "installed": "2.4.68-1~deb13u1",
+          "package": "apache2-bin",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.4.72-1~deb13u1",
+          "id": "CVE-2026-141404",
+          "installed": "2.4.68-1~deb13u1",
+          "package": "apache2-data",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.4.72-1~deb13u1",
+          "id": "CVE-2026-141404",
+          "installed": "2.4.68-1~deb13u1",
+          "package": "apache2-utils",
+          "severity": "High"
+        },
+        {
           "fixed": null,
           "id": "CVE-2026-141595",
           "installed": "2.8.3-1~deb13u1",
@@ -14207,6 +14347,34 @@
           "id": "CVE-2026-146838",
           "installed": "2.41-12+deb13u4",
           "package": "libc6",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-148636",
+          "installed": "5.40.1-6+deb13u1",
+          "package": "libperl5.40",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-148636",
+          "installed": "5.40.1-6+deb13u1",
+          "package": "perl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-148636",
+          "installed": "5.40.1-6+deb13u1",
+          "package": "perl-base",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-148636",
+          "installed": "5.40.1-6+deb13u1",
+          "package": "perl-modules-5.40",
           "severity": "High"
         },
         {
@@ -15281,7 +15449,7 @@
         "critical": 21,
         "high": 102,
         "low": 11,
-        "medium": 44
+        "medium": 43
       },
       "digests": [
         "sha256:b28bae15e219c998fb0e0424ed724930cc61b1f61fb404d47c862f9a23f9e572",
@@ -16157,7 +16325,7 @@
         "critical": 4,
         "high": 19,
         "low": 4,
-        "medium": 11
+        "medium": 10
       },
       "digests": [
         "sha256:1107dd5274e0ada47e42472b7a7e71f3b2a2fe878878108f3e2f9e51528f0193",
@@ -16333,7 +16501,7 @@
         "critical": 5,
         "high": 54,
         "low": 8,
-        "medium": 36
+        "medium": 34
       },
       "digests": [
         "sha256:7d8aca849b113b416a5b90b73659c46190c3720463f0b53da22440c2ada3b36e",
@@ -16759,9 +16927,9 @@
     {
       "counts": {
         "critical": 85,
-        "high": 884,
+        "high": 887,
         "low": 131,
-        "medium": 1412
+        "medium": 1427
       },
       "digests": [
         "sha256:130241f28d01fa80dfa3b44f7d89781c188d8642ecab9024f079f19f9f82baa0",
@@ -20274,7 +20442,7 @@
     {
       "counts": {
         "critical": 41,
-        "high": 337,
+        "high": 338,
         "low": 59,
         "medium": 280
       },
@@ -21233,6 +21401,13 @@
           "id": "CVE-2026-146838",
           "installed": "2.41-12+deb13u3",
           "package": "locales",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-148636",
+          "installed": "5.40.1-6",
+          "package": "perl-base",
           "severity": "High"
         },
         {
@@ -22937,7 +23112,7 @@
         "critical": 2,
         "high": 26,
         "low": 55,
-        "medium": 454
+        "medium": 465
       },
       "digests": [
         "sha256:19ecfcc825f5925fdc7142a605335a54fd83fb0101be1232b6f5062cee01f785",
@@ -23148,7 +23323,7 @@
         "critical": 14,
         "high": 80,
         "low": 79,
-        "medium": 377
+        "medium": 379
       },
       "digests": [
         "sha256:89fd95ee2942880ca00eae964266958a394421ddbdf69bca62e38afc55f5900e",
@@ -23821,7 +23996,7 @@
         "critical": 0,
         "high": 3,
         "low": 8,
-        "medium": 698
+        "medium": 706
       },
       "digests": [
         "sha256:3339b0a9443f11155d966e3a5259641bd48acb0251fdc060744709a2a0408dde",
@@ -23857,7 +24032,7 @@
         "critical": 2,
         "high": 21,
         "low": 16,
-        "medium": 222
+        "medium": 228
       },
       "digests": [
         "sha256:a18a67668df9389cbfe49d81ca9bd20428fa6b82ce9ae0b79961dadf56281493",
@@ -24109,7 +24284,7 @@
     {
       "counts": {
         "critical": 1,
-        "high": 154,
+        "high": 158,
         "low": 51,
         "medium": 176
       },
@@ -24592,6 +24767,34 @@
           "id": "CVE-2026-146838",
           "installed": "2.41-12+deb13u4",
           "package": "locales",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-148636",
+          "installed": "5.40.1-6+deb13u1",
+          "package": "libperl5.40",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-148636",
+          "installed": "5.40.1-6+deb13u1",
+          "package": "perl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-148636",
+          "installed": "5.40.1-6+deb13u1",
+          "package": "perl-base",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-148636",
+          "installed": "5.40.1-6+deb13u1",
+          "package": "perl-modules-5.40",
           "severity": "High"
         },
         {
@@ -25211,7 +25414,7 @@
         "critical": 0,
         "high": 13,
         "low": 7,
-        "medium": 109
+        "medium": 115
       },
       "digests": [
         "sha256:54cb013d76cd1fd6c0a0708f34062ad61c452bb6f016b434c6c33f1a765d2b58",
@@ -25315,7 +25518,7 @@
     {
       "counts": {
         "critical": 0,
-        "high": 85,
+        "high": 86,
         "low": 21,
         "medium": 87
       },
@@ -25511,6 +25714,13 @@
           "id": "CVE-2026-146838",
           "installed": "2.41-12+deb13u4",
           "package": "libc6",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-148636",
+          "installed": "5.40.1-6+deb13u1",
+          "package": "perl-base",
           "severity": "High"
         },
         {
@@ -25927,7 +26137,7 @@
         "critical": 3,
         "high": 36,
         "low": 3,
-        "medium": 23
+        "medium": 22
       },
       "digests": [
         "sha256:82f6ff4a7f982960c8aa51617fea3aabc485df6e55cce80d22deb1de36f1bc3c",
@@ -26212,10 +26422,10 @@
     },
     {
       "counts": {
-        "critical": 28,
-        "high": 343,
-        "low": 103,
-        "medium": 579
+        "critical": 36,
+        "high": 355,
+        "low": 111,
+        "medium": 603
       },
       "digests": [
         "sha256:3ce2f1f06b5bd75e4a324ba34a93cb69fb74aa1561f48b6c5318537feef66890",
@@ -26318,6 +26528,62 @@
           "id": "CVE-2026-129496",
           "installed": "8.3.36",
           "package": "php-cli",
+          "severity": "Critical"
+        },
+        {
+          "fixed": "2.4.72-1~deb13u1",
+          "id": "CVE-2026-130807",
+          "installed": "2.4.69-1~deb13u1",
+          "package": "apache2",
+          "severity": "Critical"
+        },
+        {
+          "fixed": "2.4.72-1~deb13u1",
+          "id": "CVE-2026-130807",
+          "installed": "2.4.69-1~deb13u1",
+          "package": "apache2-bin",
+          "severity": "Critical"
+        },
+        {
+          "fixed": "2.4.72-1~deb13u1",
+          "id": "CVE-2026-130807",
+          "installed": "2.4.69-1~deb13u1",
+          "package": "apache2-data",
+          "severity": "Critical"
+        },
+        {
+          "fixed": "2.4.72-1~deb13u1",
+          "id": "CVE-2026-130807",
+          "installed": "2.4.69-1~deb13u1",
+          "package": "apache2-utils",
+          "severity": "Critical"
+        },
+        {
+          "fixed": "2.4.72-1~deb13u1",
+          "id": "CVE-2026-137827",
+          "installed": "2.4.69-1~deb13u1",
+          "package": "apache2",
+          "severity": "Critical"
+        },
+        {
+          "fixed": "2.4.72-1~deb13u1",
+          "id": "CVE-2026-137827",
+          "installed": "2.4.69-1~deb13u1",
+          "package": "apache2-bin",
+          "severity": "Critical"
+        },
+        {
+          "fixed": "2.4.72-1~deb13u1",
+          "id": "CVE-2026-137827",
+          "installed": "2.4.69-1~deb13u1",
+          "package": "apache2-data",
+          "severity": "Critical"
+        },
+        {
+          "fixed": "2.4.72-1~deb13u1",
+          "id": "CVE-2026-137827",
+          "installed": "2.4.69-1~deb13u1",
+          "package": "apache2-utils",
           "severity": "Critical"
         },
         {
@@ -27364,21 +27630,21 @@
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8:7.1.1.43+dfsg1-1+deb13u15",
           "id": "CVE-2026-123273",
           "installed": "8:7.1.1.43+dfsg1-1+deb13u12",
           "package": "imagemagick-7-common",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8:7.1.1.43+dfsg1-1+deb13u15",
           "id": "CVE-2026-123273",
           "installed": "8:7.1.1.43+dfsg1-1+deb13u12",
           "package": "libmagickcore-7.q16-10",
           "severity": "High"
         },
         {
-          "fixed": null,
+          "fixed": "8:7.1.1.43+dfsg1-1+deb13u15",
           "id": "CVE-2026-123273",
           "installed": "8:7.1.1.43+dfsg1-1+deb13u12",
           "package": "libmagickwand-7.q16-10",
@@ -27511,6 +27777,34 @@
           "severity": "High"
         },
         {
+          "fixed": "2.4.72-1~deb13u1",
+          "id": "CVE-2026-138782",
+          "installed": "2.4.69-1~deb13u1",
+          "package": "apache2",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.4.72-1~deb13u1",
+          "id": "CVE-2026-138782",
+          "installed": "2.4.69-1~deb13u1",
+          "package": "apache2-bin",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.4.72-1~deb13u1",
+          "id": "CVE-2026-138782",
+          "installed": "2.4.69-1~deb13u1",
+          "package": "apache2-data",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.4.72-1~deb13u1",
+          "id": "CVE-2026-138782",
+          "installed": "2.4.69-1~deb13u1",
+          "package": "apache2-utils",
+          "severity": "High"
+        },
+        {
           "fixed": null,
           "id": "CVE-2026-140360",
           "installed": "8:7.1.1.43+dfsg1-1+deb13u12",
@@ -27676,6 +27970,34 @@
           "id": "CVE-2026-140378",
           "installed": "8:7.1.1.43+dfsg1-1+deb13u12",
           "package": "libmagickwand-7.q16-10",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.4.72-1~deb13u1",
+          "id": "CVE-2026-141404",
+          "installed": "2.4.69-1~deb13u1",
+          "package": "apache2",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.4.72-1~deb13u1",
+          "id": "CVE-2026-141404",
+          "installed": "2.4.69-1~deb13u1",
+          "package": "apache2-bin",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.4.72-1~deb13u1",
+          "id": "CVE-2026-141404",
+          "installed": "2.4.69-1~deb13u1",
+          "package": "apache2-data",
+          "severity": "High"
+        },
+        {
+          "fixed": "2.4.72-1~deb13u1",
+          "id": "CVE-2026-141404",
+          "installed": "2.4.69-1~deb13u1",
+          "package": "apache2-utils",
           "severity": "High"
         },
         {
@@ -27753,6 +28075,34 @@
           "id": "CVE-2026-146838",
           "installed": "2.41-12+deb13u4",
           "package": "libc6-dev",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-148636",
+          "installed": "5.40.1-6+deb13u1",
+          "package": "libperl5.40",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-148636",
+          "installed": "5.40.1-6+deb13u1",
+          "package": "perl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-148636",
+          "installed": "5.40.1-6+deb13u1",
+          "package": "perl-base",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-148636",
+          "installed": "5.40.1-6+deb13u1",
+          "package": "perl-modules-5.40",
           "severity": "High"
         },
         {
@@ -28824,10 +29174,10 @@
     },
     {
       "counts": {
-        "critical": 1050,
-        "high": 3759,
+        "critical": 1076,
+        "high": 3806,
         "low": 399,
-        "medium": 3857
+        "medium": 3863
       },
       "digests": [
         "sha256:9912da7d7d9b6ddc0c2d904beb84d24689c1ed9c33b81419eb9008663a92a329",
@@ -33036,7 +33386,7 @@
         "critical": 4,
         "high": 38,
         "low": 10,
-        "medium": 157
+        "medium": 163
       },
       "digests": [
         "sha256:56587518b22609f472d56847251d1453a2796aea8a1cb84b7ce22ff9adad77ce",
@@ -34094,7 +34444,7 @@
     {
       "counts": {
         "critical": 0,
-        "high": 94,
+        "high": 95,
         "low": 28,
         "medium": 97
       },
@@ -34297,6 +34647,13 @@
           "id": "CVE-2026-146838",
           "installed": "2.41-12+deb13u4",
           "package": "libc6",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-148636",
+          "installed": "5.40.1-6+deb13u1",
+          "package": "perl-base",
           "severity": "High"
         },
         {
@@ -34767,7 +35124,7 @@
     {
       "counts": {
         "critical": 10,
-        "high": 136,
+        "high": 137,
         "low": 26,
         "medium": 151
       },
@@ -35492,6 +35849,13 @@
         },
         {
           "fixed": null,
+          "id": "CVE-2026-148636",
+          "installed": "5.36.0-7+deb12u3",
+          "package": "perl-base",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
           "id": "CVE-2026-19499",
           "installed": "2.36-9+deb12u14",
           "package": "libc-bin",
@@ -35804,9 +36168,9 @@
     {
       "counts": {
         "critical": 27,
-        "high": 661,
+        "high": 662,
         "low": 86,
-        "medium": 1178
+        "medium": 1183
       },
       "digests": [
         "sha256:4a1029867755efae922b562be89d4a842e7325f486f506c47241eab60fa9b431",
@@ -39272,6 +39636,13 @@
           "severity": "High"
         },
         {
+          "fixed": "1.16.6-r0",
+          "id": "CVE-2026-143951",
+          "installed": "1.16.2-r2",
+          "package": "dbus-libs",
+          "severity": "High"
+        },
+        {
           "fixed": "6.6.13",
           "id": "CVE-2026-144306",
           "installed": "6.5.4",
@@ -39302,13 +39673,6 @@
         {
           "fixed": "7.5.4",
           "id": "CVE-2026-23950",
-          "installed": "6.1.15",
-          "package": "tar",
-          "severity": "High"
-        },
-        {
-          "fixed": "7.5.7",
-          "id": "CVE-2026-24842",
           "installed": "6.1.15",
           "package": "tar",
           "severity": "High"
@@ -39516,7 +39880,7 @@
     {
       "counts": {
         "critical": 29,
-        "high": 237,
+        "high": 238,
         "low": 24,
         "medium": 186
       },
@@ -40555,6 +40919,13 @@
           "severity": "High"
         },
         {
+          "fixed": null,
+          "id": "CVE-2026-148636",
+          "installed": "5.40.1-6+deb13u1",
+          "package": "perl-base",
+          "severity": "High"
+        },
+        {
           "fixed": "17.12-0+deb13u1",
           "id": "CVE-2026-18447",
           "installed": "17.11-0+deb13u1",
@@ -41395,7 +41766,7 @@
         "critical": 18,
         "high": 110,
         "low": 28,
-        "medium": 56
+        "medium": 55
       },
       "digests": [
         "sha256:1de3b99b9e3e080ba73b4028324b425274ad00d676803603f7f19efdc416045b",
@@ -42304,9 +42675,9 @@
     {
       "counts": {
         "critical": 64,
-        "high": 915,
+        "high": 916,
         "low": 131,
-        "medium": 1488
+        "medium": 1489
       },
       "digests": [
         "sha256:1994d77ab18293108c449f2429fdf7877f69d56b61110da16812902223fbff7d",
@@ -45821,7 +46192,7 @@
         "critical": 35,
         "high": 274,
         "low": 149,
-        "medium": 3342
+        "medium": 3352
       },
       "digests": [
         "sha256:63859e7302a0533a773655c99071756bbc4a0c710ea3259f1e02671b56cdf8dd",
@@ -47999,7 +48370,7 @@
         "critical": 2,
         "high": 19,
         "low": 0,
-        "medium": 8
+        "medium": 7
       },
       "digests": [
         "sha256:094eb186e55235db367e90e9d56140e5897b7044c41de23cde4cc18e6da1242e",
@@ -48161,7 +48532,7 @@
         "critical": 19,
         "high": 83,
         "low": 103,
-        "medium": 3044
+        "medium": 3067
       },
       "digests": [
         "sha256:05f7c3e37f3ef3e3a28377c36c0c953c8ed3e6fab371b1afbde74f994b21096d",
@@ -48890,7 +49261,7 @@
         "critical": 12,
         "high": 65,
         "low": 103,
-        "medium": 3003
+        "medium": 3026
       },
       "digests": [
         "sha256:3bae1c4713264797c24c1dbd1d4e3abacece147dc42669af61d240083353ecce",
@@ -49444,7 +49815,7 @@
         "critical": 12,
         "high": 72,
         "low": 103,
-        "medium": 3005
+        "medium": 3028
       },
       "digests": [
         "sha256:82c7e35b8f19fd040eeaf4129e0f2baec950d8a11eeba159723ef042f3744bbb",
@@ -50047,7 +50418,7 @@
         "critical": 5,
         "high": 39,
         "low": 23,
-        "medium": 951
+        "medium": 963
       },
       "digests": [
         "sha256:03351170e47f8e04eea9edcc0d14fb3433f4e5ec5d7e64e2012084b80819eb9b",
@@ -50367,11 +50738,11 @@
     }
   ],
   "omitted": {
-    "critical": 550,
-    "high": 7328
+    "critical": 590,
+    "high": 7421
   },
   "scanner": {
-    "dbBuilt": "2026-12-10T06:26:23Z",
+    "dbBuilt": "2026-12-11T06:24:32Z",
     "name": "grype",
     "version": "0.120.1"
   },
