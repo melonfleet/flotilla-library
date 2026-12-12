@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T20:37:10Z",
+  "generated": "2026-12-12T19:15:00Z",
   "images": [
     {
       "counts": {
@@ -2156,7 +2156,7 @@
         "critical": 0,
         "high": 6,
         "low": 26,
-        "medium": 232
+        "medium": 233
       },
       "digests": [
         "sha256:387ebbcca253026def04dc79e83d2323ac7d97bf309ddd090a8a3c702573e01a",
@@ -2212,8 +2212,8 @@
       "counts": {
         "critical": 49,
         "high": 765,
-        "low": 72,
-        "medium": 1283
+        "low": 73,
+        "medium": 1285
       },
       "digests": [
         "sha256:38dc2727bfcfd5ede290f8ada114fc90368146f265ae4701ddddbcbe2a44ee52",
@@ -5727,7 +5727,7 @@
       "counts": {
         "critical": 20,
         "high": 108,
-        "low": 14,
+        "low": 15,
         "medium": 68
       },
       "digests": [
@@ -8661,10 +8661,10 @@
     },
     {
       "counts": {
-        "critical": 514,
-        "high": 2160,
-        "low": 267,
-        "medium": 2250
+        "critical": 525,
+        "high": 2196,
+        "low": 272,
+        "medium": 2276
       },
       "digests": [
         "sha256:3922767afb52a5777759fd8b28a3c9eee864daea96018a791f2429eae2a76571",
@@ -10206,6 +10206,27 @@
         },
         {
           "fixed": null,
+          "id": "CVE-2026-141766",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141782",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141783",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
           "id": "CVE-2026-141830",
           "installed": "149.0.7827.53-r0",
           "package": "chromium",
@@ -10402,6 +10423,55 @@
         },
         {
           "fixed": null,
+          "id": "CVE-2026-147852",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-147870",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-147880",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-147890",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-147970",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-147973",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-147982",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
           "id": "CVE-2026-147987",
           "installed": "149.0.7827.53-r0",
           "package": "chromium",
@@ -10410,6 +10480,13 @@
         {
           "fixed": null,
           "id": "CVE-2026-147989",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-148036",
           "installed": "149.0.7827.53-r0",
           "package": "chromium",
           "severity": "Critical"
@@ -12092,83 +12169,6 @@
           "id": "CVE-2026-92957",
           "installed": "3.11.2",
           "package": "vm2",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-93372",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-93373",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-93374",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": "3.12.1",
-          "id": "CVE-2026-93605",
-          "installed": "3.11.2",
-          "package": "vm2",
-          "severity": "Critical"
-        },
-        {
-          "fixed": "8.23.0-r0",
-          "id": "CVE-2026-94265",
-          "installed": "8.20.0-r0",
-          "package": "curl",
-          "severity": "Critical"
-        },
-        {
-          "fixed": "8.23.0-r0",
-          "id": "CVE-2026-94265",
-          "installed": "8.20.0-r0",
-          "package": "libcurl",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-95277",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-95281",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-95283",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-95284",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-95299",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
           "severity": "Critical"
         }
       ],
@@ -15447,7 +15447,7 @@
     {
       "counts": {
         "critical": 21,
-        "high": 102,
+        "high": 103,
         "low": 11,
         "medium": 43
       },
@@ -15996,6 +15996,13 @@
           "severity": "High"
         },
         {
+          "fixed": "0.27.1",
+          "id": "CVE-2026-85280",
+          "installed": "v0.26.1",
+          "package": "github.com/go-openapi/swag/yamlutils",
+          "severity": "High"
+        },
+        {
           "fixed": "8.23.0-r0",
           "id": "CVE-2026-86409",
           "installed": "8.22.0-r0",
@@ -16323,7 +16330,7 @@
     {
       "counts": {
         "critical": 4,
-        "high": 19,
+        "high": 20,
         "low": 4,
         "medium": 10
       },
@@ -16449,6 +16456,13 @@
           "id": "CVE-2026-83663",
           "installed": "v0.24.0",
           "package": "github.com/apache/thrift",
+          "severity": "High"
+        },
+        {
+          "fixed": "0.27.1",
+          "id": "CVE-2026-85280",
+          "installed": "v0.26.1",
+          "package": "github.com/go-openapi/swag/yamlutils",
           "severity": "High"
         },
         {
@@ -16928,7 +16942,7 @@
       "counts": {
         "critical": 85,
         "high": 887,
-        "low": 131,
+        "low": 132,
         "medium": 1427
       },
       "digests": [
@@ -23112,7 +23126,7 @@
         "critical": 2,
         "high": 26,
         "low": 55,
-        "medium": 465
+        "medium": 504
       },
       "digests": [
         "sha256:19ecfcc825f5925fdc7142a605335a54fd83fb0101be1232b6f5062cee01f785",
@@ -23323,7 +23337,7 @@
         "critical": 14,
         "high": 80,
         "low": 79,
-        "medium": 379
+        "medium": 418
       },
       "digests": [
         "sha256:89fd95ee2942880ca00eae964266958a394421ddbdf69bca62e38afc55f5900e",
@@ -23996,7 +24010,7 @@
         "critical": 0,
         "high": 3,
         "low": 8,
-        "medium": 706
+        "medium": 710
       },
       "digests": [
         "sha256:3339b0a9443f11155d966e3a5259641bd48acb0251fdc060744709a2a0408dde",
@@ -24032,7 +24046,7 @@
         "critical": 2,
         "high": 21,
         "low": 16,
-        "medium": 228
+        "medium": 248
       },
       "digests": [
         "sha256:a18a67668df9389cbfe49d81ca9bd20428fa6b82ce9ae0b79961dadf56281493",
@@ -25414,7 +25428,7 @@
         "critical": 0,
         "high": 13,
         "low": 7,
-        "medium": 115
+        "medium": 116
       },
       "digests": [
         "sha256:54cb013d76cd1fd6c0a0708f34062ad61c452bb6f016b434c6c33f1a765d2b58",
@@ -29174,10 +29188,10 @@
     },
     {
       "counts": {
-        "critical": 1076,
-        "high": 3806,
+        "critical": 1082,
+        "high": 3841,
         "low": 399,
-        "medium": 3863
+        "medium": 3869
       },
       "digests": [
         "sha256:9912da7d7d9b6ddc0c2d904beb84d24689c1ed9c33b81419eb9008663a92a329",
@@ -33386,7 +33400,7 @@
         "critical": 4,
         "high": 38,
         "low": 10,
-        "medium": 163
+        "medium": 164
       },
       "digests": [
         "sha256:56587518b22609f472d56847251d1453a2796aea8a1cb84b7ce22ff9adad77ce",
@@ -41765,7 +41779,7 @@
       "counts": {
         "critical": 18,
         "high": 110,
-        "low": 28,
+        "low": 30,
         "medium": 55
       },
       "digests": [
@@ -46192,7 +46206,7 @@
         "critical": 35,
         "high": 274,
         "low": 149,
-        "medium": 3352
+        "medium": 3406
       },
       "digests": [
         "sha256:63859e7302a0533a773655c99071756bbc4a0c710ea3259f1e02671b56cdf8dd",
@@ -48532,7 +48546,7 @@
         "critical": 19,
         "high": 83,
         "low": 103,
-        "medium": 3067
+        "medium": 3130
       },
       "digests": [
         "sha256:05f7c3e37f3ef3e3a28377c36c0c953c8ed3e6fab371b1afbde74f994b21096d",
@@ -49261,7 +49275,7 @@
         "critical": 12,
         "high": 65,
         "low": 103,
-        "medium": 3026
+        "medium": 3089
       },
       "digests": [
         "sha256:3bae1c4713264797c24c1dbd1d4e3abacece147dc42669af61d240083353ecce",
@@ -49815,7 +49829,7 @@
         "critical": 12,
         "high": 72,
         "low": 103,
-        "medium": 3028
+        "medium": 3091
       },
       "digests": [
         "sha256:82c7e35b8f19fd040eeaf4129e0f2baec950d8a11eeba159723ef042f3744bbb",
@@ -50417,8 +50431,8 @@
       "counts": {
         "critical": 5,
         "high": 39,
-        "low": 23,
-        "medium": 963
+        "low": 21,
+        "medium": 1072
       },
       "digests": [
         "sha256:03351170e47f8e04eea9edcc0d14fb3433f4e5ec5d7e64e2012084b80819eb9b",
@@ -50738,11 +50752,11 @@
     }
   ],
   "omitted": {
-    "critical": 590,
-    "high": 7421
+    "critical": 607,
+    "high": 7492
   },
   "scanner": {
-    "dbBuilt": "2026-12-11T06:24:32Z",
+    "dbBuilt": "2026-12-12T06:22:59Z",
     "name": "grype",
     "version": "0.120.1"
   },
