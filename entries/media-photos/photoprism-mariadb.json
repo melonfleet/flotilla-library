@@ -28,7 +28,7 @@
           "MARIADB_DATABASE={{option:database}}",
           "MARIADB_USER=photoprism"
         ],
-        "image": "docker.io/library/mariadb:13.0.2",
+        "image": "docker.io/library/mariadb:13.1.2",
         "readyPort": 3306,
         "role": "db",
         "secretEnv": [
@@ -82,9 +82,6 @@
     ]
   },
   "summary": "AI-powered photo management app that categorizes and tags family photo collections.",
-  "tested": {
-    "date": "2026-10-12",
-    "macs": 1
-  },
+  "tested": null,
   "title": "PhotoPrism + MariaDB"
 }
