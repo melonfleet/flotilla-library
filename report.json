@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-18T10:27:52Z",
+  "generated": "2026-12-19T09:58:49Z",
   "images": [
     {
       "counts": {
         "critical": 47,
-        "high": 281,
+        "high": 283,
         "low": 73,
-        "medium": 351
+        "medium": 354
       },
       "digests": [
         "sha256:7c2ac97dfc3881daf4a5a4b6c50c9b7848f504e4eec26edf61c7a8a6ab2a0ba3",
@@ -1296,6 +1296,20 @@
         },
         {
           "fixed": null,
+          "id": "CVE-2026-154739",
+          "installed": "3.40.1-2+deb12u1",
+          "package": "libsqlite3-0",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-154740",
+          "installed": "3.40.1-2+deb12u1",
+          "package": "libsqlite3-0",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
           "id": "CVE-2026-19499",
           "installed": "2.36-9+deb12u9",
           "package": "libc-bin",
@@ -2317,7 +2331,7 @@
         "critical": 0,
         "high": 6,
         "low": 26,
-        "medium": 273
+        "medium": 271
       },
       "digests": [
         "sha256:387ebbcca253026def04dc79e83d2323ac7d97bf309ddd090a8a3c702573e01a",
@@ -2374,7 +2388,7 @@
         "critical": 49,
         "high": 871,
         "low": 83,
-        "medium": 1422
+        "medium": 1431
       },
       "digests": [
         "sha256:38dc2727bfcfd5ede290f8ada114fc90368146f265ae4701ddddbcbe2a44ee52",
@@ -5889,7 +5903,7 @@
         "critical": 20,
         "high": 124,
         "low": 15,
-        "medium": 77
+        "medium": 78
       },
       "digests": [
         "sha256:6373d89ab2767c52875aee1aafd3731781abb4a5774f5633f7d9d8762efde536",
@@ -7065,9 +7079,9 @@
     {
       "counts": {
         "critical": 27,
-        "high": 275,
+        "high": 277,
         "low": 59,
-        "medium": 335
+        "medium": 337
       },
       "digests": [
         "sha256:10bbe21fbdc68b8fa955d85827aeed197ab46d62c8c745e949d322b9f4b73ff5",
@@ -8294,6 +8308,20 @@
         },
         {
           "fixed": null,
+          "id": "CVE-2026-154739",
+          "installed": "3.46.1-7+deb13u2",
+          "package": "libsqlite3-0",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-154740",
+          "installed": "3.46.1-7+deb13u2",
+          "package": "libsqlite3-0",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
           "id": "CVE-2026-54369",
           "installed": "2.3.2-2+b1",
           "package": "libacl1",
@@ -9193,10 +9221,10 @@
     },
     {
       "counts": {
-        "critical": 571,
-        "high": 2334,
-        "low": 288,
-        "medium": 2451
+        "critical": 572,
+        "high": 2336,
+        "low": 294,
+        "medium": 2512
       },
       "digests": [
         "sha256:3922767afb52a5777759fd8b28a3c9eee864daea96018a791f2429eae2a76571",
@@ -10711,6 +10739,13 @@
         {
           "fixed": null,
           "id": "CVE-2026-141685",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141691",
           "installed": "149.0.7827.53-r0",
           "package": "chromium",
           "severity": "Critical"
@@ -12695,13 +12730,6 @@
           "installed": "149.0.7827.53-r0",
           "package": "chromium",
           "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-87558",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
         }
       ],
       "reference": "docker.io/flowiseai/flowise:3.1.4"
@@ -12709,9 +12737,9 @@
     {
       "counts": {
         "critical": 194,
-        "high": 410,
+        "high": 412,
         "low": 55,
-        "medium": 416
+        "medium": 418
       },
       "digests": [
         "sha256:48b63b9bc3d042a1301c32971b01af8841c7f059b452589c5bf77f475ba44c61",
@@ -15883,6 +15911,20 @@
           "severity": "High"
         },
         {
+          "fixed": null,
+          "id": "CVE-2026-154739",
+          "installed": "3.46.1-7+deb13u2",
+          "package": "libsqlite3-0",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-154740",
+          "installed": "3.46.1-7+deb13u2",
+          "package": "libsqlite3-0",
+          "severity": "High"
+        },
+        {
           "fixed": "17.12-0+deb13u1",
           "id": "CVE-2026-18447",
           "installed": "17.11-0+deb13u1",
@@ -16202,20 +16244,6 @@
           "id": "CVE-2026-66046",
           "installed": "2.8.3-1~deb13u1",
           "package": "libexpat1",
-          "severity": "High"
-        },
-        {
-          "fixed": "2.4.69-1~deb13u1",
-          "id": "CVE-2026-73636",
-          "installed": "2.4.68-1~deb13u1",
-          "package": "apache2",
-          "severity": "High"
-        },
-        {
-          "fixed": "2.4.69-1~deb13u1",
-          "id": "CVE-2026-73636",
-          "installed": "2.4.68-1~deb13u1",
-          "package": "apache2-bin",
           "severity": "High"
         }
       ],
@@ -18007,7 +18035,7 @@
         "critical": 86,
         "high": 998,
         "low": 151,
-        "medium": 1582
+        "medium": 1601
       },
       "digests": [
         "sha256:130241f28d01fa80dfa3b44f7d89781c188d8642ecab9024f079f19f9f82baa0",
@@ -21520,9 +21548,9 @@
     {
       "counts": {
         "critical": 43,
-        "high": 357,
+        "high": 359,
         "low": 63,
-        "medium": 319
+        "medium": 321
       },
       "digests": [
         "sha256:7536c1009c6ea50dadd2b244165efb357504ca0f2670abefbceb1c773cc7e13d",
@@ -22633,6 +22661,20 @@
           "id": "CVE-2026-150246",
           "installed": "1:4.17.4-2",
           "package": "passwd",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-154739",
+          "installed": "3.46.1-7+deb13u1",
+          "package": "libsqlite3-0",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-154740",
+          "installed": "3.46.1-7+deb13u1",
+          "package": "libsqlite3-0",
           "severity": "High"
         },
         {
@@ -24337,7 +24379,7 @@
         "critical": 2,
         "high": 31,
         "low": 56,
-        "medium": 532
+        "medium": 535
       },
       "digests": [
         "sha256:19ecfcc825f5925fdc7142a605335a54fd83fb0101be1232b6f5062cee01f785",
@@ -24583,7 +24625,7 @@
         "critical": 14,
         "high": 89,
         "low": 83,
-        "medium": 427
+        "medium": 423
       },
       "digests": [
         "sha256:89fd95ee2942880ca00eae964266958a394421ddbdf69bca62e38afc55f5900e",
@@ -25319,7 +25361,7 @@
         "critical": 0,
         "high": 9,
         "low": 9,
-        "medium": 767
+        "medium": 769
       },
       "digests": [
         "sha256:3339b0a9443f11155d966e3a5259641bd48acb0251fdc060744709a2a0408dde",
@@ -25397,7 +25439,7 @@
         "critical": 2,
         "high": 27,
         "low": 18,
-        "medium": 279
+        "medium": 276
       },
       "digests": [
         "sha256:a18a67668df9389cbfe49d81ca9bd20428fa6b82ce9ae0b79961dadf56281493",
@@ -25719,9 +25761,9 @@
     {
       "counts": {
         "critical": 9,
-        "high": 177,
+        "high": 179,
         "low": 55,
-        "medium": 228
+        "medium": 230
       },
       "digests": [
         "sha256:a8a18afebc8b2b529112c931f193151b712e566b7a49563dc0f328d51f652087",
@@ -26422,6 +26464,20 @@
           "severity": "High"
         },
         {
+          "fixed": null,
+          "id": "CVE-2026-154739",
+          "installed": "3.46.1-7+deb13u2",
+          "package": "libsqlite3-0",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-154740",
+          "installed": "3.46.1-7+deb13u2",
+          "package": "libsqlite3-0",
+          "severity": "High"
+        },
+        {
           "fixed": "2.41-12+deb13u5",
           "id": "CVE-2026-19499",
           "installed": "2.41-12+deb13u4",
@@ -27035,16 +27091,23 @@
     },
     {
       "counts": {
-        "critical": 0,
-        "high": 15,
+        "critical": 1,
+        "high": 17,
         "low": 7,
-        "medium": 122
+        "medium": 120
       },
       "digests": [
         "sha256:54cb013d76cd1fd6c0a0708f34062ad61c452bb6f016b434c6c33f1a765d2b58",
         "sha256:de03afc2c596b635196692c18425149f1e85d13ba8c1990c1a78684f693dc459"
       ],
       "findings": [
+        {
+          "fixed": "15.0, 15.2.7.16, 16.4.0.9",
+          "id": "CVE-2026-128875",
+          "installed": "27.3.4.19",
+          "package": "erlang",
+          "severity": "Critical"
+        },
         {
           "fixed": "1.0.2zt, 1.1.1zk, 3.0.24",
           "id": "CVE-2026-107493",
@@ -27088,10 +27151,24 @@
           "severity": "High"
         },
         {
+          "fixed": "11.2.12.16, 11.6.0.9, 11.8",
+          "id": "CVE-2026-123639",
+          "installed": "27.3.4.19",
+          "package": "erlang",
+          "severity": "High"
+        },
+        {
           "fixed": "3.5.10, 4.0.4, 4.1.1",
           "id": "CVE-2026-124709",
           "installed": "3.5.9",
           "package": "openssl",
+          "severity": "High"
+        },
+        {
+          "fixed": "16.0, 17.0, 28.0",
+          "id": "CVE-2026-133565",
+          "installed": "27.3.4.19",
+          "package": "erlang",
           "severity": "High"
         },
         {
@@ -27156,9 +27233,9 @@
     {
       "counts": {
         "critical": 2,
-        "high": 89,
+        "high": 91,
         "low": 23,
-        "medium": 92
+        "medium": 94
       },
       "digests": [
         "sha256:701d27eed8cbd5042c98ec4035146ed036c2390a31ddd9f3f617b4a5e316e12d",
@@ -27394,6 +27471,20 @@
           "id": "CVE-2026-150246",
           "installed": "1:4.17.4-2",
           "package": "passwd",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-154739",
+          "installed": "3.46.1-7+deb13u2",
+          "package": "libsqlite3-0",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-154740",
+          "installed": "3.46.1-7+deb13u2",
+          "package": "libsqlite3-0",
           "severity": "High"
         },
         {
@@ -28208,9 +28299,9 @@
     {
       "counts": {
         "critical": 44,
-        "high": 380,
+        "high": 382,
         "low": 133,
-        "medium": 657
+        "medium": 659
       },
       "digests": [
         "sha256:3ce2f1f06b5bd75e4a324ba34a93cb69fb74aa1561f48b6c5318537feef66890",
@@ -30122,6 +30213,20 @@
           "severity": "High"
         },
         {
+          "fixed": null,
+          "id": "CVE-2026-154739",
+          "installed": "3.46.1-7+deb13u2",
+          "package": "libsqlite3-0",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-154740",
+          "installed": "3.46.1-7+deb13u2",
+          "package": "libsqlite3-0",
+          "severity": "High"
+        },
+        {
           "fixed": "2.41-12+deb13u5",
           "id": "CVE-2026-19499",
           "installed": "2.41-12+deb13u4",
@@ -31190,10 +31295,10 @@
     },
     {
       "counts": {
-        "critical": 1112,
-        "high": 3939,
+        "critical": 1120,
+        "high": 3953,
         "low": 411,
-        "medium": 3997
+        "medium": 4013
       },
       "digests": [
         "sha256:9912da7d7d9b6ddc0c2d904beb84d24689c1ed9c33b81419eb9008663a92a329",
@@ -35486,7 +35591,7 @@
         "critical": 4,
         "high": 45,
         "low": 11,
-        "medium": 171
+        "medium": 170
       },
       "digests": [
         "sha256:56587518b22609f472d56847251d1453a2796aea8a1cb84b7ce22ff9adad77ce",
@@ -36656,9 +36761,9 @@
     {
       "counts": {
         "critical": 2,
-        "high": 98,
+        "high": 100,
         "low": 30,
-        "medium": 102
+        "medium": 104
       },
       "digests": [
         "sha256:418652cfb58ef879d4978c33553735d7147016032d5aefaa14c828e611eb9dfd",
@@ -36901,6 +37006,20 @@
           "id": "CVE-2026-150246",
           "installed": "1:4.17.4-2",
           "package": "passwd",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-154739",
+          "installed": "3.46.1-7+deb13u2",
+          "package": "libsqlite3-0",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-154740",
+          "installed": "3.46.1-7+deb13u2",
+          "package": "libsqlite3-0",
           "severity": "High"
         },
         {
@@ -38473,7 +38592,7 @@
         "critical": 27,
         "high": 758,
         "low": 103,
-        "medium": 1324
+        "medium": 1340
       },
       "digests": [
         "sha256:4a1029867755efae922b562be89d4a842e7325f486f506c47241eab60fa9b431",
@@ -42302,9 +42421,9 @@
     {
       "counts": {
         "critical": 31,
-        "high": 257,
+        "high": 259,
         "low": 26,
-        "medium": 227
+        "medium": 229
       },
       "digests": [
         "sha256:dfaefaea21028ea3024b708330b0aed27c4a448a49a3e174e49962f3e0789fc4",
@@ -43492,6 +43611,20 @@
           "id": "CVE-2026-150246",
           "installed": "1:4.17.4-2",
           "package": "passwd",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-154739",
+          "installed": "3.46.1-7+deb13u2",
+          "package": "libsqlite3-0",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-154740",
+          "installed": "3.46.1-7+deb13u2",
+          "package": "libsqlite3-0",
           "severity": "High"
         },
         {
@@ -45363,9 +45496,9 @@
     {
       "counts": {
         "critical": 67,
-        "high": 1038,
-        "low": 151,
-        "medium": 1712
+        "high": 1067,
+        "low": 160,
+        "medium": 1787
       },
       "digests": [
         "sha256:1994d77ab18293108c449f2429fdf7877f69d56b61110da16812902223fbff7d",
@@ -48880,7 +49013,7 @@
         "critical": 35,
         "high": 296,
         "low": 155,
-        "medium": 3532
+        "medium": 3653
       },
       "digests": [
         "sha256:63859e7302a0533a773655c99071756bbc4a0c710ea3259f1e02671b56cdf8dd",
@@ -51409,7 +51542,7 @@
         "critical": 19,
         "high": 88,
         "low": 104,
-        "medium": 3365
+        "medium": 3595
       },
       "digests": [
         "sha256:05f7c3e37f3ef3e3a28377c36c0c953c8ed3e6fab371b1afbde74f994b21096d",
@@ -52173,7 +52306,7 @@
         "critical": 12,
         "high": 70,
         "low": 104,
-        "medium": 3338
+        "medium": 3568
       },
       "digests": [
         "sha256:3bae1c4713264797c24c1dbd1d4e3abacece147dc42669af61d240083353ecce",
@@ -52762,7 +52895,7 @@
         "critical": 12,
         "high": 77,
         "low": 104,
-        "medium": 3340
+        "medium": 3570
       },
       "digests": [
         "sha256:82c7e35b8f19fd040eeaf4129e0f2baec950d8a11eeba159723ef042f3744bbb",
@@ -53400,7 +53533,7 @@
         "critical": 5,
         "high": 44,
         "low": 22,
-        "medium": 1094
+        "medium": 1097
       },
       "digests": [
         "sha256:03351170e47f8e04eea9edcc0d14fb3433f4e5ec5d7e64e2012084b80819eb9b",
@@ -53755,11 +53888,11 @@
     }
   ],
   "omitted": {
-    "critical": 683,
-    "high": 8271
+    "critical": 692,
+    "high": 8318
   },
   "scanner": {
-    "dbBuilt": "2026-12-18T06:20:06Z",
+    "dbBuilt": "2026-12-19T06:18:18Z",
     "name": "grype",
     "version": "0.120.1"
   },
