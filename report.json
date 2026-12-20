@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T09:58:49Z",
+  "generated": "2026-12-20T10:03:49Z",
   "images": [
     {
       "counts": {
@@ -31296,9 +31296,9 @@
     {
       "counts": {
         "critical": 1120,
-        "high": 3953,
+        "high": 3954,
         "low": 411,
-        "medium": 4013
+        "medium": 4012
       },
       "digests": [
         "sha256:9912da7d7d9b6ddc0c2d904beb84d24689c1ed9c33b81419eb9008663a92a329",
@@ -45497,7 +45497,7 @@
       "counts": {
         "critical": 67,
         "high": 1067,
-        "low": 160,
+        "low": 169,
         "medium": 1787
       },
       "digests": [
@@ -53889,10 +53889,10 @@
   ],
   "omitted": {
     "critical": 692,
-    "high": 8318
+    "high": 8319
   },
   "scanner": {
-    "dbBuilt": "2026-12-19T06:18:18Z",
+    "dbBuilt": "2026-12-20T06:18:31Z",
     "name": "grype",
     "version": "0.120.1"
   },
