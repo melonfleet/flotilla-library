@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-21T11:28:31Z",
+  "generated": "2026-12-22T11:04:04Z",
   "images": [
     {
       "counts": {
-        "critical": 47,
-        "high": 283,
+        "critical": 49,
+        "high": 287,
         "low": 73,
-        "medium": 354
+        "medium": 363
       },
       "digests": [
         "sha256:7c2ac97dfc3881daf4a5a4b6c50c9b7848f504e4eec26edf61c7a8a6ab2a0ba3",
@@ -310,6 +310,20 @@
         {
           "fixed": null,
           "id": "CVE-2026-8924",
+          "installed": "7.88.1-10+deb12u8",
+          "package": "libcurl4",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-8926",
+          "installed": "7.88.1-10+deb12u8",
+          "package": "curl",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-8926",
           "installed": "7.88.1-10+deb12u8",
           "package": "libcurl4",
           "severity": "Critical"
@@ -2150,6 +2164,34 @@
         },
         {
           "fixed": null,
+          "id": "CVE-2026-87862",
+          "installed": "7.88.1-10+deb12u8",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-87862",
+          "installed": "7.88.1-10+deb12u8",
+          "package": "libcurl4",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-87863",
+          "installed": "7.88.1-10+deb12u8",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-87863",
+          "installed": "7.88.1-10+deb12u8",
+          "package": "libcurl4",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
           "id": "CVE-2026-87864",
           "installed": "7.88.1-10+deb12u8",
           "package": "curl",
@@ -2331,7 +2373,7 @@
         "critical": 0,
         "high": 6,
         "low": 26,
-        "medium": 271
+        "medium": 263
       },
       "digests": [
         "sha256:387ebbcca253026def04dc79e83d2323ac7d97bf309ddd090a8a3c702573e01a",
@@ -2388,7 +2430,7 @@
         "critical": 49,
         "high": 871,
         "low": 83,
-        "medium": 1431
+        "medium": 1433
       },
       "digests": [
         "sha256:38dc2727bfcfd5ede290f8ada114fc90368146f265ae4701ddddbcbe2a44ee52",
@@ -5903,7 +5945,7 @@
         "critical": 21,
         "high": 124,
         "low": 15,
-        "medium": 78
+        "medium": 79
       },
       "digests": [
         "sha256:6373d89ab2767c52875aee1aafd3731781abb4a5774f5633f7d9d8762efde536",
@@ -7088,7 +7130,7 @@
         "critical": 27,
         "high": 277,
         "low": 59,
-        "medium": 337
+        "medium": 347
       },
       "digests": [
         "sha256:10bbe21fbdc68b8fa955d85827aeed197ab46d62c8c745e949d322b9f4b73ff5",
@@ -9228,10 +9270,10 @@
     },
     {
       "counts": {
-        "critical": 572,
-        "high": 2336,
-        "low": 294,
-        "medium": 2512
+        "critical": 638,
+        "high": 2492,
+        "low": 295,
+        "medium": 2566
       },
       "digests": [
         "sha256:3922767afb52a5777759fd8b28a3c9eee864daea96018a791f2429eae2a76571",
@@ -10857,7 +10899,28 @@
         },
         {
           "fixed": null,
+          "id": "CVE-2026-141753",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141755",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
           "id": "CVE-2026-141766",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141778",
           "installed": "149.0.7827.53-r0",
           "package": "chromium",
           "severity": "Critical"
@@ -10872,6 +10935,20 @@
         {
           "fixed": null,
           "id": "CVE-2026-141783",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141785",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141796",
           "installed": "149.0.7827.53-r0",
           "package": "chromium",
           "severity": "Critical"
@@ -10906,6 +10983,27 @@
         },
         {
           "fixed": null,
+          "id": "CVE-2026-141809",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141823",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141825",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
           "id": "CVE-2026-141830",
           "installed": "149.0.7827.53-r0",
           "package": "chromium",
@@ -10927,7 +11025,21 @@
         },
         {
           "fixed": null,
+          "id": "CVE-2026-141841",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
           "id": "CVE-2026-141842",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141844",
           "installed": "149.0.7827.53-r0",
           "package": "chromium",
           "severity": "Critical"
@@ -11005,6 +11117,34 @@
         {
           "fixed": null,
           "id": "CVE-2026-141885",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141887",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141889",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141898",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-141908",
           "installed": "149.0.7827.53-r0",
           "package": "chromium",
           "severity": "Critical"
@@ -11326,6 +11466,13 @@
         },
         {
           "fixed": null,
+          "id": "CVE-2026-148045",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
           "id": "CVE-2026-148058",
           "installed": "149.0.7827.53-r0",
           "package": "chromium",
@@ -11403,6 +11550,13 @@
         },
         {
           "fixed": null,
+          "id": "CVE-2026-153107",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
           "id": "CVE-2026-153115",
           "installed": "149.0.7827.53-r0",
           "package": "chromium",
@@ -11411,6 +11565,356 @@
         {
           "fixed": null,
           "id": "CVE-2026-153117",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153119",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153120",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153126",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153128",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153134",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153140",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153143",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153152",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153153",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153158",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153171",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153172",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153175",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153191",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153193",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153207",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153216",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153220",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153221",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153225",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153226",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153227",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153228",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153229",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153232",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153236",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153241",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153243",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153255",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153256",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153260",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153263",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153268",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153271",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153274",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153279",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153280",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153281",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153283",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153284",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153285",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153287",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153291",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153297",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153299",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153316",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153318",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153321",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153326",
+          "installed": "149.0.7827.53-r0",
+          "package": "chromium",
+          "severity": "Critical"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-153328",
           "installed": "149.0.7827.53-r0",
           "package": "chromium",
           "severity": "Critical"
@@ -12275,468 +12779,6 @@
           "installed": "149.0.7827.53-r0",
           "package": "chromium",
           "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-78951",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-78964",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-78985",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-79012",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-79026",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-79043",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-79047",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-79052",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-79056",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-79058",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-79064",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-79078",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-79090",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-79091",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-79111",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-79128",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-79129",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-79130",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-79131",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-79140",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-79148",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-79149",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-79150",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-79152",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-79188",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-79189",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-79200",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-79232",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-79235",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-79257",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-79275",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-79282",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-79290",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-84324",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-84325",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-84333",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-84352",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-84353",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-84354",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-85042",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-85043",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-85047",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-85050",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": "8.23.0-r0",
-          "id": "CVE-2026-86411",
-          "installed": "8.20.0-r0",
-          "package": "curl",
-          "severity": "Critical"
-        },
-        {
-          "fixed": "8.23.0-r0",
-          "id": "CVE-2026-86411",
-          "installed": "8.20.0-r0",
-          "package": "libcurl",
-          "severity": "Critical"
-        },
-        {
-          "fixed": "8.23.0-r0",
-          "id": "CVE-2026-86413",
-          "installed": "8.20.0-r0",
-          "package": "curl",
-          "severity": "Critical"
-        },
-        {
-          "fixed": "8.23.0-r0",
-          "id": "CVE-2026-86413",
-          "installed": "8.20.0-r0",
-          "package": "libcurl",
-          "severity": "Critical"
-        },
-        {
-          "fixed": "8.23.0-r0",
-          "id": "CVE-2026-86414",
-          "installed": "8.20.0-r0",
-          "package": "curl",
-          "severity": "Critical"
-        },
-        {
-          "fixed": "8.23.0-r0",
-          "id": "CVE-2026-86414",
-          "installed": "8.20.0-r0",
-          "package": "libcurl",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-87438",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-87448",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-87455",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-87464",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-87470",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-87474",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-87488",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-87492",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-87500",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-87504",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-87520",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-87526",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-87527",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-87529",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-87534",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-87544",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-87547",
-          "installed": "149.0.7827.53-r0",
-          "package": "chromium",
-          "severity": "Critical"
         }
       ],
       "reference": "docker.io/flowiseai/flowise:3.1.4"
@@ -12746,7 +12788,7 @@
         "critical": 194,
         "high": 412,
         "low": 55,
-        "medium": 418
+        "medium": 428
       },
       "digests": [
         "sha256:48b63b9bc3d042a1301c32971b01af8841c7f059b452589c5bf77f475ba44c61",
@@ -18042,7 +18084,7 @@
         "critical": 87,
         "high": 998,
         "low": 151,
-        "medium": 1601
+        "medium": 1602
       },
       "digests": [
         "sha256:130241f28d01fa80dfa3b44f7d89781c188d8642ecab9024f079f19f9f82baa0",
@@ -18400,7 +18442,7 @@
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "2.88.4-r1",
           "id": "CVE-2026-58016",
           "installed": "2.88.1-r1",
           "package": "glib",
@@ -21557,7 +21599,7 @@
         "critical": 43,
         "high": 359,
         "low": 63,
-        "medium": 321
+        "medium": 331
       },
       "digests": [
         "sha256:7536c1009c6ea50dadd2b244165efb357504ca0f2670abefbceb1c773cc7e13d",
@@ -24383,8 +24425,8 @@
     },
     {
       "counts": {
-        "critical": 2,
-        "high": 31,
+        "critical": 7,
+        "high": 36,
         "low": 56,
         "medium": 535
       },
@@ -24401,10 +24443,45 @@
           "severity": "Critical"
         },
         {
+          "fixed": "10.1.63, 11.0.30, 9.0.125",
+          "id": "CVE-2026-135281",
+          "installed": "9.0.122",
+          "package": "tomcat-coyote",
+          "severity": "Critical"
+        },
+        {
+          "fixed": "10.1.63, 11.0.30, 9.0.125",
+          "id": "CVE-2026-135329",
+          "installed": "9.0.122",
+          "package": "tomcat-coyote",
+          "severity": "Critical"
+        },
+        {
+          "fixed": "10.1.63, 11.0.30, 9.0.125",
+          "id": "CVE-2026-136767",
+          "installed": "9.0.122",
+          "package": "tomcat-coyote",
+          "severity": "Critical"
+        },
+        {
+          "fixed": "10.1.63, 11.0.30, 9.0.125",
+          "id": "CVE-2026-136989",
+          "installed": "9.0.122",
+          "package": "tomcat-coyote",
+          "severity": "Critical"
+        },
+        {
           "fixed": "1.26.9",
           "id": "CVE-2026-78663",
           "installed": "go1.26.7",
           "package": "stdlib",
+          "severity": "Critical"
+        },
+        {
+          "fixed": "10.1.63, 11.0.30, 9.0.125",
+          "id": "CVE-2026-94232",
+          "installed": "9.0.122",
+          "package": "tomcat-coyote",
           "severity": "Critical"
         },
         {
@@ -24464,6 +24541,27 @@
           "severity": "High"
         },
         {
+          "fixed": "10.1.63, 11.0.30, 9.0.125",
+          "id": "CVE-2026-132614",
+          "installed": "9.0.122",
+          "package": "tomcat-coyote",
+          "severity": "High"
+        },
+        {
+          "fixed": "10.1.63, 11.0.30, 9.0.125",
+          "id": "CVE-2026-133868",
+          "installed": "9.0.122",
+          "package": "tomcat-coyote",
+          "severity": "High"
+        },
+        {
+          "fixed": "10.1.63, 11.0.30, 9.0.125",
+          "id": "CVE-2026-135103",
+          "installed": "9.0.122",
+          "package": "tomcat-coyote",
+          "severity": "High"
+        },
+        {
           "fixed": "2.43-2ubuntu2.8",
           "id": "CVE-2026-136270",
           "installed": "2.43-2ubuntu2.4",
@@ -24489,6 +24587,20 @@
           "id": "CVE-2026-136270",
           "installed": "2.43-2ubuntu2.4",
           "package": "locales",
+          "severity": "High"
+        },
+        {
+          "fixed": "10.1.63, 11.0.30, 9.0.125",
+          "id": "CVE-2026-137599",
+          "installed": "9.0.122",
+          "package": "tomcat-coyote",
+          "severity": "High"
+        },
+        {
+          "fixed": "10.1.63, 11.0.30, 9.0.125",
+          "id": "CVE-2026-137918",
+          "installed": "9.0.122",
+          "package": "tomcat-coyote",
           "severity": "High"
         },
         {
@@ -24632,7 +24744,7 @@
         "critical": 14,
         "high": 89,
         "low": 83,
-        "medium": 423
+        "medium": 419
       },
       "digests": [
         "sha256:89fd95ee2942880ca00eae964266958a394421ddbdf69bca62e38afc55f5900e",
@@ -25446,7 +25558,7 @@
         "critical": 2,
         "high": 27,
         "low": 18,
-        "medium": 276
+        "medium": 271
       },
       "digests": [
         "sha256:a18a67668df9389cbfe49d81ca9bd20428fa6b82ce9ae0b79961dadf56281493",
@@ -25770,7 +25882,7 @@
         "critical": 9,
         "high": 179,
         "low": 55,
-        "medium": 230
+        "medium": 240
       },
       "digests": [
         "sha256:a8a18afebc8b2b529112c931f193151b712e566b7a49563dc0f328d51f652087",
@@ -27242,7 +27354,7 @@
         "critical": 2,
         "high": 91,
         "low": 23,
-        "medium": 94
+        "medium": 103
       },
       "digests": [
         "sha256:701d27eed8cbd5042c98ec4035146ed036c2390a31ddd9f3f617b4a5e316e12d",
@@ -28308,7 +28420,7 @@
         "critical": 44,
         "high": 382,
         "low": 133,
-        "medium": 659
+        "medium": 668
       },
       "digests": [
         "sha256:3ce2f1f06b5bd75e4a324ba34a93cb69fb74aa1561f48b6c5318537feef66890",
@@ -31302,10 +31414,10 @@
     },
     {
       "counts": {
-        "critical": 1120,
-        "high": 3955,
+        "critical": 1133,
+        "high": 3988,
         "low": 411,
-        "medium": 4012
+        "medium": 4031
       },
       "digests": [
         "sha256:9912da7d7d9b6ddc0c2d904beb84d24689c1ed9c33b81419eb9008663a92a329",
@@ -33427,14 +33539,14 @@
           "severity": "Critical"
         },
         {
-          "fixed": "156.0.8078.108-1",
+          "fixed": "156.0.8078.159-1~deb12u1",
           "id": "CVE-2026-121035",
           "installed": "148.0.7778.178-1~deb12u1",
           "package": "chromium",
           "severity": "Critical"
         },
         {
-          "fixed": "156.0.8078.108-1",
+          "fixed": "156.0.8078.159-1~deb12u1",
           "id": "CVE-2026-121035",
           "installed": "148.0.7778.178-1~deb12u1",
           "package": "chromium-common",
@@ -33665,28 +33777,28 @@
           "severity": "Critical"
         },
         {
-          "fixed": "156.0.8078.108-1",
+          "fixed": "156.0.8078.159-1~deb12u1",
           "id": "CVE-2026-121185",
           "installed": "148.0.7778.178-1~deb12u1",
           "package": "chromium",
           "severity": "Critical"
         },
         {
-          "fixed": "156.0.8078.108-1",
+          "fixed": "156.0.8078.159-1~deb12u1",
           "id": "CVE-2026-121185",
           "installed": "148.0.7778.178-1~deb12u1",
           "package": "chromium-common",
           "severity": "Critical"
         },
         {
-          "fixed": "156.0.8078.108-1",
+          "fixed": "156.0.8078.159-1~deb12u1",
           "id": "CVE-2026-121189",
           "installed": "148.0.7778.178-1~deb12u1",
           "package": "chromium",
           "severity": "Critical"
         },
         {
-          "fixed": "156.0.8078.108-1",
+          "fixed": "156.0.8078.159-1~deb12u1",
           "id": "CVE-2026-121189",
           "installed": "148.0.7778.178-1~deb12u1",
           "package": "chromium-common",
@@ -36770,7 +36882,7 @@
         "critical": 2,
         "high": 100,
         "low": 30,
-        "medium": 104
+        "medium": 113
       },
       "digests": [
         "sha256:418652cfb58ef879d4978c33553735d7147016032d5aefaa14c828e611eb9dfd",
@@ -37497,9 +37609,9 @@
     {
       "counts": {
         "critical": 12,
-        "high": 143,
+        "high": 145,
         "low": 29,
-        "medium": 168
+        "medium": 166
       },
       "digests": [
         "sha256:24645e971da6bb1a1f953d6859e307a0b29be1e8b4130a35b3220c209b5b860c",
@@ -37875,6 +37987,13 @@
           "id": "CVE-2026-126051",
           "installed": "24.21.0",
           "package": "node",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-127109",
+          "installed": "3.0.1",
+          "package": "promzard",
           "severity": "High"
         },
         {
@@ -38564,6 +38683,13 @@
           "severity": "High"
         },
         {
+          "fixed": "4.3.0",
+          "id": "CVE-2026-93750",
+          "installed": "4.2.0",
+          "package": "http-cache-semantics",
+          "severity": "High"
+        },
+        {
           "fixed": null,
           "id": "CVE-2026-9538",
           "installed": "5.36.0-7+deb12u3",
@@ -38597,9 +38723,9 @@
     {
       "counts": {
         "critical": 27,
-        "high": 758,
+        "high": 761,
         "low": 103,
-        "medium": 1340
+        "medium": 1338
       },
       "digests": [
         "sha256:4a1029867755efae922b562be89d4a842e7325f486f506c47241eab60fa9b431",
@@ -38768,7 +38894,7 @@
           "severity": "Critical"
         },
         {
-          "fixed": null,
+          "fixed": "2.88.4-r1",
           "id": "CVE-2026-58016",
           "installed": "2.88.1-r1",
           "package": "glib",
@@ -41141,6 +41267,13 @@
           "severity": "High"
         },
         {
+          "fixed": null,
+          "id": "CVE-2026-127109",
+          "installed": "3.0.1",
+          "package": "promzard",
+          "severity": "High"
+        },
+        {
           "fixed": "1.1.16",
           "id": "CVE-2026-13149",
           "installed": "1.1.11",
@@ -42098,13 +42231,6 @@
           "installed": "24.21.0",
           "package": "node",
           "severity": "High"
-        },
-        {
-          "fixed": "22.24.0, 24.24.0, 26.15.0",
-          "id": "CVE-2026-143943",
-          "installed": "24.21.0",
-          "package": "node",
-          "severity": "High"
         }
       ],
       "reference": "ghcr.io/advplyr/audiobookshelf:2.37.1"
@@ -42430,7 +42556,7 @@
         "critical": 31,
         "high": 259,
         "low": 26,
-        "medium": 229
+        "medium": 238
       },
       "digests": [
         "sha256:dfaefaea21028ea3024b708330b0aed27c4a448a49a3e174e49962f3e0789fc4",
@@ -44475,7 +44601,7 @@
         "critical": 18,
         "high": 127,
         "low": 31,
-        "medium": 56
+        "medium": 58
       },
       "digests": [
         "sha256:1de3b99b9e3e080ba73b4028324b425274ad00d676803603f7f19efdc416045b",
@@ -45503,9 +45629,9 @@
     {
       "counts": {
         "critical": 67,
-        "high": 1067,
-        "low": 169,
-        "medium": 1787
+        "high": 1157,
+        "low": 196,
+        "medium": 1887
       },
       "digests": [
         "sha256:1994d77ab18293108c449f2429fdf7877f69d56b61110da16812902223fbff7d",
@@ -49020,7 +49146,7 @@
         "critical": 35,
         "high": 296,
         "low": 155,
-        "medium": 3653
+        "medium": 3647
       },
       "digests": [
         "sha256:63859e7302a0533a773655c99071756bbc4a0c710ea3259f1e02671b56cdf8dd",
@@ -51549,7 +51675,7 @@
         "critical": 19,
         "high": 88,
         "low": 104,
-        "medium": 3595
+        "medium": 3600
       },
       "digests": [
         "sha256:05f7c3e37f3ef3e3a28377c36c0c953c8ed3e6fab371b1afbde74f994b21096d",
@@ -52313,7 +52439,7 @@
         "critical": 12,
         "high": 70,
         "low": 104,
-        "medium": 3568
+        "medium": 3573
       },
       "digests": [
         "sha256:3bae1c4713264797c24c1dbd1d4e3abacece147dc42669af61d240083353ecce",
@@ -52902,7 +53028,7 @@
         "critical": 12,
         "high": 77,
         "low": 104,
-        "medium": 3570
+        "medium": 3575
       },
       "digests": [
         "sha256:82c7e35b8f19fd040eeaf4129e0f2baec950d8a11eeba159723ef042f3744bbb",
@@ -53538,9 +53664,9 @@
     {
       "counts": {
         "critical": 5,
-        "high": 44,
+        "high": 45,
         "low": 22,
-        "medium": 1097
+        "medium": 1100
       },
       "digests": [
         "sha256:03351170e47f8e04eea9edcc0d14fb3433f4e5ec5d7e64e2012084b80819eb9b",
@@ -53835,6 +53961,13 @@
           "severity": "High"
         },
         {
+          "fixed": "4.3.0",
+          "id": "CVE-2026-93750",
+          "installed": "4.1.0",
+          "package": "http-cache-semantics",
+          "severity": "High"
+        },
+        {
           "fixed": "1.26.9, 1.27.2",
           "id": "CVE-2026-94439",
           "installed": "go1.26.7",
@@ -53895,11 +54028,11 @@
     }
   ],
   "omitted": {
-    "critical": 692,
-    "high": 8321
+    "critical": 771,
+    "high": 8603
   },
   "scanner": {
-    "dbBuilt": "2026-12-21T06:26:26Z",
+    "dbBuilt": "2026-12-22T06:20:55Z",
     "name": "grype",
     "version": "0.120.1"
   },
