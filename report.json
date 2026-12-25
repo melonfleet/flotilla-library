@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-24T11:14:15Z",
+  "generated": "2026-12-25T11:25:25Z",
   "images": [
     {
       "counts": {
         "critical": 49,
         "high": 293,
         "low": 73,
-        "medium": 365
+        "medium": 368
       },
       "digests": [
         "sha256:7c2ac97dfc3881daf4a5a4b6c50c9b7848f504e4eec26edf61c7a8a6ab2a0ba3",
@@ -2415,7 +2415,7 @@
         "critical": 0,
         "high": 6,
         "low": 26,
-        "medium": 263
+        "medium": 267
       },
       "digests": [
         "sha256:387ebbcca253026def04dc79e83d2323ac7d97bf309ddd090a8a3c702573e01a",
@@ -2470,9 +2470,9 @@
     {
       "counts": {
         "critical": 49,
-        "high": 909,
+        "high": 919,
         "low": 101,
-        "medium": 1589
+        "medium": 1599
       },
       "digests": [
         "sha256:38dc2727bfcfd5ede290f8ada114fc90368146f265ae4701ddddbcbe2a44ee52",
@@ -3404,6 +3404,41 @@
           "severity": "High"
         },
         {
+          "fixed": null,
+          "id": "CVE-2026-111878",
+          "installed": "8.14.1-r3",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-111950",
+          "installed": "8.14.1-r3",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-111951",
+          "installed": "8.14.1-r3",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-111952",
+          "installed": "8.14.1-r3",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-111954",
+          "installed": "8.14.1-r3",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
           "fixed": "2.10.0-r0",
           "id": "CVE-2026-113351",
           "installed": "2.8.5-r0",
@@ -3443,6 +3478,13 @@
           "id": "CVE-2026-115506",
           "installed": "2.8.5-r0",
           "package": "libexpat",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-115528",
+          "installed": "8.14.1-r3",
+          "package": "curl",
           "severity": "High"
         },
         {
@@ -3520,6 +3562,27 @@
           "id": "CVE-2026-123095",
           "installed": "0.40.0-r1",
           "package": "mpv",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-124332",
+          "installed": "8.14.1-r3",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-124334",
+          "installed": "8.14.1-r3",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-124335",
+          "installed": "8.14.1-r3",
+          "package": "curl",
           "severity": "High"
         },
         {
@@ -5256,6 +5319,13 @@
           "id": "CVE-2026-125269",
           "installed": "6.1.2-r2",
           "package": "ffmpeg-libswscale",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-125700",
+          "installed": "8.14.1-r3",
+          "package": "curl",
           "severity": "High"
         },
         {
@@ -5908,76 +5978,6 @@
           "installed": "6.1.2-r2",
           "package": "ffmpeg-libavcodec",
           "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-137907",
-          "installed": "6.1.2-r2",
-          "package": "ffmpeg-libavdevice",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-137907",
-          "installed": "6.1.2-r2",
-          "package": "ffmpeg-libavfilter",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-137907",
-          "installed": "6.1.2-r2",
-          "package": "ffmpeg-libavformat",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-137907",
-          "installed": "6.1.2-r2",
-          "package": "ffmpeg-libavutil",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-137907",
-          "installed": "6.1.2-r2",
-          "package": "ffmpeg-libpostproc",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-137907",
-          "installed": "6.1.2-r2",
-          "package": "ffmpeg-libswresample",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-137907",
-          "installed": "6.1.2-r2",
-          "package": "ffmpeg-libswscale",
-          "severity": "High"
-        },
-        {
-          "fixed": "1.37.0-r21",
-          "id": "CVE-2026-140044",
-          "installed": "1.37.0-r20",
-          "package": "busybox",
-          "severity": "High"
-        },
-        {
-          "fixed": "1.37.0-r21",
-          "id": "CVE-2026-140044",
-          "installed": "1.37.0-r20",
-          "package": "busybox-binsh",
-          "severity": "High"
-        },
-        {
-          "fixed": "1.37.0-r21",
-          "id": "CVE-2026-140044",
-          "installed": "1.37.0-r20",
-          "package": "ssl_client",
-          "severity": "High"
         }
       ],
       "reference": "docker.io/deluan/navidrome:0.64.2"
@@ -5987,7 +5987,7 @@
         "critical": 21,
         "high": 126,
         "low": 15,
-        "medium": 83
+        "medium": 91
       },
       "digests": [
         "sha256:6373d89ab2767c52875aee1aafd3731781abb4a5774f5633f7d9d8762efde536",
@@ -7186,7 +7186,7 @@
         "critical": 37,
         "high": 300,
         "low": 59,
-        "medium": 373
+        "medium": 376
       },
       "digests": [
         "sha256:10bbe21fbdc68b8fa955d85827aeed197ab46d62c8c745e949d322b9f4b73ff5",
@@ -9558,9 +9558,9 @@
     {
       "counts": {
         "critical": 641,
-        "high": 2537,
+        "high": 2549,
         "low": 305,
-        "medium": 2667
+        "medium": 2691
       },
       "digests": [
         "sha256:3922767afb52a5777759fd8b28a3c9eee864daea96018a791f2429eae2a76571",
@@ -13075,7 +13075,7 @@
         "critical": 194,
         "high": 422,
         "low": 55,
-        "medium": 431
+        "medium": 434
       },
       "digests": [
         "sha256:48b63b9bc3d042a1301c32971b01af8841c7f059b452589c5bf77f475ba44c61",
@@ -16588,9 +16588,9 @@
     {
       "counts": {
         "critical": 21,
-        "high": 123,
+        "high": 136,
         "low": 13,
-        "medium": 45
+        "medium": 48
       },
       "digests": [
         "sha256:b28bae15e219c998fb0e0424ed724930cc61b1f61fb404d47c862f9a23f9e572",
@@ -16843,6 +16843,62 @@
           "severity": "High"
         },
         {
+          "fixed": null,
+          "id": "CVE-2026-111484",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-111878",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-111950",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-111951",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-111952",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-111953",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-111954",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-115528",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
           "fixed": "4.1.6",
           "id": "CVE-2026-116587",
           "installed": "v4.1.4",
@@ -16885,6 +16941,27 @@
           "severity": "High"
         },
         {
+          "fixed": null,
+          "id": "CVE-2026-124332",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-124334",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-124335",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
           "fixed": "3.5.9-r2",
           "id": "CVE-2026-124709",
           "installed": "3.5.8-r0",
@@ -16917,6 +16994,20 @@
           "id": "CVE-2026-124747",
           "installed": "1.37.0-r31",
           "package": "ssl_client",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-125700",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-125701",
+          "installed": "8.22.0-r0",
+          "package": "curl",
           "severity": "High"
         },
         {
@@ -18376,9 +18467,9 @@
     {
       "counts": {
         "critical": 87,
-        "high": 1026,
+        "high": 1038,
         "low": 169,
-        "medium": 1688
+        "medium": 1699
       },
       "digests": [
         "sha256:130241f28d01fa80dfa3b44f7d89781c188d8642ecab9024f079f19f9f82baa0",
@@ -19275,6 +19366,13 @@
           "severity": "High"
         },
         {
+          "fixed": null,
+          "id": "CVE-2026-111484",
+          "installed": "8.20.0-r1",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
           "fixed": "2.54.1-r0",
           "id": "CVE-2026-111760",
           "installed": "2.54.0-r0",
@@ -19286,6 +19384,48 @@
           "id": "CVE-2026-111760",
           "installed": "2.54.0-r0",
           "package": "git-init-template",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-111878",
+          "installed": "8.20.0-r1",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-111950",
+          "installed": "8.20.0-r1",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-111951",
+          "installed": "8.20.0-r1",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-111952",
+          "installed": "8.20.0-r1",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-111953",
+          "installed": "8.20.0-r1",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-111954",
+          "installed": "8.20.0-r1",
+          "package": "curl",
           "severity": "High"
         },
         {
@@ -19597,6 +19737,13 @@
           "severity": "High"
         },
         {
+          "fixed": null,
+          "id": "CVE-2026-115528",
+          "installed": "8.20.0-r1",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
           "fixed": "1.30.0",
           "id": "CVE-2026-115563",
           "installed": "1.28.1",
@@ -19818,6 +19965,27 @@
           "id": "CVE-2026-123158",
           "installed": "10.3_p1-r0",
           "package": "openssh-keygen",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-124332",
+          "installed": "8.20.0-r1",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-124334",
+          "installed": "8.20.0-r1",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-124335",
+          "installed": "8.20.0-r1",
+          "package": "curl",
           "severity": "High"
         },
         {
@@ -21807,83 +21975,6 @@
           "installed": "8.1.2-r0",
           "package": "ffmpeg-libavdevice",
           "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-125267",
-          "installed": "8.1.2-r0",
-          "package": "ffmpeg-libavfilter",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-125267",
-          "installed": "8.1.2-r0",
-          "package": "ffmpeg-libavformat",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-125267",
-          "installed": "8.1.2-r0",
-          "package": "ffmpeg-libavutil",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-125267",
-          "installed": "8.1.2-r0",
-          "package": "ffmpeg-libswresample",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-125267",
-          "installed": "8.1.2-r0",
-          "package": "ffmpeg-libswscale",
-          "severity": "High"
-        },
-        {
-          "fixed": "8.1.4-r0",
-          "id": "CVE-2026-125269",
-          "installed": "8.1.2-r0",
-          "package": "ffmpeg",
-          "severity": "High"
-        },
-        {
-          "fixed": null,
-          "id": "CVE-2026-125269",
-          "installed": "9.0.2",
-          "package": "ffmpeg",
-          "severity": "High"
-        },
-        {
-          "fixed": "8.1.4-r0",
-          "id": "CVE-2026-125269",
-          "installed": "8.1.2-r0",
-          "package": "ffmpeg-libavcodec",
-          "severity": "High"
-        },
-        {
-          "fixed": "8.1.4-r0",
-          "id": "CVE-2026-125269",
-          "installed": "8.1.2-r0",
-          "package": "ffmpeg-libavdevice",
-          "severity": "High"
-        },
-        {
-          "fixed": "8.1.4-r0",
-          "id": "CVE-2026-125269",
-          "installed": "8.1.2-r0",
-          "package": "ffmpeg-libavfilter",
-          "severity": "High"
-        },
-        {
-          "fixed": "8.1.4-r0",
-          "id": "CVE-2026-125269",
-          "installed": "8.1.2-r0",
-          "package": "ffmpeg-libavformat",
-          "severity": "High"
         }
       ],
       "reference": "docker.io/homeassistant/home-assistant:2026.10.1"
@@ -21893,7 +21984,7 @@
         "critical": 43,
         "high": 376,
         "low": 63,
-        "medium": 337
+        "medium": 340
       },
       "digests": [
         "sha256:7536c1009c6ea50dadd2b244165efb357504ca0f2670abefbceb1c773cc7e13d",
@@ -24841,7 +24932,7 @@
         "critical": 8,
         "high": 36,
         "low": 56,
-        "medium": 541
+        "medium": 544
       },
       "digests": [
         "sha256:19ecfcc825f5925fdc7142a605335a54fd83fb0101be1232b6f5062cee01f785",
@@ -25164,7 +25255,7 @@
         "critical": 14,
         "high": 89,
         "low": 83,
-        "medium": 419
+        "medium": 422
       },
       "digests": [
         "sha256:89fd95ee2942880ca00eae964266958a394421ddbdf69bca62e38afc55f5900e",
@@ -25900,7 +25991,7 @@
         "critical": 0,
         "high": 9,
         "low": 9,
-        "medium": 778
+        "medium": 781
       },
       "digests": [
         "sha256:3339b0a9443f11155d966e3a5259641bd48acb0251fdc060744709a2a0408dde",
@@ -25978,7 +26069,7 @@
         "critical": 2,
         "high": 27,
         "low": 18,
-        "medium": 271
+        "medium": 273
       },
       "digests": [
         "sha256:a18a67668df9389cbfe49d81ca9bd20428fa6b82ce9ae0b79961dadf56281493",
@@ -26302,7 +26393,7 @@
         "critical": 9,
         "high": 182,
         "low": 55,
-        "medium": 240
+        "medium": 243
       },
       "digests": [
         "sha256:a8a18afebc8b2b529112c931f193151b712e566b7a49563dc0f328d51f652087",
@@ -27654,7 +27745,7 @@
         "critical": 1,
         "high": 17,
         "low": 7,
-        "medium": 120
+        "medium": 122
       },
       "digests": [
         "sha256:54cb013d76cd1fd6c0a0708f34062ad61c452bb6f016b434c6c33f1a765d2b58",
@@ -27795,7 +27886,7 @@
         "critical": 2,
         "high": 93,
         "low": 23,
-        "medium": 103
+        "medium": 106
       },
       "digests": [
         "sha256:701d27eed8cbd5042c98ec4035146ed036c2390a31ddd9f3f617b4a5e316e12d",
@@ -28875,7 +28966,7 @@
         "critical": 54,
         "high": 402,
         "low": 133,
-        "medium": 690
+        "medium": 693
       },
       "digests": [
         "sha256:3ce2f1f06b5bd75e4a324ba34a93cb69fb74aa1561f48b6c5318537feef66890",
@@ -32082,7 +32173,7 @@
         "critical": 1133,
         "high": 3996,
         "low": 411,
-        "medium": 4043
+        "medium": 4049
       },
       "digests": [
         "sha256:9912da7d7d9b6ddc0c2d904beb84d24689c1ed9c33b81419eb9008663a92a329",
@@ -35595,9 +35686,9 @@
     {
       "counts": {
         "critical": 16,
-        "high": 93,
+        "high": 106,
         "low": 12,
-        "medium": 70
+        "medium": 73
       },
       "digests": [
         "sha256:cd9678e37413b986d0ab9ca661570e1512126a734f74e14b79dbb7fb47fd30f1",
@@ -35850,6 +35941,55 @@
           "severity": "High"
         },
         {
+          "fixed": null,
+          "id": "CVE-2026-111484",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-111878",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-111950",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-111951",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-111952",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-111953",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-111954",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
           "fixed": "2.10.0-r0",
           "id": "CVE-2026-113351",
           "installed": "2.8.5-r0",
@@ -35899,6 +36039,13 @@
           "severity": "High"
         },
         {
+          "fixed": null,
+          "id": "CVE-2026-115528",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
           "fixed": "2.10.0-r0",
           "id": "CVE-2026-117610",
           "installed": "2.8.5-r0",
@@ -35931,6 +36078,27 @@
           "id": "CVE-2026-121482",
           "installed": "3.5.9-r0",
           "package": "openssl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-124332",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-124334",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-124335",
+          "installed": "8.22.0-r0",
+          "package": "curl",
           "severity": "High"
         },
         {
@@ -35973,6 +36141,20 @@
           "id": "CVE-2026-124747",
           "installed": "1.37.0-r31",
           "package": "ssl_client",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-125700",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-125701",
+          "installed": "8.22.0-r0",
+          "package": "curl",
           "severity": "High"
         },
         {
@@ -36375,7 +36557,7 @@
         "critical": 4,
         "high": 45,
         "low": 11,
-        "medium": 171
+        "medium": 173
       },
       "digests": [
         "sha256:56587518b22609f472d56847251d1453a2796aea8a1cb84b7ce22ff9adad77ce",
@@ -37547,7 +37729,7 @@
         "critical": 2,
         "high": 102,
         "low": 30,
-        "medium": 113
+        "medium": 116
       },
       "digests": [
         "sha256:418652cfb58ef879d4978c33553735d7147016032d5aefaa14c828e611eb9dfd",
@@ -43242,7 +43424,7 @@
         "critical": 31,
         "high": 276,
         "low": 26,
-        "medium": 244
+        "medium": 247
       },
       "digests": [
         "sha256:dfaefaea21028ea3024b708330b0aed27c4a448a49a3e174e49962f3e0789fc4",
@@ -45404,9 +45586,9 @@
     {
       "counts": {
         "critical": 18,
-        "high": 131,
+        "high": 144,
         "low": 31,
-        "medium": 62
+        "medium": 81
       },
       "digests": [
         "sha256:1de3b99b9e3e080ba73b4028324b425274ad00d676803603f7f19efdc416045b",
@@ -45645,6 +45827,13 @@
           "severity": "High"
         },
         {
+          "fixed": null,
+          "id": "CVE-2026-111484",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
           "fixed": "2.54.1-r0",
           "id": "CVE-2026-111760",
           "installed": "2.54.0-r0",
@@ -45659,6 +45848,48 @@
           "severity": "High"
         },
         {
+          "fixed": null,
+          "id": "CVE-2026-111878",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-111950",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-111951",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-111952",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-111953",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-111954",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
           "fixed": "2.10.0-r0",
           "id": "CVE-2026-113351",
           "installed": "2.8.5-r0",
@@ -45670,6 +45901,13 @@
           "id": "CVE-2026-115506",
           "installed": "2.8.5-r0",
           "package": "libexpat",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-115528",
+          "installed": "8.22.0-r0",
+          "package": "curl",
           "severity": "High"
         },
         {
@@ -45820,6 +46058,27 @@
           "severity": "High"
         },
         {
+          "fixed": null,
+          "id": "CVE-2026-124332",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-124334",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-124335",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
           "fixed": "3.5.9-r2",
           "id": "CVE-2026-124709",
           "installed": "3.5.8-r0",
@@ -45852,6 +46111,20 @@
           "id": "CVE-2026-124747",
           "installed": "1.37.0-r31",
           "package": "ssl_client",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-125700",
+          "installed": "8.22.0-r0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-125701",
+          "installed": "8.22.0-r0",
+          "package": "curl",
           "severity": "High"
         },
         {
@@ -46464,7 +46737,7 @@
         "critical": 67,
         "high": 1174,
         "low": 196,
-        "medium": 1896
+        "medium": 1899
       },
       "digests": [
         "sha256:1994d77ab18293108c449f2429fdf7877f69d56b61110da16812902223fbff7d",
@@ -49977,9 +50250,9 @@
     {
       "counts": {
         "critical": 35,
-        "high": 304,
+        "high": 309,
         "low": 159,
-        "medium": 3852
+        "medium": 3895
       },
       "digests": [
         "sha256:63859e7302a0533a773655c99071756bbc4a0c710ea3259f1e02671b56cdf8dd",
@@ -50498,6 +50771,13 @@
           "severity": "High"
         },
         {
+          "fixed": "8.14.4, 8.16.3, 8.20.3",
+          "id": "CVE-2026-111951",
+          "installed": "8.5.0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
           "fixed": "13.0.0",
           "id": "CVE-2026-112390",
           "installed": "12.3.0",
@@ -50687,6 +50967,13 @@
           "severity": "High"
         },
         {
+          "fixed": "8.14.4, 8.16.3, 8.20.3",
+          "id": "CVE-2026-115528",
+          "installed": "8.5.0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
           "fixed": "3.10.21, 3.11.16, 3.12.14",
           "id": "CVE-2026-11940",
           "installed": "3.12.3",
@@ -50703,6 +50990,20 @@
         {
           "fixed": "8.21.0",
           "id": "CVE-2026-12064",
+          "installed": "8.5.0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.14.4, 8.16.3, 8.20.3",
+          "id": "CVE-2026-124332",
+          "installed": "8.5.0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.14.4, 8.16.3, 8.20.3",
+          "id": "CVE-2026-124334",
           "installed": "8.5.0",
           "package": "curl",
           "severity": "High"
@@ -51125,6 +51426,13 @@
           "id": "CVE-2026-125269",
           "installed": "8.1.1",
           "package": "ffmpeg",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.14.4, 8.16.3, 8.20.3",
+          "id": "CVE-2026-125700",
+          "installed": "8.5.0",
+          "package": "curl",
           "severity": "High"
         },
         {
@@ -52562,9 +52870,9 @@
     {
       "counts": {
         "critical": 19,
-        "high": 92,
+        "high": 105,
         "low": 104,
-        "medium": 3846
+        "medium": 3856
       },
       "digests": [
         "sha256:05f7c3e37f3ef3e3a28377c36c0c953c8ed3e6fab371b1afbde74f994b21096d",
@@ -52775,6 +53083,13 @@
           "severity": "High"
         },
         {
+          "fixed": "8.20.3, 8.24.0",
+          "id": "CVE-2026-111484",
+          "installed": "8.22.0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
           "fixed": null,
           "id": "CVE-2026-111497",
           "installed": "10.06.0~dfsg-3ubuntu1.1",
@@ -52807,6 +53122,48 @@
           "id": "CVE-2026-111497",
           "installed": "10.06.0~dfsg-3ubuntu1.1",
           "package": "libgs10-common",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.14.4, 8.16.3, 8.20.3",
+          "id": "CVE-2026-111878",
+          "installed": "8.22.0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.14.4, 8.16.3, 8.20.3",
+          "id": "CVE-2026-111950",
+          "installed": "8.22.0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.14.4, 8.16.3, 8.20.3",
+          "id": "CVE-2026-111951",
+          "installed": "8.22.0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.14.4, 8.16.3, 8.20.3",
+          "id": "CVE-2026-111952",
+          "installed": "8.22.0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.20.3, 8.24.0",
+          "id": "CVE-2026-111953",
+          "installed": "8.22.0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.14.4, 8.16.3, 8.20.3",
+          "id": "CVE-2026-111954",
+          "installed": "8.22.0",
+          "package": "curl",
           "severity": "High"
         },
         {
@@ -52978,6 +53335,13 @@
           "severity": "High"
         },
         {
+          "fixed": "8.14.4, 8.16.3, 8.20.3",
+          "id": "CVE-2026-115528",
+          "installed": "8.22.0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
           "fixed": "9.0.0",
           "id": "CVE-2026-115907",
           "installed": "8.6.0",
@@ -52996,6 +53360,41 @@
           "id": "CVE-2026-115909",
           "installed": "8.6.0",
           "package": "zip",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.14.4, 8.16.3, 8.20.3",
+          "id": "CVE-2026-124332",
+          "installed": "8.22.0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.14.4, 8.16.3, 8.20.3",
+          "id": "CVE-2026-124334",
+          "installed": "8.22.0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.14.4, 8.16.3, 8.20.3",
+          "id": "CVE-2026-124335",
+          "installed": "8.22.0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.14.4, 8.16.3, 8.20.3",
+          "id": "CVE-2026-125700",
+          "installed": "8.22.0",
+          "package": "curl",
+          "severity": "High"
+        },
+        {
+          "fixed": "8.24.0",
+          "id": "CVE-2026-125701",
+          "installed": "8.22.0",
+          "package": "curl",
           "severity": "High"
         },
         {
@@ -53356,7 +53755,7 @@
         "critical": 12,
         "high": 74,
         "low": 104,
-        "medium": 3819
+        "medium": 3826
       },
       "digests": [
         "sha256:3bae1c4713264797c24c1dbd1d4e3abacece147dc42669af61d240083353ecce",
@@ -53973,7 +54372,7 @@
         "critical": 12,
         "high": 81,
         "low": 104,
-        "medium": 3821
+        "medium": 3828
       },
       "digests": [
         "sha256:82c7e35b8f19fd040eeaf4129e0f2baec950d8a11eeba159723ef042f3744bbb",
@@ -54639,7 +55038,7 @@
         "critical": 5,
         "high": 45,
         "low": 22,
-        "medium": 1105
+        "medium": 1109
       },
       "digests": [
         "sha256:03351170e47f8e04eea9edcc0d14fb3433f4e5ec5d7e64e2012084b80819eb9b",
@@ -55002,10 +55401,10 @@
   ],
   "omitted": {
     "critical": 774,
-    "high": 8775
+    "high": 8809
   },
   "scanner": {
-    "dbBuilt": "2026-12-24T06:22:58Z",
+    "dbBuilt": "2026-12-25T06:20:05Z",
     "name": "grype",
     "version": "0.120.1"
   },
