@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-25T11:25:25Z",
+  "generated": "2026-12-26T10:56:42Z",
   "images": [
     {
       "counts": {
         "critical": 49,
-        "high": 293,
+        "high": 298,
         "low": 73,
-        "medium": 368
+        "medium": 383
       },
       "digests": [
         "sha256:7c2ac97dfc3881daf4a5a4b6c50c9b7848f504e4eec26edf61c7a8a6ab2a0ba3",
@@ -1296,6 +1296,34 @@
         },
         {
           "fixed": null,
+          "id": "CVE-2026-144715",
+          "installed": "1.20.1-2+deb12u2",
+          "package": "libgssapi-krb5-2",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-144715",
+          "installed": "1.20.1-2+deb12u2",
+          "package": "libk5crypto3",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-144715",
+          "installed": "1.20.1-2+deb12u2",
+          "package": "libkrb5-3",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-144715",
+          "installed": "1.20.1-2+deb12u2",
+          "package": "libkrb5support0",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
           "id": "CVE-2026-146837",
           "installed": "2.36-9+deb12u9",
           "package": "libc-bin",
@@ -1360,6 +1388,13 @@
         {
           "fixed": null,
           "id": "CVE-2026-154740",
+          "installed": "3.40.1-2+deb12u1",
+          "package": "libsqlite3-0",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-159452",
           "installed": "3.40.1-2+deb12u1",
           "package": "libsqlite3-0",
           "severity": "High"
@@ -7184,9 +7219,9 @@
     {
       "counts": {
         "critical": 37,
-        "high": 300,
+        "high": 306,
         "low": 59,
-        "medium": 376
+        "medium": 391
       },
       "digests": [
         "sha256:10bbe21fbdc68b8fa955d85827aeed197ab46d62c8c745e949d322b9f4b73ff5",
@@ -8272,6 +8307,13 @@
           "severity": "High"
         },
         {
+          "fixed": null,
+          "id": "CVE-2026-137326",
+          "installed": "76.1-4",
+          "package": "libicu76",
+          "severity": "High"
+        },
+        {
           "fixed": "4.98.2-1+deb13u6",
           "id": "CVE-2026-137702",
           "installed": "4.98.2-1+deb13u5",
@@ -8476,6 +8518,34 @@
         },
         {
           "fixed": null,
+          "id": "CVE-2026-144715",
+          "installed": "1.21.3-5+deb13u1",
+          "package": "libgssapi-krb5-2",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-144715",
+          "installed": "1.21.3-5+deb13u1",
+          "package": "libk5crypto3",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-144715",
+          "installed": "1.21.3-5+deb13u1",
+          "package": "libkrb5-3",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-144715",
+          "installed": "1.21.3-5+deb13u1",
+          "package": "libkrb5support0",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
           "id": "CVE-2026-146837",
           "installed": "2.41-12+deb13u5",
           "package": "libc-bin",
@@ -8652,6 +8722,13 @@
         {
           "fixed": null,
           "id": "CVE-2026-154740",
+          "installed": "3.46.1-7+deb13u2",
+          "package": "libsqlite3-0",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-159452",
           "installed": "3.46.1-7+deb13u2",
           "package": "libsqlite3-0",
           "severity": "High"
@@ -13073,9 +13150,9 @@
     {
       "counts": {
         "critical": 194,
-        "high": 422,
+        "high": 428,
         "low": 55,
-        "medium": 434
+        "medium": 449
       },
       "digests": [
         "sha256:48b63b9bc3d042a1301c32971b01af8841c7f059b452589c5bf77f475ba44c61",
@@ -15884,6 +15961,13 @@
         },
         {
           "fixed": null,
+          "id": "CVE-2026-137326",
+          "installed": "76.1-4",
+          "package": "libicu76",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
           "id": "CVE-2026-137717",
           "installed": "1.21.3-5+deb13u1",
           "package": "libgssapi-krb5-2",
@@ -16039,6 +16123,34 @@
         {
           "fixed": null,
           "id": "CVE-2026-144714",
+          "installed": "1.21.3-5+deb13u1",
+          "package": "libkrb5support0",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-144715",
+          "installed": "1.21.3-5+deb13u1",
+          "package": "libgssapi-krb5-2",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-144715",
+          "installed": "1.21.3-5+deb13u1",
+          "package": "libk5crypto3",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-144715",
+          "installed": "1.21.3-5+deb13u1",
+          "package": "libkrb5-3",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-144715",
           "installed": "1.21.3-5+deb13u1",
           "package": "libkrb5support0",
           "severity": "High"
@@ -16331,6 +16443,13 @@
           "severity": "High"
         },
         {
+          "fixed": null,
+          "id": "CVE-2026-159452",
+          "installed": "3.46.1-7+deb13u2",
+          "package": "libsqlite3-0",
+          "severity": "High"
+        },
+        {
           "fixed": "17.12-0+deb13u1",
           "id": "CVE-2026-18447",
           "installed": "17.11-0+deb13u1",
@@ -16538,48 +16657,6 @@
           "id": "CVE-2026-63045",
           "installed": "2.4.68-1~deb13u1",
           "package": "apache2-data",
-          "severity": "High"
-        },
-        {
-          "fixed": "2.4.69-1~deb13u1",
-          "id": "CVE-2026-63045",
-          "installed": "2.4.68-1~deb13u1",
-          "package": "apache2-utils",
-          "severity": "High"
-        },
-        {
-          "fixed": "2.4.69-1~deb13u1",
-          "id": "CVE-2026-63292",
-          "installed": "2.4.68-1~deb13u1",
-          "package": "apache2",
-          "severity": "High"
-        },
-        {
-          "fixed": "2.4.69-1~deb13u1",
-          "id": "CVE-2026-63292",
-          "installed": "2.4.68-1~deb13u1",
-          "package": "apache2-bin",
-          "severity": "High"
-        },
-        {
-          "fixed": "2.4.69-1~deb13u1",
-          "id": "CVE-2026-63292",
-          "installed": "2.4.68-1~deb13u1",
-          "package": "apache2-data",
-          "severity": "High"
-        },
-        {
-          "fixed": "2.4.69-1~deb13u1",
-          "id": "CVE-2026-63292",
-          "installed": "2.4.68-1~deb13u1",
-          "package": "apache2-utils",
-          "severity": "High"
-        },
-        {
-          "fixed": "2.4.69-1~deb13u1",
-          "id": "CVE-2026-63686",
-          "installed": "2.4.68-1~deb13u1",
-          "package": "apache2",
           "severity": "High"
         }
       ],
@@ -21982,9 +22059,9 @@
     {
       "counts": {
         "critical": 43,
-        "high": 376,
+        "high": 382,
         "low": 63,
-        "medium": 340
+        "medium": 355
       },
       "digests": [
         "sha256:7536c1009c6ea50dadd2b244165efb357504ca0f2670abefbceb1c773cc7e13d",
@@ -22994,6 +23071,13 @@
         },
         {
           "fixed": null,
+          "id": "CVE-2026-137326",
+          "installed": "76.1-4",
+          "package": "libicu76",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
           "id": "CVE-2026-137717",
           "installed": "1.21.3-5+deb13u1",
           "package": "libgssapi-krb5-2",
@@ -23141,6 +23225,34 @@
         },
         {
           "fixed": null,
+          "id": "CVE-2026-144715",
+          "installed": "1.21.3-5+deb13u1",
+          "package": "libgssapi-krb5-2",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-144715",
+          "installed": "1.21.3-5+deb13u1",
+          "package": "libk5crypto3",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-144715",
+          "installed": "1.21.3-5+deb13u1",
+          "package": "libkrb5-3",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-144715",
+          "installed": "1.21.3-5+deb13u1",
+          "package": "libkrb5support0",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
           "id": "CVE-2026-146837",
           "installed": "2.41-12+deb13u3",
           "package": "libc-bin",
@@ -23226,6 +23338,13 @@
         {
           "fixed": null,
           "id": "CVE-2026-154740",
+          "installed": "3.46.1-7+deb13u1",
+          "package": "libsqlite3-0",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-159452",
           "installed": "3.46.1-7+deb13u1",
           "package": "libsqlite3-0",
           "severity": "High"
@@ -26391,9 +26510,9 @@
     {
       "counts": {
         "critical": 9,
-        "high": 182,
+        "high": 188,
         "low": 55,
-        "medium": 243
+        "medium": 258
       },
       "digests": [
         "sha256:a8a18afebc8b2b529112c931f193151b712e566b7a49563dc0f328d51f652087",
@@ -26934,6 +27053,13 @@
         },
         {
           "fixed": null,
+          "id": "CVE-2026-137326",
+          "installed": "76.1-4",
+          "package": "libicu76",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
           "id": "CVE-2026-137717",
           "installed": "1.21.3-5+deb13u1",
           "package": "libgssapi-krb5-2",
@@ -27012,6 +27138,34 @@
         {
           "fixed": null,
           "id": "CVE-2026-144714",
+          "installed": "1.21.3-5+deb13u1",
+          "package": "libkrb5support0",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-144715",
+          "installed": "1.21.3-5+deb13u1",
+          "package": "libgssapi-krb5-2",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-144715",
+          "installed": "1.21.3-5+deb13u1",
+          "package": "libk5crypto3",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-144715",
+          "installed": "1.21.3-5+deb13u1",
+          "package": "libkrb5-3",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-144715",
           "installed": "1.21.3-5+deb13u1",
           "package": "libkrb5support0",
           "severity": "High"
@@ -27124,6 +27278,13 @@
         {
           "fixed": null,
           "id": "CVE-2026-154740",
+          "installed": "3.46.1-7+deb13u2",
+          "package": "libsqlite3-0",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-159452",
           "installed": "3.46.1-7+deb13u2",
           "package": "libsqlite3-0",
           "severity": "High"
@@ -27884,9 +28045,9 @@
     {
       "counts": {
         "critical": 2,
-        "high": 93,
+        "high": 94,
         "low": 23,
-        "medium": 106
+        "medium": 121
       },
       "digests": [
         "sha256:701d27eed8cbd5042c98ec4035146ed036c2390a31ddd9f3f617b4a5e316e12d",
@@ -28148,6 +28309,13 @@
         {
           "fixed": null,
           "id": "CVE-2026-154740",
+          "installed": "3.46.1-7+deb13u2",
+          "package": "libsqlite3-0",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-159452",
           "installed": "3.46.1-7+deb13u2",
           "package": "libsqlite3-0",
           "severity": "High"
@@ -28964,9 +29132,9 @@
     {
       "counts": {
         "critical": 54,
-        "high": 402,
+        "high": 408,
         "low": 133,
-        "medium": 693
+        "medium": 708
       },
       "digests": [
         "sha256:3ce2f1f06b5bd75e4a324ba34a93cb69fb74aa1561f48b6c5318537feef66890",
@@ -30606,6 +30774,13 @@
         },
         {
           "fixed": null,
+          "id": "CVE-2026-137326",
+          "installed": "76.1-4",
+          "package": "libicu76",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
           "id": "CVE-2026-137717",
           "installed": "1.21.3-5+deb13u1",
           "package": "libgssapi-krb5-2",
@@ -30921,6 +31096,34 @@
         },
         {
           "fixed": null,
+          "id": "CVE-2026-144715",
+          "installed": "1.21.3-5+deb13u1",
+          "package": "libgssapi-krb5-2",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-144715",
+          "installed": "1.21.3-5+deb13u1",
+          "package": "libk5crypto3",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-144715",
+          "installed": "1.21.3-5+deb13u1",
+          "package": "libkrb5-3",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-144715",
+          "installed": "1.21.3-5+deb13u1",
+          "package": "libkrb5support0",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
           "id": "CVE-2026-146837",
           "installed": "2.41-12+deb13u4",
           "package": "libc-bin",
@@ -31097,6 +31300,13 @@
         {
           "fixed": null,
           "id": "CVE-2026-154740",
+          "installed": "3.46.1-7+deb13u2",
+          "package": "libsqlite3-0",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-159452",
           "installed": "3.46.1-7+deb13u2",
           "package": "libsqlite3-0",
           "severity": "High"
@@ -32171,9 +32381,9 @@
     {
       "counts": {
         "critical": 1133,
-        "high": 3996,
-        "low": 411,
-        "medium": 4049
+        "high": 4003,
+        "low": 412,
+        "medium": 4080
       },
       "digests": [
         "sha256:9912da7d7d9b6ddc0c2d904beb84d24689c1ed9c33b81419eb9008663a92a329",
@@ -37727,9 +37937,9 @@
     {
       "counts": {
         "critical": 2,
-        "high": 102,
+        "high": 103,
         "low": 30,
-        "medium": 116
+        "medium": 131
       },
       "digests": [
         "sha256:418652cfb58ef879d4978c33553735d7147016032d5aefaa14c828e611eb9dfd",
@@ -37998,6 +38208,13 @@
         {
           "fixed": null,
           "id": "CVE-2026-154740",
+          "installed": "3.46.1-7+deb13u2",
+          "package": "libsqlite3-0",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-159452",
           "installed": "3.46.1-7+deb13u2",
           "package": "libsqlite3-0",
           "severity": "High"
@@ -43422,9 +43639,9 @@
     {
       "counts": {
         "critical": 31,
-        "high": 276,
+        "high": 281,
         "low": 26,
-        "medium": 247
+        "medium": 262
       },
       "digests": [
         "sha256:dfaefaea21028ea3024b708330b0aed27c4a448a49a3e174e49962f3e0789fc4",
@@ -44678,6 +44895,34 @@
           "severity": "High"
         },
         {
+          "fixed": null,
+          "id": "CVE-2026-144715",
+          "installed": "1.21.3-5+deb13u1",
+          "package": "libgssapi-krb5-2",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-144715",
+          "installed": "1.21.3-5+deb13u1",
+          "package": "libk5crypto3",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-144715",
+          "installed": "1.21.3-5+deb13u1",
+          "package": "libkrb5-3",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-144715",
+          "installed": "1.21.3-5+deb13u1",
+          "package": "libkrb5support0",
+          "severity": "High"
+        },
+        {
           "fixed": "17.12-0+deb13u1",
           "id": "CVE-2026-14661",
           "installed": "17.11-0+deb13u1",
@@ -44743,6 +44988,13 @@
         {
           "fixed": null,
           "id": "CVE-2026-154740",
+          "installed": "3.46.1-7+deb13u2",
+          "package": "libsqlite3-0",
+          "severity": "High"
+        },
+        {
+          "fixed": null,
+          "id": "CVE-2026-159452",
           "installed": "3.46.1-7+deb13u2",
           "package": "libsqlite3-0",
           "severity": "High"
@@ -46735,9 +46987,9 @@
     {
       "counts": {
         "critical": 67,
-        "high": 1174,
-        "low": 196,
-        "medium": 1899
+        "high": 1179,
+        "low": 197,
+        "medium": 1915
       },
       "digests": [
         "sha256:1994d77ab18293108c449f2429fdf7877f69d56b61110da16812902223fbff7d",
@@ -50252,7 +50504,7 @@
         "critical": 35,
         "high": 309,
         "low": 159,
-        "medium": 3895
+        "medium": 3900
       },
       "digests": [
         "sha256:63859e7302a0533a773655c99071756bbc4a0c710ea3259f1e02671b56cdf8dd",
@@ -52872,7 +53124,7 @@
         "critical": 19,
         "high": 105,
         "low": 104,
-        "medium": 3856
+        "medium": 3858
       },
       "digests": [
         "sha256:05f7c3e37f3ef3e3a28377c36c0c953c8ed3e6fab371b1afbde74f994b21096d",
@@ -53755,7 +54007,7 @@
         "critical": 12,
         "high": 74,
         "low": 104,
-        "medium": 3826
+        "medium": 3828
       },
       "digests": [
         "sha256:3bae1c4713264797c24c1dbd1d4e3abacece147dc42669af61d240083353ecce",
@@ -54372,7 +54624,7 @@
         "critical": 12,
         "high": 81,
         "low": 104,
-        "medium": 3828
+        "medium": 3830
       },
       "digests": [
         "sha256:82c7e35b8f19fd040eeaf4129e0f2baec950d8a11eeba159723ef042f3744bbb",
@@ -55401,10 +55653,10 @@
   ],
   "omitted": {
     "critical": 774,
-    "high": 8809
+    "high": 8827
   },
   "scanner": {
-    "dbBuilt": "2026-12-25T06:20:05Z",
+    "dbBuilt": "2026-12-26T06:18:44Z",
     "name": "grype",
     "version": "0.120.1"
   },
