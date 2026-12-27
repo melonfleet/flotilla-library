@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T10:56:42Z",
+  "generated": "2026-12-27T11:05:49Z",
   "images": [
     {
       "counts": {
@@ -55656,7 +55656,7 @@
     "high": 8827
   },
   "scanner": {
-    "dbBuilt": "2026-12-26T06:18:44Z",
+    "dbBuilt": "2026-12-27T06:18:46Z",
     "name": "grype",
     "version": "0.120.1"
   },
