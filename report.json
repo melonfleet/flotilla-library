@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T11:05:49Z",
+  "generated": "2026-12-28T12:49:17Z",
   "images": [
     {
       "counts": {
@@ -26511,7 +26511,7 @@
       "counts": {
         "critical": 9,
         "high": 188,
-        "low": 55,
+        "low": 56,
         "medium": 258
       },
       "digests": [
@@ -55656,7 +55656,7 @@
     "high": 8827
   },
   "scanner": {
-    "dbBuilt": "2026-12-27T06:18:46Z",
+    "dbBuilt": "2026-12-28T06:27:11Z",
     "name": "grype",
     "version": "0.120.1"
   },
