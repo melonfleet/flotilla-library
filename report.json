@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T11:57:19Z",
+  "generated": "2027-01-01T12:10:14Z",
   "images": [
     {
       "counts": {
@@ -2464,7 +2464,7 @@
         "critical": 0,
         "high": 6,
         "low": 26,
-        "medium": 274
+        "medium": 282
       },
       "digests": [
         "sha256:387ebbcca253026def04dc79e83d2323ac7d97bf309ddd090a8a3c702573e01a",
@@ -9705,8 +9705,8 @@
     {
       "counts": {
         "critical": 641,
-        "high": 2565,
-        "low": 309,
+        "high": 2568,
+        "low": 311,
         "medium": 2704
       },
       "digests": [
@@ -25191,7 +25191,7 @@
         "critical": 8,
         "high": 36,
         "low": 56,
-        "medium": 569
+        "medium": 589
       },
       "digests": [
         "sha256:19ecfcc825f5925fdc7142a605335a54fd83fb0101be1232b6f5062cee01f785",
@@ -25514,7 +25514,7 @@
         "critical": 14,
         "high": 89,
         "low": 83,
-        "medium": 487
+        "medium": 495
       },
       "digests": [
         "sha256:89fd95ee2942880ca00eae964266958a394421ddbdf69bca62e38afc55f5900e",
@@ -26250,7 +26250,7 @@
         "critical": 0,
         "high": 9,
         "low": 9,
-        "medium": 808
+        "medium": 824
       },
       "digests": [
         "sha256:3339b0a9443f11155d966e3a5259641bd48acb0251fdc060744709a2a0408dde",
@@ -26328,7 +26328,7 @@
         "critical": 2,
         "high": 28,
         "low": 19,
-        "medium": 281
+        "medium": 289
       },
       "digests": [
         "sha256:a18a67668df9389cbfe49d81ca9bd20428fa6b82ce9ae0b79961dadf56281493",
@@ -28074,7 +28074,7 @@
         "critical": 1,
         "high": 18,
         "low": 7,
-        "medium": 125
+        "medium": 133
       },
       "digests": [
         "sha256:54cb013d76cd1fd6c0a0708f34062ad61c452bb6f016b434c6c33f1a765d2b58",
@@ -32633,8 +32633,8 @@
     {
       "counts": {
         "critical": 1133,
-        "high": 4014,
-        "low": 420,
+        "high": 4017,
+        "low": 422,
         "medium": 4112
       },
       "digests": [
@@ -37061,7 +37061,7 @@
         "critical": 4,
         "high": 45,
         "low": 11,
-        "medium": 177
+        "medium": 185
       },
       "digests": [
         "sha256:56587518b22609f472d56847251d1453a2796aea8a1cb84b7ce22ff9adad77ce",
@@ -39003,7 +39003,7 @@
       "counts": {
         "critical": 12,
         "high": 146,
-        "low": 37,
+        "low": 39,
         "medium": 184
       },
       "digests": [
@@ -40123,8 +40123,8 @@
     {
       "counts": {
         "critical": 27,
-        "high": 795,
-        "low": 127,
+        "high": 796,
+        "low": 128,
         "medium": 1433
       },
       "digests": [
@@ -50903,7 +50903,7 @@
         "critical": 35,
         "high": 310,
         "low": 162,
-        "medium": 3931
+        "medium": 3968
       },
       "digests": [
         "sha256:63859e7302a0533a773655c99071756bbc4a0c710ea3259f1e02671b56cdf8dd",
@@ -53523,7 +53523,7 @@
         "critical": 20,
         "high": 105,
         "low": 104,
-        "medium": 3964
+        "medium": 4024
       },
       "digests": [
         "sha256:05f7c3e37f3ef3e3a28377c36c0c953c8ed3e6fab371b1afbde74f994b21096d",
@@ -54413,7 +54413,7 @@
         "critical": 13,
         "high": 74,
         "low": 104,
-        "medium": 3931
+        "medium": 3991
       },
       "digests": [
         "sha256:3bae1c4713264797c24c1dbd1d4e3abacece147dc42669af61d240083353ecce",
@@ -55037,7 +55037,7 @@
         "critical": 12,
         "high": 81,
         "low": 104,
-        "medium": 3933
+        "medium": 3993
       },
       "digests": [
         "sha256:82c7e35b8f19fd040eeaf4129e0f2baec950d8a11eeba159723ef042f3744bbb",
@@ -55703,7 +55703,7 @@
         "critical": 5,
         "high": 45,
         "low": 22,
-        "medium": 1132
+        "medium": 1187
       },
       "digests": [
         "sha256:03351170e47f8e04eea9edcc0d14fb3433f4e5ec5d7e64e2012084b80819eb9b",
@@ -56066,10 +56066,10 @@
   ],
   "omitted": {
     "critical": 774,
-    "high": 8896
+    "high": 8903
   },
   "scanner": {
-    "dbBuilt": "2026-12-31T06:20:45Z",
+    "dbBuilt": "2027-01-01T06:21:09Z",
     "name": "grype",
     "version": "0.120.1"
   },
